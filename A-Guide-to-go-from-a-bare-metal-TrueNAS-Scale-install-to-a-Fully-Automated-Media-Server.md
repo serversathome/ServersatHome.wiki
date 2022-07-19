@@ -225,7 +225,8 @@ these settings only apply to 1080p since 4k encodes in x265. this is my Ultra-HD
 
 ![image](https://user-images.githubusercontent.com/109609649/179788174-783c6603-257d-4922-973c-1e5c3e026f70.png)
 notice how x265 and x264 are both scored 0? it means radarr will ignore those rules since my Minimum Custom is set to 0 as well, while still prefering freeleech and eliminating DV downloads
-Sonarr
+
+# Sonarr
 
 good news. the people who wrote radarr also wrote sonarr. not only does it look exactly the same, the install process is exactly the same. follow the steps for radarr above and install sonarr, then go into prowlarr and add it as an app, just like before (except this time the port for your sonarr server is 8989). also be sure to add your root folder /tv in Media Management.
 
