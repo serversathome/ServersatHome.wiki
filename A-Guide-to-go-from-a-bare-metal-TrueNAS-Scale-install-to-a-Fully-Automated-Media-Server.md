@@ -135,7 +135,7 @@ remember to click Save at the bottom after changing these settings.
 
 # Radarr
 
-lets get our first automation app. repeat the steps above to install the radarr app. name the app "radarr" and click to step 5: Storage and Persistence. we need to add two datasets this time: qbit and movies, like below (that neabs we need to click the Add button twice):
+lets get our first automation app. repeat the steps above to install the radarr app. name the app "radarr" and click to step 5: Storage and Persistence. we need to add two datasets this time: qbit and movies, like below (that means we need to click the Add button twice):
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179786409-893a9638-4352-42f6-a344-ea22e1cec9f4.png)
