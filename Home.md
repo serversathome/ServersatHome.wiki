@@ -46,7 +46,7 @@ we also need to add a sub-folder to our qbit dataset. this is done through the c
 remember, my pool is names tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
 
 
-![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png))
+![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png)
 it should now look like this
 
 # Overview
@@ -69,29 +69,26 @@ a full arr suite is composed of many apps that all talk to each other to automat
 
     Flaresolverr - an app that helps us get to indexers which are protected by cloudflare
 
-Prowlarr
+# Prowlarr
 
 lets add our first app. navigate to Apps -> Available Applications, then type prowlarr in the search box. click the Install button. name the application prowlarr and keep clicking next without changing any settings. if we navigate back to Installed Applications we can see prowlarr being installed:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179784907-c9620247-6ba0-438a-bee8-b3eaa299f208.png)
 our first app!
 
 once its installed it should look like this:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785116-1ae525f3-421d-4d26-a325-c99e282fd20d.png)
 successfully up and running
 
 click Open. your screen should look like this:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
+![image](https://user-images.githubusercontent.com/109609649/179785047-ac576cc9-705d-4fd7-93f0-5b3ad0b8aabf.png)
 
 from here, we want to add indexers. i cant help you with this, since this is where many people start doing illegal things. when it comes to this step, youtube is your friend. later, we also need to add a download client and link this software to other apps. so we'll come back here later to do all of that.
-qBittorrent
+
+# qBittorrent
 
 next, lets add our download client, abbreviated qbit from here on. just like prowlarr, navigate to Apps -> Available Applications, search for qbittorrent, and install. we need to change some things during the install, so pay attention!
 
