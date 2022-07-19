@@ -21,16 +21,12 @@ click on Storage -> Create Pool, then build a pool from your existing hard drive
 
 i have named my pool "tank" so all instructions from this point forward where you see the name "tank" replace it with whatever u named your pool.
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179784291-185b763c-460d-480a-9584-38483a47bdc1.png)
 my new pool, tank
 
 now, lets add some apps. click on Apps and when it asks you where to put them, choose your new pool, which is most likely your only option. at the top, navigate to Manage Catalogs and click the Add Catalog button. make your screen look like the screenshot below [https://truecharts.org/docs/manual/SCALE%20Apps/Quick-Start%20Guides/Adding-TrueCharts]:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179784381-ca011c2f-99a6-44e8-8458-23cc12b7b331.png)
 adding the truecharts catalog
 
 
@@ -38,9 +34,7 @@ truenas will now update itself. its going to take awhile. like 5+ minutes awhile
 
 while its doing that, we are going to create some datasets (fancy name for folders within the truenas server). click on Storage, and at the end of the row where our tank pool is listed, you will see three vertical dots. click them, then click Add Dataset. name the dataset "qbit" and change the Case Sensitivity to Insensitive.
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179784447-03d82db4-0c64-4311-825c-c0040e8689f2.png)
 our first dataset
 
 now add two more datasets named "tv" and "movies" both using the Insensitive setting just like above. remember to click on the three dots next to Tank each time.
@@ -52,10 +46,10 @@ we also need to add a sub-folder to our qbit dataset. this is done through the c
 remember, my pool is names tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png))
 it should now look like this
-Overview
+
+# Overview
 
 a full arr suite is composed of many apps that all talk to each other to automate your life. this is what they are and what they do
 
