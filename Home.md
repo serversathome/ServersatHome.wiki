@@ -311,11 +311,11 @@ at this point, everything is up and automated. the rest of the guide is optional
 
 sometimes, u dont want to be in front of ur computer to do these things. there are 3 ways to do things from your phone/other location.
 
-    if u are at home on the couch and attached to your wifi, u can simply point your phones web browser to the ip of radarr/sonarr and add stuff from there. for example, for this tutorial, my radarr was @ [192.168.1.215:7878](https://192.168.1.215:7878/). if i type that in the url bar in my phones browser, ill be taken directly to radarr and have full functionality.
+1. if u are at home on the couch and attached to your wifi, u can simply point your phones web browser to the ip of radarr/sonarr and add stuff from there. for example, for this tutorial, my radarr was @ [192.168.1.215:7878](https://192.168.1.215:7878/). if i type that in the url bar in my phones browser, ill be taken directly to radarr and have full functionality.
 
-    enable the openvpn server on truenas scale and use openvpn client to connect to your home network then follow step 1 once connected.
+2. enable the openvpn server on truenas scale and use openvpn client to connect to your home network then follow step 1 once connected.
 
-    install traefik and point your domain to truenas scale.
+3. install traefik and point your domain to truenas scale.
 
 since this section is dedicated to point 3, i wont cover point 2. u can find that in other reddit posts.
 
