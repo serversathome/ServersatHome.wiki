@@ -1,5 +1,7 @@
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
+# A Huge Thank-You
+
 all credit goes to the [truecharts YT channel,](https://www.youtube.com/c/TrueCharts) [spacerex YT channel](https://www.youtube.com/c/SpaceRexWill), heavybullets8, [heavysetup.info](https://heavysetup.info/), [trash-guides.info](https://trash-guides.info/), [truecharts](https://truecharts.org/docs/manual/intro/), [mullvad vpn](https://mullvad.net/en/), and the other redditors who were patient with me through this process.
 
 # A Note On Privacy
