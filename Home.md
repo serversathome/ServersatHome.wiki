@@ -155,7 +155,7 @@ you need to make yours look kinda like mine.
 
 ![image](https://user-images.githubusercontent.com/109609649/179786604-8afc3136-762c-4736-9133-3626de3efca5.png)
 
-lets note a few changes. under Host you need to type the IP you see on your URL bar on your internet browser, not the once i typed in. the Port should be the qbit port, which should be 10095 if u followed along so far without changing anything during the qbit install. remember the username from before is admin and the password is adminadmin unless u changed it. leave everything else the same. click Test, then when you get the green check click Save.
+lets note a few changes. under Host you need to type the IP you see on your URL bar on your internet browser, not the one i typed in. the Port should be the qbit port, which should be 10095 if u followed along so far without changing anything during the qbit install. remember the username from before is admin and the password is adminadmin unless u changed it. leave everything else the same. click Test, then when you get the green check click Save.
 
 we should now see this:
 
