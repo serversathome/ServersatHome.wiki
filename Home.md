@@ -126,18 +126,17 @@ uncheck these boxes
 ![image](https://user-images.githubusercontent.com/109609649/179785849-b7c4b042-f648-4d48-89b8-8b01cee523e9.png)
 uncheck the Torrent Queuing option
 
-
-![image](https://user-images.githubusercontent.com/109609649/179785927-8762c141-75be-43c2-9592-0d5c77eca5a5.png)
+![image](https://user-images.githubusercontent.com/109609649/179786346-c6fbf9a9-8d76-406a-ac1f-8305fd3a3325.png)
 add the option to reannounce upon port change
 
 remember to click Save at the bottom after changing these settings.
-Radarr
+
+# Radarr
 
 lets get our first automation app. repeat the steps above to install the radarr app. name the app "radarr" and click to step 5: Storage and Persistence. we need to add two datasets this time: qbit and movies, like below (that neabs we need to click the Add button twice):
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179786409-893a9638-4352-42f6-a344-ea22e1cec9f4.png)
 doing a double dataset mount so radarr can see our qbit and movies folder at the same time
 
 click all the way through and Save without changing anything else.
@@ -145,18 +144,15 @@ click all the way through and Save without changing anything else.
 open radarr and you should be greeted with this screen:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179786485-3b8a0013-42c9-4303-bd5d-451a7eeda3eb.png)
 good job so far!
 
 we need to do a few things. first, lets connect qbit. navigate to Settings -> Download Clients and hit the big "+" icon. select qBittorrent from the bottom right:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179786534-7dccf915-89f6-4eee-bd6b-6d3925cdba19.png)
 you need to make yours look kinda like mine.
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
+![image](https://user-images.githubusercontent.com/109609649/179786604-8afc3136-762c-4736-9133-3626de3efca5.png)
 
 lets note a few changes. under Host you need to type the IP you see on your URL bar on your internet browser, not the once i typed in. the Port should be the qbit port, which should be 10095 if u followed along so far without changing anything during the qbit install. remember the username from before is admin and the password is adminadmin unless u changed it. leave everything else the same. click Test, then when you get the green check click Save.
