@@ -289,5 +289,84 @@ now it should look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179788666-e92d632b-47ee-445b-84d6-44b1f3dd345b.png)
 
+click through the rest of the settings leaving everything set to defaults. login with the username and password you selected and u arrive at the home screen. you will probably see a spinning blue circle in the middle of the page. to stop this from happening in the future, click the cog wheel in the top right corner, then Home Screen in the left pane, and on Section 4 change Live TV to None.
 
 
+![image](https://user-images.githubusercontent.com/109609649/179789277-e7d80f73-f866-4173-94e1-7fd5a127027a.png)
+eliminate the spinning blue circle like so
+
+now navigate to Dashboard on the left side pane and restart the emby server to complete the install.
+
+
+![image](https://user-images.githubusercontent.com/109609649/179789333-6adaaba2-42bc-4c71-9599-70105979a817.png)
+restart, close the tab, then reopen it in about a minute
+
+now emby is up and running. to watch content on a tv in your house on your home network, download the emby app from wherever your tv gets apps from. when u start the emby app, manually add a server, dont click Emby Connect. type in the ip address of your truenas server (for me it would look like http://192.168.1.215/) and use the default port of 8096. once its connected you should see the sign-in screen with your name on it. if not, use the manual login and type the username and password you set up earlier.
+
+# Its all good so far
+
+at this point, everything is up and automated. the rest of the guide is optional for things like remote access (traefik) and vpn security (mullvad). add these things only if u want to. otherwise, enjoy!
+
+# Remote Access with Traefik
+
+sometimes, u dont want to be in front of ur computer to do these things. there are 3 ways to do things from your phone/other location.
+
+    if u are at home on the couch and attached to your wifi, u can simply point your phones web browser to the ip of radarr/sonarr and add stuff from there. for example, for this tutorial, my radarr was @ [192.168.1.215:7878](https://192.168.1.215:7878/). if i type that in the url bar in my phones browser, ill be taken directly to radarr and have full functionality.
+
+    enable the openvpn server on truenas scale and use openvpn client to connect to your home network then follow step 1 once connected.
+
+    install traefik and point your domain to truenas scale.
+
+since this section is dedicated to point 3, i wont cover point 2. u can find that in other reddit posts.
+
+luckily for me, [truecharts](https://www.youtube.com/c/TrueCharts/videos) has covered this in an already excellent youtube video i couldnt possibly improve upon.
+
+[installing traefik](https://www.youtube.com/watch?v=bWNPfrKjawI)
+
+[opening a container (like radarr/sonarr/emby) to external access](https://www.youtube.com/watch?v=0Rmav5gyAwI)
+
+# Mullvad VPN
+
+i wont get into the "which is the best VPN provider" argument here. i like mullvad bc its super anonymous, allows multiple forms of payment, and is the only one who didnt ask me to sign up for years at a time and pay upfront. i paid 5 euros once to try it for a month, and it stays at that rate no matter what. thats what sold me.
+
+to use mullvad, sign up and click Managed Devices and Ports.
+
+
+![image](https://user-images.githubusercontent.com/109609649/179789535-c8b3a479-6118-4e07-8306-fd88eddd81fc.png)
+
+find this line on the next screen to make a wireguard config file:
+
+
+![image](https://user-images.githubusercontent.com/109609649/179789639-ca748644-1c5c-48d0-8d40-9e62c38e1133.png)
+wireguard is what we want
+
+click Generate a WireGuard Key in step 2, then select switzerland and a city and all servers. once those are selected, click Download Zip Archive.
+
+
+![image](https://user-images.githubusercontent.com/109609649/179789705-ef8437f9-e7ad-4ba1-bacc-93c89fad5315.png)
+this key doesnt exist anymore so dont even think about it
+
+unzip the archive and open the first file. we need to change some things. follow the truecharts guide to modify the file:
+
+[video](https://www.youtube.com/watch?v=zSNApt-Ojng)
+
+[text](https://truecharts.org/docs/manual/SCALE%20Apps/Quick-Start%20Guides/vpn-setup)
+
+youll notice when they save the vpn .conf file, they save it on a /mnt/ directory in the truenas server. this must be done like this; you cannot save the conf file to another computer, even though thats where u just downloaded it to from the mullvad website. to move the file to truenas, i suggest adding a dataset called vpn and sharing it so it can be accessed on your local machine.
+
+![image](https://user-images.githubusercontent.com/109609649/179789751-19a26567-03c3-4f87-8800-38abc4b34285.png)
+new dataset vpn at the bottom for our .conf file
+
+to enable sharing, follow the steps from the [truenas scale documentation](https://www.truenas.com/docs/scale/scaleuireference/shares/) or watch this video ([windows](https://www.truenas.com/docs/files/scaleangelfishsmbshare.mp4) | [linux](https://www.truenas.com/docs/files/scaleangelfishnfsshare.mp4)) to show you how.
+
+now u can see a folder on your local pc to access the vpn folder on your server so u can copy the .conf file to your truenas.
+
+once all this is done, we need to configure our qbit to access the new wireguard network. edit your qbit Advanced settings to look like this:
+
+![image](https://user-images.githubusercontent.com/109609649/179789820-af45b51c-f15d-4e10-a2d2-8acd2cd85770.png)
+
+now using the wireguard wg0 network interface only on IPv4 addresses
+
+# All Done!
+
+there are tons of more cool things u can do with this software suite. feel free to peruse the trash guides and other resources to tap the full potential of the arr suite.
