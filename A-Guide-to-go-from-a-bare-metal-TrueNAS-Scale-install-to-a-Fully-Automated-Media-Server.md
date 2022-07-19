@@ -240,7 +240,7 @@ it will look like this when u are done:
 ![image](https://user-images.githubusercontent.com/109609649/179788240-932807cc-f532-4cb7-bf4c-38c2cb171309.png)
 this regex Release Profile eliminates x265 from my 1080p/720p downloads
 
-do the same thing again by clicking the + icon and adding a Must Not Contain filter for Dolby Vision without and HDR10 fallback:
+do the same thing again by clicking the + icon and adding a Must Not Contain filter for Dolby Vision without an HDR10 fallback:
 
     /^(?!.*(HDR|HULU|REMUX))(?=.*\b(DV|Dovi|Dolby[- .]?Vision)\b).*/i
 
