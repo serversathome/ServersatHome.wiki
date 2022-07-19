@@ -92,54 +92,42 @@ from here, we want to add indexers. i cant help you with this, since this is whe
 
 next, lets add our download client, abbreviated qbit from here on. just like prowlarr, navigate to Apps -> Available Applications, search for qbittorrent, and install. we need to change some things during the install, so pay attention!
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785393-7b134e29-5c35-4ea8-9bb4-d78844235851.png)
 you will see two options; we want the one on the right that comes from truecharts and has the yellow label
 
 name the application "qbittorrent" and click Next until you reach step 4, Storage and Persistence. this is where we need to give qbit access to the dataset we created earlier. you see, all of these apps are actually containers, which function like tiny digital islands. they cant see anything outside themselves and we have to allow them some access to the outside world. click Add on the Configure Additional App Storage line and add our qbit dataset like so:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785469-4b57202c-35ed-49c3-b7d5-c72e4e10fd49.png)
 make yours look like this
 
 click all the way through without changing anything else and click Save at the bottom.
 
 Now open qbit. youll get this screen:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785529-69fd9d63-11c6-40bf-a8be-686520cd377b.png)
 dont worry, you did everything right
 
 highlight the ip address in the search bar and hit enter.
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785593-da7b695d-39b3-488d-9ca6-efa6d5b0fe5d.png)
 now it looks like this
 
 the user name is admin and the password is adminadmin. click on the cog icon or click Tools -> Options in the tool bar. make your tabs look like this (if its not pictured, it is unchanged):
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785738-0a36ccce-b0a3-48bd-aae0-3749502ff16c.png)
 downloads tab redirecting all our downloads to our qbit folder and all the other stuff to /qbit/torrents
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785800-177fddfa-10f0-4af7-909c-76fa0528c1f9.png)
 uncheck these boxes
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785849-b7c4b042-f648-4d48-89b8-8b01cee523e9.png)
 uncheck the Torrent Queuing option
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 1)
-
+![image](https://user-images.githubusercontent.com/109609649/179785927-8762c141-75be-43c2-9592-0d5c77eca5a5.png)
 add the option to reannounce upon port change
 
 remember to click Save at the bottom after changing these settings.
