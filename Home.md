@@ -200,15 +200,13 @@ the first box eliminates dolby vision bc it will look green on your tv if u dont
 to do this, click the + icon in Custom Formats, then Import in the bottom left corner. youll get a box asking you to copy and paste some stuff in it, like this:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179787929-aa77dbf5-e497-4010-89d5-8155c29fff8b.png)
 youre in the right spot; copy and paste here
 
 to get the formats i have shown above, go [here](https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats/#unwanted) and copy the JSON to the import box in radarr:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179787976-3dee6994-6e52-4049-9ac8-25d742f7b3d8.png)
 this is to eliminate the x265 from downloads
 
 youll want to add your own stuff. i recommend what ive added on mine. dont go crazy or youll have a hard time finding releases that meet all your criteria. the previous link to trashguides has lots of other custom formats to choose from. add the ones you want like we just did to eliminate x265.
@@ -216,15 +214,14 @@ youll want to add your own stuff. i recommend what ive added on mine. dont go cr
 now we need to apply our custom formats to our profiles. navigate to Profiles -> 1080p-HD and make yours look like mine:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+![image](https://user-images.githubusercontent.com/109609649/179788116-96b4ed18-bb4c-4a66-bb66-de773503b4f6.png)
 
 the scoring system is necessary to determine whats important for radarr to look for. by giving DV (WEBDL) a score of -10000 im telling radar i really dont want that format. giving a positive score to x264 and FreeLeech tells radar to look for those most of all. leaving the minimum custom tells radarr that while i prefer x264 and freeleech, if those arent available take whatever u can find that *isnt* DV or x265 (which would drop the score below 0 and therefore below the threshold for downloading).
 
 these settings only apply to 1080p since 4k encodes in x265. this is my Ultra-HD profile:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788174-783c6603-257d-4922-973c-1e5c3e026f70.png)
 notice how x265 and x264 are both scored 0? it means radarr will ignore those rules since my Minimum Custom is set to 0 as well, while still prefering freeleech and eliminating DV downloads
 Sonarr
 
@@ -237,8 +234,7 @@ unfortunately, sonarr does not have Custom Profiles. its a pretty big complaint 
 it will look like this when u are done:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788240-932807cc-f532-4cb7-bf4c-38c2cb171309.png)
 this regex Release Profile eliminates x265 from my 1080p/720p downloads
 
 do the same thing again by clicking the + icon and adding a Must Not Contain filter for Dolby Vision without and HDR10 fallback:
@@ -248,56 +244,50 @@ do the same thing again by clicking the + icon and adding a Must Not Contain fil
 now it should look like this:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788294-5a9f5602-97b1-4521-ab1e-75683428fe82.png)
 done. we dont need to apply these to our Quality Profiles bc in sonarr thats done automatically
-Unpackerr
+
+# Unpackerr
 
 this software is necessary bc sometimes we get downloads which are packaged as .rar in a bunch of files with no video file at all. these are broken up that way so they can be downloaded faster and re-packaged upon completion, which breaks our full automation. no worries, navigate to Apps in our truenas and search for, then install, Unpackerr.
 
 first, we need to pass some arguments into the container for unpackerr. the instructions on what we are doing is [here](https://github.com/davidnewhall/unpackerr#sonarr). these variables allow unpackerr to talk to sonarr and radarr. click through to step 3 and click the Add button six times to add Environment Variables. make yours look like mine, substituting your url and api keys:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788380-0edb1cda-c43c-4f31-980e-45cbd6395a3a.png)
 remember, the URL value should be your url, not mine, and the API key is copied from each app in Settings -> General -> Security -> API key
 
 during the install we need to map the qbit dataset in step 5 Storage and Persistence. make it look like this, just as we did before in qbit:
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788413-694d7b87-35dd-4346-8b0a-38541658c9b1.png)
 mapping the dataset so unpackerr can see our downloads
-Media Server
+
+# Media Server
 
 i use emby, you can use whatever you wish. navigate to Apps in truenas and search for then install emby.
 
-
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788483-3b539f38-9e7b-4d65-a4f2-d5beda0c2be5.png)
 we want the one in the middle, from truecharts
 
 at Step 5 Storage and Persistence we want to add both our movies and tv folders, like so:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788537-004d9cdb-2534-49dd-830f-bf09e00a133c.png)
 mounting both datasets so emby can see our media
 
 launch emby, then set your display language, username and password, and when you get to Setup Media Libraries, click + New Library. Set the Content Type to match the folder (Movies for /movies and TV Shows for /tv). click on the +next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788581-bb9690ca-6218-4b8b-ae08-4dfa505ff5d7.png)
 if u want, u can add more Movie Metadata Downloaders and Move Image Fetchers by checking all the boxes to make sure everything is tagged correctly
 
 do the same thing for your second library for tv shows:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
-
+![image](https://user-images.githubusercontent.com/109609649/179788620-86ad4460-d04c-493c-9bc4-8ca5c3389750.png)
 now it should look like this:
 
 
-r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+![image](https://user-images.githubusercontent.com/109609649/179788666-e92d632b-47ee-445b-84d6-44b1f3dd345b.png)
+
+
 
