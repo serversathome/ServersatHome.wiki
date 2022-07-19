@@ -55,21 +55,21 @@ it should now look like this
 
 a full arr suite is composed of many apps that all talk to each other to automate your life. this is what they are and what they do
 
-    Prowlarr - this keeps track of indexers (sites that search for content) and manages their settings to pass them along to other apps
+* Prowlarr - this keeps track of indexers (sites that search for content) and manages their settings to pass them along to other apps
 
-    Radarr - app for managing movies
+* Radarr - app for managing movies
 
-    Sonarr - app for managing tv shows
+* Sonarr - app for managing tv shows
 
-    Unpackerr - while not an official arr, still super useful for when you get .rar content and need it to be unzipped/unpacked
+* Unpackerr - while not an official arr, still super useful for when you get .rar content and need it to be unzipped/unpacked
 
-    qBittorrent - download client for torrents
+* qBittorrent - download client for torrents
 
-    Emby/Plex/Jellyfin - media servers so u can watch your stuff on multiple devices
+* Emby/Plex/Jellyfin - media servers so u can watch your stuff on multiple devices
 
-    Traefik - a reverse proxy, so you can be anywhere and access all of these things outside your home network
+* Traefik - a reverse proxy, so you can be anywhere and access all of these things outside your home network
 
-    Flaresolverr - an app that helps us get to indexers which are protected by cloudflare
+* Flaresolverr - an app that helps us get to indexers which are protected by cloudflare
 
 # Prowlarr
 
