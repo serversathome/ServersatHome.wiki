@@ -156,3 +156,148 @@ you need to make yours look kinda like mine.
 ![image](https://user-images.githubusercontent.com/109609649/179786604-8afc3136-762c-4736-9133-3626de3efca5.png)
 
 lets note a few changes. under Host you need to type the IP you see on your URL bar on your internet browser, not the once i typed in. the Port should be the qbit port, which should be 10095 if u followed along so far without changing anything during the qbit install. remember the username from before is admin and the password is adminadmin unless u changed it. leave everything else the same. click Test, then when you get the green check click Save.
+
+we should now see this:
+
+![image](https://user-images.githubusercontent.com/109609649/179787138-966f7d0a-0ae2-409b-8550-29eec261eec3.png)
+its all good so far
+
+now, we need to let radarr see our qbit folder, since it cant yet from its digital island. right underneath the qBittorrent icon, we see Remote Path Mappings. click the + icon on the right side and make yours look like mine:
+
+![image](https://user-images.githubusercontent.com/109609649/179787179-e5e0c48c-839c-4459-8106-1a341c854f0d.png)
+now our radarr can move completed torrents from the qbit folder to the movies folder
+
+to make radarr and prowlarr talk to eachother, we need to do one more thing. open prowlarr in a new tab and navigate to Settings -> Apps and click the + symbol under Applications.
+
+
+![image](https://user-images.githubusercontent.com/109609649/179787232-b890f449-487c-4615-bc6b-a0f53fd00e14.png)
+select radarr
+
+make your screen look like mine, changing the IP to whatever your IP is but leave the numbers at the end the same!! those are the port numbers (the ones after the : ) and need to stay the same. so your line should read something like "http://{your IP address}:9696" for the Prowlarr Server.
+
+to get the ApiKey we need to go to the tab with radarr open and navigate to Settings -> General and look under the Security heading for the api key. the copy button is the one to the left of the red button that looks like two pieces of paper stacked on top of eachother.
+
+![image](https://user-images.githubusercontent.com/109609649/179787282-97ad4203-fe9c-4fd9-88c4-ce12d7a965ec.png)
+copy the api key and paste it in prowlarr
+
+
+![image](https://user-images.githubusercontent.com/109609649/179787322-2cbd7247-56c9-46cc-96d1-f4c874e67b75.png)
+make it look like this, only with your IP and ApiKey
+
+click Test then when u get the green check, click Save. now go back to radarr.
+
+to allow radarr to see our movies folder, navigate to Settings -> Media Management then look for root folders at the bottom and click Add Root Folder and select the "movies" folder from the list. also check the box at the top to allow radarr to rename your movies:
+
+![image](https://user-images.githubusercontent.com/109609649/179787488-323cd048-18b5-45f0-be00-1c3b69c1cb25.png)
+adding our movies folder and auto-renaming our downloads
+
+there are some changes we are going to want to make inside radarr to ensure we only get good quality material. navigate to Settings -> Custom Formats. we need to create some custom formats as shown by [Trash Guides](https://trash-guides.info/Radarr/Radarr-import-custom-formats/). im going to show you some of mine, which (for my 1080p profile) only downloads x264/h264 and prefers freeleech.
+
+
+![image](https://user-images.githubusercontent.com/109609649/179787534-44074835-57b6-48de-8577-a10bf91f05f0.png)
+the first box eliminates dolby vision bc it will look green on your tv if u dont have dolby vision; the second prioritizes freeleech releases; the third prefers x264 encodes to guarantee compatibility on most devices; the fourth block x265 from being downloaded at all
+
+to do this, click the + icon in Custom Formats, then Import in the bottom left corner. youll get a box asking you to copy and paste some stuff in it, like this:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+youre in the right spot; copy and paste here
+
+to get the formats i have shown above, go [here](https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats/#unwanted) and copy the JSON to the import box in radarr:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+this is to eliminate the x265 from downloads
+
+youll want to add your own stuff. i recommend what ive added on mine. dont go crazy or youll have a hard time finding releases that meet all your criteria. the previous link to trashguides has lots of other custom formats to choose from. add the ones you want like we just did to eliminate x265.
+
+now we need to apply our custom formats to our profiles. navigate to Profiles -> 1080p-HD and make yours look like mine:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+the scoring system is necessary to determine whats important for radarr to look for. by giving DV (WEBDL) a score of -10000 im telling radar i really dont want that format. giving a positive score to x264 and FreeLeech tells radar to look for those most of all. leaving the minimum custom tells radarr that while i prefer x264 and freeleech, if those arent available take whatever u can find that *isnt* DV or x265 (which would drop the score below 0 and therefore below the threshold for downloading).
+
+these settings only apply to 1080p since 4k encodes in x265. this is my Ultra-HD profile:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+notice how x265 and x264 are both scored 0? it means radarr will ignore those rules since my Minimum Custom is set to 0 as well, while still prefering freeleech and eliminating DV downloads
+Sonarr
+
+good news. the people who wrote radarr also wrote sonarr. not only does it look exactly the same, the install process is exactly the same. follow the steps for radarr above and install sonarr, then go into prowlarr and add it as an app, just like before (except this time the port for your sonarr server is 8989). also be sure to add your root folder /tv in Media Management.
+
+unfortunately, sonarr does not have Custom Profiles. its a pretty big complaint from the community, but we make due. to filter out unwanted content in sonarr, navigate to Settings -> Profiles then look for Release Profiles at the bottom of the screen. click the + icon and add this line to the Must Not Contain (find more info [here](https://trash-guides.info/Sonarr/Sonarr-Release-Profile-RegEx/#golden-rule)):
+
+    /^(?=.*(1080|720))(?=.*((x|h)[ ._-]?265|hevc)).*/i
+
+it will look like this when u are done:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+this regex Release Profile eliminates x265 from my 1080p/720p downloads
+
+do the same thing again by clicking the + icon and adding a Must Not Contain filter for Dolby Vision without and HDR10 fallback:
+
+    /^(?!.*(HDR|HULU|REMUX))(?=.*\b(DV|Dovi|Dolby[- .]?Vision)\b).*/i
+
+now it should look like this:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+done. we dont need to apply these to our Quality Profiles bc in sonarr thats done automatically
+Unpackerr
+
+this software is necessary bc sometimes we get downloads which are packaged as .rar in a bunch of files with no video file at all. these are broken up that way so they can be downloaded faster and re-packaged upon completion, which breaks our full automation. no worries, navigate to Apps in our truenas and search for, then install, Unpackerr.
+
+first, we need to pass some arguments into the container for unpackerr. the instructions on what we are doing is [here](https://github.com/davidnewhall/unpackerr#sonarr). these variables allow unpackerr to talk to sonarr and radarr. click through to step 3 and click the Add button six times to add Environment Variables. make yours look like mine, substituting your url and api keys:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+remember, the URL value should be your url, not mine, and the API key is copied from each app in Settings -> General -> Security -> API key
+
+during the install we need to map the qbit dataset in step 5 Storage and Persistence. make it look like this, just as we did before in qbit:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+mapping the dataset so unpackerr can see our downloads
+Media Server
+
+i use emby, you can use whatever you wish. navigate to Apps in truenas and search for then install emby.
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+we want the one in the middle, from truecharts
+
+at Step 5 Storage and Persistence we want to add both our movies and tv folders, like so:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+mounting both datasets so emby can see our media
+
+launch emby, then set your display language, username and password, and when you get to Setup Media Libraries, click + New Library. Set the Content Type to match the folder (Movies for /movies and TV Shows for /tv). click on the +next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+if u want, u can add more Movie Metadata Downloaders and Move Image Fetchers by checking all the boxes to make sure everything is tagged correctly
+
+do the same thing for your second library for tv shows:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
+now it should look like this:
+
+
+r/truenas - Full Automated *arr Suite on TrueNAS Scale (part 2)
+
