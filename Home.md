@@ -43,7 +43,7 @@ we also need to add a sub-folder to our qbit dataset. this is done through the c
 
     mkdir /mnt/tank/qbit/torrents
 
-remember, my pool is names tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
+remember, my pool is named tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png)
