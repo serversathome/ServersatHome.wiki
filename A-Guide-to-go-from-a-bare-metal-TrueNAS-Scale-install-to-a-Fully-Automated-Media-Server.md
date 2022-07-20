@@ -41,7 +41,7 @@ our first dataset
 
 now add two more datasets named "tv" and "movies" both using the Insensitive setting just like above. remember to click on the three dots next to Tank each time.
 
-we also need to add a sub-folder to our qbit dataset. this is done through the command line. dont panic. navigate to System Settings -> Shell. copy and paste the line below into the shell (to paste into the shell after copying the line, hit Shift+Insert):
+we also need to add a sub-folder to our qbit dataset. this is done through the command line. dont panic. navigate to **System Settings** -> **Shell**. copy and paste the line below into the shell (to paste into the shell after copying the line, hit Shift+Insert):
 
     mkdir /mnt/tank/qbit/torrents
 
@@ -73,7 +73,7 @@ a full arr suite is composed of many apps that all talk to each other to automat
 
 # Prowlarr
 
-lets add our first app. navigate to Apps -> Available Applications, then type prowlarr in the search box. click the Install button. name the application prowlarr and keep clicking next without changing any settings. if we navigate back to Installed Applications we can see prowlarr being installed:
+lets add our first app. navigate to **Apps** -> **Available Applications**, then type prowlarr in the search box. click the **Install** button. name the application prowlarr and keep clicking next without changing any settings. if we navigate back to **Installed Applications** we can see prowlarr being installed:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179784907-c9620247-6ba0-438a-bee8-b3eaa299f208.png)
@@ -84,7 +84,7 @@ once its installed it should look like this:
 ![image](https://user-images.githubusercontent.com/109609649/179785116-1ae525f3-421d-4d26-a325-c99e282fd20d.png)
 successfully up and running
 
-click Open. your screen should look like this:
+click **Open**. your screen should look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179785047-ac576cc9-705d-4fd7-93f0-5b3ad0b8aabf.png)
 
@@ -92,17 +92,17 @@ from here, we want to add indexers. i cant help you with this, since this is whe
 
 # qBittorrent
 
-next, lets add our download client, abbreviated qbit from here on. just like prowlarr, navigate to Apps -> Available Applications, search for qbittorrent, and install. we need to change some things during the install, so pay attention!
+next, lets add our download client, abbreviated qbit from here on. just like prowlarr, navigate to **Apps** -> **Available Applications**, search for qbittorrent, and install. we need to change some things during the install, so pay attention!
 
 ![image](https://user-images.githubusercontent.com/109609649/179785393-7b134e29-5c35-4ea8-9bb4-d78844235851.png)
 you will see two options; we want the one on the right that comes from truecharts and has the yellow label
 
-name the application "qbittorrent" and click Next until you reach step 4, Storage and Persistence. this is where we need to give qbit access to the dataset we created earlier. you see, all of these apps are actually containers, which function like tiny digital islands. they cant see anything outside themselves and we have to allow them some access to the outside world. click Add on the Configure Additional App Storage line and add our qbit dataset like so:
+name the application "qbittorrent" and click **Next** until you reach step 4, **Storage and Persistence**. this is where we need to give qbit access to the dataset we created earlier. you see, all of these apps are actually containers, which function like tiny digital islands. they cant see anything outside themselves and we have to allow them some access to the outside world. click **Add** on the **Configure Additional App Storage** line and add our qbit dataset like so:
 
 ![image](https://user-images.githubusercontent.com/109609649/179785469-4b57202c-35ed-49c3-b7d5-c72e4e10fd49.png)
 make yours look like this
 
-click all the way through without changing anything else and click Save at the bottom.
+click all the way through without changing anything else and click **Save** at the bottom.
 
 Now open qbit. youll get this screen:
 
@@ -115,7 +115,7 @@ highlight the ip address in the search bar and hit enter.
 ![image](https://user-images.githubusercontent.com/109609649/179785593-da7b695d-39b3-488d-9ca6-efa6d5b0fe5d.png)
 now it looks like this
 
-the user name is admin and the password is adminadmin. click on the cog icon or click Tools -> Options in the tool bar. make your tabs look like this (if its not pictured, it is unchanged):
+the user name is _admin_ and the password is _adminadmin_. click on the cog icon or click **Tools** -> **Options** in the tool bar. make your tabs look like this (if its not pictured, it is unchanged):
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179785738-0a36ccce-b0a3-48bd-aae0-3749502ff16c.png)
@@ -131,17 +131,17 @@ uncheck the Torrent Queuing option
 ![image](https://user-images.githubusercontent.com/109609649/179786346-c6fbf9a9-8d76-406a-ac1f-8305fd3a3325.png)
 add the option to reannounce upon port change
 
-remember to click Save at the bottom after changing these settings.
+remember to click **Save** at the bottom after changing these settings.
 
 # Radarr
 
-lets get our first automation app. repeat the steps above to install the radarr app. name the app "radarr" and click to step 5: Storage and Persistence. we need to add two datasets this time: qbit and movies, like below (that means we need to click the Add button twice):
+lets get our first automation app. repeat the steps above to install the radarr app. name the app "radarr" and click to step 5: **Storage and Persistence**. we need to add two datasets this time: qbit and movies, like below (that means we need to click the Add button twice):
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179786409-893a9638-4352-42f6-a344-ea22e1cec9f4.png)
 doing a double dataset mount so radarr can see our qbit and movies folder at the same time
 
-click all the way through and Save without changing anything else.
+click all the way through and **Save** without changing anything else.
 
 open radarr and you should be greeted with this screen:
 
@@ -149,7 +149,7 @@ open radarr and you should be greeted with this screen:
 ![image](https://user-images.githubusercontent.com/109609649/179786485-3b8a0013-42c9-4303-bd5d-451a7eeda3eb.png)
 good job so far!
 
-we need to do a few things. first, lets connect qbit. navigate to Settings -> Download Clients and hit the big "+" icon. select qBittorrent from the bottom right:
+we need to do a few things. first, lets connect qbit. navigate to **Settings** -> **Download Clients** and hit the big "+" icon. select qBittorrent from the bottom right:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179786534-7dccf915-89f6-4eee-bd6b-6d3925cdba19.png)
@@ -157,19 +157,19 @@ you need to make yours look kinda like mine.
 
 ![image](https://user-images.githubusercontent.com/109609649/179786604-8afc3136-762c-4736-9133-3626de3efca5.png)
 
-lets note a few changes. under Host you need to type the IP you see on your URL bar on your internet browser, not the one i typed in. the Port should be the qbit port, which should be 10095 if u followed along so far without changing anything during the qbit install. remember the username from before is admin and the password is adminadmin unless u changed it. leave everything else the same. click Test, then when you get the green check click Save.
+lets note a few changes. under Host you need to type the IP you see on your URL bar on your internet browser, not the one i typed in. the Port should be the qbit port, which should be 10095 if u followed along so far without changing anything during the qbit install. remember the username from before is _admin_ and the password is _adminadmin_ unless u changed it. leave everything else the same. click **Test**, then when you get the green check click **Save**.
 
 we should now see this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179787138-966f7d0a-0ae2-409b-8550-29eec261eec3.png)
 its all good so far
 
-now, we need to let radarr see our qbit folder, since it cant yet from its digital island. right underneath the qBittorrent icon, we see Remote Path Mappings. click the + icon on the right side and make yours look like mine:
+now, we need to let radarr see our qbit folder, since it cant yet from its digital island. right underneath the qBittorrent icon, we see **Remote Path Mappings**. click the + icon on the right side and make yours look like mine:
 
 ![image](https://user-images.githubusercontent.com/109609649/179787179-e5e0c48c-839c-4459-8106-1a341c854f0d.png)
 now our radarr can move completed torrents from the qbit folder to the movies folder
 
-to make radarr and prowlarr talk to eachother, we need to do one more thing. open prowlarr in a new tab and navigate to Settings -> Apps and click the + symbol under Applications.
+to make radarr and prowlarr talk to eachother, we need to do one more thing. open prowlarr in a new tab and navigate to **Settings** -> **Apps** and click the + symbol under Applications.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179787232-b890f449-487c-4615-bc6b-a0f53fd00e14.png)
@@ -177,7 +177,7 @@ select radarr
 
 make your screen look like mine, changing the IP to whatever your IP is but leave the numbers at the end the same!! those are the port numbers (the ones after the : ) and need to stay the same. so your line should read something like "http://{your IP address}:9696" for the Prowlarr Server.
 
-to get the ApiKey we need to go to the tab with radarr open and navigate to Settings -> General and look under the Security heading for the api key. the copy button is the one to the left of the red button that looks like two pieces of paper stacked on top of eachother.
+to get the ApiKey we need to go to the tab with radarr open and navigate to **Settings** -> **General** and look under the **Security** heading for the api key. the copy button is the one to the left of the red button that looks like two pieces of paper stacked on top of eachother.
 
 ![image](https://user-images.githubusercontent.com/109609649/179787282-97ad4203-fe9c-4fd9-88c4-ce12d7a965ec.png)
 copy the api key and paste it in prowlarr
@@ -186,20 +186,20 @@ copy the api key and paste it in prowlarr
 ![image](https://user-images.githubusercontent.com/109609649/179787322-2cbd7247-56c9-46cc-96d1-f4c874e67b75.png)
 make it look like this, only with your IP and ApiKey
 
-click Test then when u get the green check, click Save. now go back to radarr.
+click **Test** then when u get the green check, click **Save**. now go back to radarr.
 
-to allow radarr to see our movies folder, navigate to Settings -> Media Management then look for root folders at the bottom and click Add Root Folder and select the "movies" folder from the list. also check the box at the top to allow radarr to rename your movies:
+to allow radarr to see our movies folder, navigate to **Settings** -> **Media Management** then look for root folders at the bottom and click **Add Root Folder** and select the "movies" folder from the list. also check the box at the top to allow radarr to rename your movies:
 
 ![image](https://user-images.githubusercontent.com/109609649/179787488-323cd048-18b5-45f0-be00-1c3b69c1cb25.png)
 adding our movies folder and auto-renaming our downloads
 
-there are some changes we are going to want to make inside radarr to ensure we only get good quality material. navigate to Settings -> Custom Formats. we need to create some custom formats as shown by [Trash Guides](https://trash-guides.info/Radarr/Radarr-import-custom-formats/). im going to show you some of mine, which (for my 1080p profile) only downloads x264/h264 and prefers freeleech.
+there are some changes we are going to want to make inside radarr to ensure we only get good quality material. navigate to **Settings** -> **Custom Formats**. we need to create some custom formats as shown by [Trash Guides](https://trash-guides.info/Radarr/Radarr-import-custom-formats/). im going to show you some of mine, which (for my 1080p profile) only downloads x264/h264 and prefers freeleech.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179787534-44074835-57b6-48de-8577-a10bf91f05f0.png)
-the first box eliminates dolby vision bc it will look green on your tv if u dont have dolby vision; the second prioritizes freeleech releases; the third prefers x264 encodes to guarantee compatibility on most devices; the fourth block x265 from being downloaded at all
+the first box eliminates dolby vision bc it will look green on your tv if u dont have dolby vision; the second prioritizes freeleech releases; the third prefers x264 encodes to guarantee compatibility on most devices; the fourth blocks x265 from being downloaded at all
 
-to do this, click the + icon in Custom Formats, then Import in the bottom left corner. youll get a box asking you to copy and paste some stuff in it, like this:
+to do this, click the + icon in **Custom Formats**, then **Import** in the bottom left corner. youll get a box asking you to copy and paste some stuff in it, like this:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179787929-aa77dbf5-e497-4010-89d5-8155c29fff8b.png)
@@ -213,12 +213,12 @@ this is to eliminate the x265 from downloads
 
 youll want to add your own stuff. i recommend what ive added on mine. dont go crazy or youll have a hard time finding releases that meet all your criteria. the previous link to trashguides has lots of other custom formats to choose from. add the ones you want like we just did to eliminate x265.
 
-now we need to apply our custom formats to our profiles. navigate to Profiles -> 1080p-HD and make yours look like mine:
+now we need to apply our custom formats to our profiles. navigate to **Profiles** -> **1080p-HD** and make yours look like mine:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179788116-96b4ed18-bb4c-4a66-bb66-de773503b4f6.png)
 
-the scoring system is necessary to determine whats important for radarr to look for. by giving DV (WEBDL) a score of -10000 im telling radar i really dont want that format. giving a positive score to x264 and FreeLeech tells radar to look for those most of all. leaving the minimum custom tells radarr that while i prefer x264 and freeleech, if those arent available take whatever u can find that *isnt* DV or x265 (which would drop the score below 0 and therefore below the threshold for downloading).
+the scoring system is necessary to determine whats important for radarr to look for. by giving DV (WEBDL) a score of -10000 im telling radar i _really_ dont want that format. giving a positive score to x264 and FreeLeech tells radar to look for those most of all. leaving the minimum custom set to 0 tells radarr that while i prefer x264 and freeleech, if those arent available take whatever u can find that _isnt_ DV or x265 (which would drop the score below 0 and therefore below the threshold for downloading).
 
 these settings only apply to 1080p since 4k encodes in x265. this is my Ultra-HD profile:
 
@@ -230,7 +230,7 @@ notice how x265 and x264 are both scored 0? it means radarr will ignore those ru
 
 good news. the people who wrote radarr also wrote sonarr. not only does it look exactly the same, the install process is exactly the same. follow the steps for radarr above and install sonarr, then go into prowlarr and add it as an app, just like before (except this time the port for your sonarr server is 8989). also be sure to add your root folder /tv in Media Management.
 
-unfortunately, sonarr does not have Custom Profiles. its a pretty big complaint from the community, but we make due. to filter out unwanted content in sonarr, navigate to Settings -> Profiles then look for Release Profiles at the bottom of the screen. click the + icon and add this line to the Must Not Contain (find more info [here](https://trash-guides.info/Sonarr/Sonarr-Release-Profile-RegEx/#golden-rule)):
+unfortunately, sonarr does not have Custom Profiles. its a pretty big complaint from the community, but we make due. to filter out unwanted content in sonarr, navigate to **Settings** -> **Profiles** then look for **Release Profiles** at the bottom of the screen. click the + icon and add this line to the **Must Not Contain** (find more info [here](https://trash-guides.info/Sonarr/Sonarr-Release-Profile-RegEx/#golden-rule)):
 
     /^(?=.*(1080|720))(?=.*((x|h)[ ._-]?265|hevc)).*/i
 
@@ -254,12 +254,12 @@ done. we dont need to apply these to our Quality Profiles bc in sonarr thats don
 
 this software is necessary bc sometimes we get downloads which are packaged as .rar in a bunch of files with no video file at all. these are broken up that way so they can be downloaded faster and re-packaged upon completion, which breaks our full automation. no worries, navigate to Apps in our truenas and search for, then install, Unpackerr.
 
-first, we need to pass some arguments into the container for unpackerr. the instructions on what we are doing is [here](https://github.com/davidnewhall/unpackerr#sonarr). these variables allow unpackerr to talk to sonarr and radarr. click through to step 3 and click the Add button six times to add Environment Variables. make yours look like mine, substituting your url and api keys:
+first, we need to pass some arguments into the container for unpackerr. the instructions on what we are doing is [here](https://github.com/davidnewhall/unpackerr#sonarr). these variables allow unpackerr to talk to sonarr and radarr. click through to step 3: **Container Configuration** and click the **Add** button six times to add Environment Variables. make yours look like mine, substituting your url and api keys:
 
 ![image](https://user-images.githubusercontent.com/109609649/179788380-0edb1cda-c43c-4f31-980e-45cbd6395a3a.png)
 remember, the URL value should be your url, not mine, and the API key is copied from each app in Settings -> General -> Security -> API key
 
-during the install we need to map the qbit dataset in step 5 Storage and Persistence. make it look like this, just as we did before in qbit:
+during the install we need to map the qbit dataset in step 5 **Storage and Persistence**. make it look like this, just as we did before in qbit:
 
 ![image](https://user-images.githubusercontent.com/109609649/179788413-694d7b87-35dd-4346-8b0a-38541658c9b1.png)
 mapping the dataset so unpackerr can see our downloads
@@ -271,13 +271,13 @@ i use emby, you can use whatever you wish. navigate to Apps in truenas and searc
 ![image](https://user-images.githubusercontent.com/109609649/179788483-3b539f38-9e7b-4d65-a4f2-d5beda0c2be5.png)
 we want the one in the middle, from truecharts
 
-at Step 5 Storage and Persistence we want to add both our movies and tv folders, like so:
+at Step 5 **Storage and Persistence** we want to add both our movies and tv folders, like so:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179788537-004d9cdb-2534-49dd-830f-bf09e00a133c.png)
 mounting both datasets so emby can see our media
 
-launch emby, then set your display language, username and password, and when you get to Setup Media Libraries, click + New Library. Set the Content Type to match the folder (Movies for /movies and TV Shows for /tv). click on the +next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
+launch emby, then set your display language, username and password, and when you get to **Setup Media Libraries**, click + New Library. Set the Content Type to match the folder (Movies for /movies and TV Shows for /tv). click on the + next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179788581-bb9690ca-6218-4b8b-ae08-4dfa505ff5d7.png)
@@ -292,13 +292,13 @@ now it should look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179788666-e92d632b-47ee-445b-84d6-44b1f3dd345b.png)
 
-click through the rest of the settings leaving everything set to defaults. login with the username and password you selected and u arrive at the home screen. you will probably see a spinning blue circle in the middle of the page. to stop this from happening in the future, click the cog wheel in the top right corner, then Home Screen in the left pane, and on Section 4 change Live TV to None.
+click through the rest of the settings leaving everything set to defaults. login with the username and password you selected and u arrive at the home screen. you will probably see a spinning blue circle in the middle of the page. to stop this from happening in the future, click the **cog wheel** in the top right corner, then **Home Screen** in the left pane, and on **Section 4** change Live TV to None.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179789277-e7d80f73-f866-4173-94e1-7fd5a127027a.png)
 eliminate the spinning blue circle like so
 
-now navigate to Dashboard on the left side pane and restart the emby server to complete the install.
+now navigate to **Dashboard** on the left side pane and restart the emby server to complete the install.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179789333-6adaaba2-42bc-4c71-9599-70105979a817.png)
@@ -332,7 +332,7 @@ luckily for me, [truecharts](https://www.youtube.com/c/TrueCharts/videos) has co
 
 i wont get into the "which is the best VPN provider" argument here. i like mullvad bc its super anonymous, allows multiple forms of payment, and is the only one who didnt ask me to sign up for years at a time and pay upfront. i paid 5 euros once to try it for a month, and it stays at that rate no matter what. thats what sold me.
 
-to use mullvad, sign up and click Managed Devices and Ports.
+to use mullvad, sign up and click **Managed Devices and Ports**.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179789535-c8b3a479-6118-4e07-8306-fd88eddd81fc.png)
@@ -343,7 +343,7 @@ find this line on the next screen to make a wireguard config file:
 ![image](https://user-images.githubusercontent.com/109609649/179789639-ca748644-1c5c-48d0-8d40-9e62c38e1133.png)
 wireguard is what we want
 
-click Generate a WireGuard Key in step 2, then select switzerland and a city and all servers. once those are selected, click Download Zip Archive.
+click **Generate a WireGuard Key** in step 2, then select switzerland and a city and all servers. once those are selected, click **Download Zip Archive**.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179789705-ef8437f9-e7ad-4ba1-bacc-93c89fad5315.png)
@@ -370,27 +370,27 @@ once all this is done, we need to configure our qbit to access the new wireguard
 
 now using the wireguard wg0 network interface only on IPv4 addresses
 
-this next part is optional, but its pretty easy and will make a big speed difference. we are going to port forward through mullvad to get better upload speeds. go back to your Mullvad Account Page -> Manage Devices and Ports. at the bottom, youll see a section on Port Forwarding. make yours look like this:
+this next part is optional, but its pretty easy and will make a big speed difference. we are going to port forward through mullvad to get better upload speeds. go back to your **Mullvad Account Page** -> **Manage Devices and Ports**. at the bottom, youll see a section on **Port Forwarding**. make yours look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179970099-fa08281f-95b6-4144-95ea-9408334ef4d2.png)
 these settings are already gone, so dont try to steal them
 
-my device was named Available Firefly by mullvad, but yours will be named something else. once you click the green Add Port button, your device will now look like this:
+my device was named Available Firefly by mullvad, but yours will be named something else. once you click the green **Add Port** button, your device will now look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179967807-cca6947f-4cd2-4a92-afd6-fcbb317b4ee7.png)
 now showing the new port
 
-those 5 numbers underneath Forwarded Ports is your port number. we are going to copy+paste that in 3 places. first, we need to tell qbit that is our port from now on. go back to qBittorrent -> Settings -> Connection, and add it in the Listening Port section:
+those 5 numbers underneath Forwarded Ports is your port number. we are going to copy+paste that in 3 places. first, we need to tell qbit that is our port from now on. go back to qBittorrent -> **Settings** -> **Connection**, and add it in the **Listening Port** section:
 
 ![image](https://user-images.githubusercontent.com/109609649/179968425-4135bbf1-b1c0-4826-88cb-9ba28a827038.png)
 our new port
 
-now go to your truenas webgui -> Apps -> qBittorrent, click on the 3 vertical dots next to the Active label, then click Edit. scroll down until u get to the Networking and Services section, and add the new port under the TCP Torrent Service and UDP Torrent Service:
+now go to your truenas webgui -> **Apps** -> **qBittorrent**, click on the 3 vertical dots next to the Active label, then click **Edit**. scroll down until u get to the **Networking and Services** section, and add the new port under the **TCP Torrent Service** and **UDP Torrent Service**:
 
 ![image](https://user-images.githubusercontent.com/109609649/179969112-75f776ac-fa2e-4fbb-a9f7-e44223112c91.png)
 add the port in both places
 
-scroll all the way to the bottom and click Save.
+scroll all the way to the bottom and click **Save**.
 
 
 # All Done!
