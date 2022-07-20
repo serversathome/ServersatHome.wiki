@@ -370,6 +370,13 @@ once all this is done, we need to configure our qbit to access the new wireguard
 
 now using the wireguard wg0 network interface only on IPv4 addresses
 
+this next part is optional, but its pretty easy and will make a big speed difference. we are going to port forward through mullvad to get better upload speeds. go back to your Mullvad Account Page -> Manage Devices and Ports. at the bottom, youll see a section on Port Forwarding. make yours look like this:
+
+![image](https://user-images.githubusercontent.com/109609649/179967391-5988bc6a-d87a-42f9-a3b2-8b389c4fee13.png)
+these settings are already gone, so dont try to steal them
+
+
+
 # All Done!
 
 there are tons of more cool things u can do with this software suite. feel free to peruse the trash guides and other resources to tap the full potential of the arr suite.
