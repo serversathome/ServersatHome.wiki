@@ -387,7 +387,10 @@ our new port
 
 now go to your truenas webgui -> Apps -> qBittorrent, click on the 3 vertical dots next to the Active label, then click Edit. scroll down until u get to the Networking and Services section, and add the new port under the TCP Torrent Service and UDP Torrent Service:
 
+![image](https://user-images.githubusercontent.com/109609649/179969112-75f776ac-fa2e-4fbb-a9f7-e44223112c91.png)
+add the port in both places
 
+scroll all the way to the bottom and click Save.
 
 
 # All Done!
