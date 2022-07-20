@@ -375,7 +375,7 @@ this next part is optional, but its pretty easy and will make a big speed differ
 ![image](https://user-images.githubusercontent.com/109609649/179970099-fa08281f-95b6-4144-95ea-9408334ef4d2.png)
 these settings are already gone, so dont try to steal them
 
-my device was name Available Firefly by mullvad, but yours will be named something else. once you click the green Add Port button, your device will now look like this:
+my device was named Available Firefly by mullvad, but yours will be named something else. once you click the green Add Port button, your device will now look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179967807-cca6947f-4cd2-4a92-afd6-fcbb317b4ee7.png)
 now showing the new port
