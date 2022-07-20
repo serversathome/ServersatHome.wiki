@@ -375,6 +375,19 @@ this next part is optional, but its pretty easy and will make a big speed differ
 ![image](https://user-images.githubusercontent.com/109609649/179967391-5988bc6a-d87a-42f9-a3b2-8b389c4fee13.png)
 these settings are already gone, so dont try to steal them
 
+my device was name Available Firefly by mullvad, but yours will be named something else. once you click the green Add Port button, your device will now look like this:
+
+![image](https://user-images.githubusercontent.com/109609649/179967807-cca6947f-4cd2-4a92-afd6-fcbb317b4ee7.png)
+now showing the new port
+
+those 5 numbers underneath Forwarded Ports is your port number. we are going to copy+paste that in 3 places. first, we need to tell qbit that is our port from now on. go back to qBittorrent -> Settings -> Connection, and add it in the Listening Port section:
+
+![image](https://user-images.githubusercontent.com/109609649/179968425-4135bbf1-b1c0-4826-88cb-9ba28a827038.png)
+our new port
+
+now go to your truenas webgui -> Apps -> qBittorrent, click on the 3 vertical dots next to the Active label, then click Edit. scroll down until u get to the Networking and Services section, and add the new port under the TCP Torrent Service and UDP Torrent Service:
+
+
 
 
 # All Done!
