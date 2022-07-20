@@ -372,7 +372,7 @@ now using the wireguard wg0 network interface only on IPv4 addresses
 
 this next part is optional, but its pretty easy and will make a big speed difference. we are going to port forward through mullvad to get better upload speeds. go back to your Mullvad Account Page -> Manage Devices and Ports. at the bottom, youll see a section on Port Forwarding. make yours look like this:
 
-![image](https://user-images.githubusercontent.com/109609649/179967391-5988bc6a-d87a-42f9-a3b2-8b389c4fee13.png)
+![image](https://user-images.githubusercontent.com/109609649/179970099-fa08281f-95b6-4144-95ea-9408334ef4d2.png)
 these settings are already gone, so dont try to steal them
 
 my device was name Available Firefly by mullvad, but yours will be named something else. once you click the green Add Port button, your device will now look like this:
