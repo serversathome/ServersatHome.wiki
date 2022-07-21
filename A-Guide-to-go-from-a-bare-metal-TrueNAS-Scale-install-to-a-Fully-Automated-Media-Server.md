@@ -53,8 +53,8 @@ it should now look like this
 
 since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [truetool](https://github.com/truecharts/truetool) is th go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _control_+_insert_) this line:
 
-> cd /
-> git clone https://github.com/truecharts/truetool.git
+    cd /
+    git clone https://github.com/truecharts/truetool.git
 
 now, navigate to **System Settings** -> **Advanced** -> **Cron Jobs**, and click the **Add** button. a warning box will pop up, click **Close** to continue.
 
