@@ -51,6 +51,16 @@ remember, my pool is named tank. if yours is something else, you need to replace
 ![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png)
 it should now look like this
 
+since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [truetool](https://github.com/truecharts/truetool) is th go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _control_+_insert_) this line:
+
+> cd /
+> git clone https://github.com/truecharts/truetool.git
+
+now, navigate to **System Settings** -> **Advanced** -> **Cron Jobs**, and click the **Add** button. a warning box will pop up, click **Close** to continue.
+
+![image](https://user-images.githubusercontent.com/109609649/180285922-1c6102e0-143c-4570-86a7-fd00d7550eea.png)
+make yours look like this, but dont worry about changing the schedule. i just did that for fun.
+
 # Overview
 
 a full arr suite is composed of many apps that all talk to each other to automate your life. this is what they are and what they do
