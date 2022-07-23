@@ -179,11 +179,6 @@ we should now see this:
 ![image](https://user-images.githubusercontent.com/109609649/179787138-966f7d0a-0ae2-409b-8550-29eec261eec3.png)
 its all good so far
 
-now, we need to let radarr see our qbit folder, since it cant yet from its digital island. right underneath the qBittorrent icon, we see **Remote Path Mappings**. click the + icon on the right side and make yours look like mine:
-
-![image](https://user-images.githubusercontent.com/109609649/179787179-e5e0c48c-839c-4459-8106-1a341c854f0d.png)
-now our radarr can move completed torrents from the qbit folder to the movies folder
-
 to make radarr and prowlarr talk to eachother, we need to do one more thing. open prowlarr in a new tab and navigate to **Settings** -> **Apps** and click the + symbol under Applications.
 
 
