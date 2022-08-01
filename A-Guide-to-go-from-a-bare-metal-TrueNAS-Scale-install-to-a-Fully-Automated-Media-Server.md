@@ -339,6 +339,8 @@ Now we need to add our servers for radarr and sonarr.
 ![image](https://user-images.githubusercontent.com/109609649/182056099-5648e1ba-3112-4143-bba4-986692dfc9d3.png)
 
 first click the box for **Default Server** and leave the one for 4K server empty. that is for people who run one copy of radarr for 4k and another for 1080p content. enter a name for the server (i usually just use radarr/sonarr) and then enter its IP address. remember to go to **Settings** -> **General** in radarr/sonarr for the API key and copy and paste it over just like before.
+![image](https://user-images.githubusercontent.com/109609649/182056717-be6198e8-8a31-4ca4-bd0c-24f0950edbdf.png)
+
 
 after you enter the API key click **Test** to populate the boxes for Quality Profile and Root Folder. then click **Add Server** and youre done. once you add radarr and sonarr the same way.
 
