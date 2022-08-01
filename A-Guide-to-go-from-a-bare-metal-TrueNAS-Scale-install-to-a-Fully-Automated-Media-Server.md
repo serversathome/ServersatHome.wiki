@@ -86,6 +86,8 @@ a full arr suite is composed of many apps that all talk to each other to automat
 
 * Flaresolverr - an app that helps us get to indexers which are protected by cloudflare
 
+* Jellyseerr - a single interface for both radarr/sonarr which also does recommendations
+
 # Prowlarr
 
 lets add our first app. navigate to **Apps** -> **Available Applications**, then type prowlarr in the search box. click the **Install** button. name the application prowlarr and keep clicking next without changing any settings. if we navigate back to **Installed Applications** we can see prowlarr being installed:
@@ -315,6 +317,31 @@ now navigate to **Dashboard** on the left side pane and restart the emby server 
 restart, close the tab, then reopen it in about a minute
 
 now emby is up and running. to watch content on a tv in your house on your home network, download the emby app from wherever your tv gets apps from. when u start the emby app, manually add a server, dont click Emby Connect. type in the ip address of your truenas server (for me it would look like http://192.168.1.215/) and use the default port of 8096. once its connected you should see the sign-in screen with your name on it. if not, use the manual login and type the username and password you set up earlier.
+
+# Jellyseerr
+
+you dont exactly need jellyseerr (or overseerr if u decide to go for plex) but i love the interface and it can slightly simplify some things if this is the first time youve seen some of this software. install jellyseerr by searching for it in the **Available Apps** tabs on the **Apps** page.
+
+we need to make 2 changes during install. the first is selecting "emby" from the drop-down box during step 3 **Container Configuration.**
+![image](https://user-images.githubusercontent.com/109609649/182055319-db5e027e-40f5-4811-827a-a0080949827f.png)
+
+next we need to mount our media folders the exact way we did before for emby on step 5 **Storage and Persistence**
+![image](https://user-images.githubusercontent.com/109609649/182055441-d6ec4e52-a833-40fd-990b-5420ac7dd15f.png)
+
+leave everything else alone and click **Next** all the way through and then click **Save.**
+
+now, launch the app. when it prompts you to sign in, select **Sign in with emby**. enter the ur you see in the address bar when you open emby, which in our case is http://192.168.1.215:10079, and use your emby username and password to sign in. the email you use doesnt matter at all - feel free to fake it. click **Continue**.
+
+next, click the button to **Sync Libraries** and when you get the option, slide the button for both TV and Movies then click the button for **Start Scan**, then click **Continue**.
+![image](https://user-images.githubusercontent.com/109609649/182056034-17131f7a-9fa0-400f-81b6-0106daba00fb.png)
+
+Now we need to add our servers for radarr and sonarr.
+![image](https://user-images.githubusercontent.com/109609649/182056099-5648e1ba-3112-4143-bba4-986692dfc9d3.png)
+
+first click the box for **Default Server** and leave the one for 4K server empty. that is for people who run one copy of radarr for 4k and another for 1080p content. enter a name for the server (i usually just use radarr/sonarr) and then enter its IP address. remember to go to **Settings** -> **General** in radarr/sonarr for the API key and copy and paste it over just like before.
+
+after you enter the API key click **Test** to populate the boxes for Quality Profile and Root Folder. then click **Add Server** and youre done. once you add radarr and sonarr the same way.
+
 
 # Its all good so far
 
