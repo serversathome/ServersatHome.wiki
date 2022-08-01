@@ -330,7 +330,7 @@ next we need to mount our media folders the exact way we did before for emby on 
 
 leave everything else alone and click **Next** all the way through and then click **Save.**
 
-now, launch the app. when it prompts you to sign in, select **Sign in with emby**. enter the ur you see in the address bar when you open emby, which in our case is http://192.168.1.215:10079, and use your emby username and password to sign in. the email you use doesnt matter at all - feel free to fake it. click **Continue**.
+now, launch the app. when it prompts you to sign in, select **Sign in with emby**. enter the IP you see in the address bar when you open emby, which in our case is http://192.168.1.215:10079, and use your emby username and password to sign in. the email you use doesnt matter at all - feel free to fake it. click **Continue**.
 
 next, click the button to **Sync Libraries** and when you get the option, slide the button for both TV and Movies then click the button for **Start Scan**, then click **Continue**.
 ![image](https://user-images.githubusercontent.com/109609649/182056034-17131f7a-9fa0-400f-81b6-0106daba00fb.png)
