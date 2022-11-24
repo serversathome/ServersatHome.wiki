@@ -114,9 +114,40 @@ now select our root CA from the **Signing Certificate Authority** box as shown b
 
 ![image](https://user-images.githubusercontent.com/109609649/203827165-22a99b9a-d63a-4162-ae34-f7c138e39860.png)
 
-remember this screen? you already know what to fill out. a note here, this is the pain in the butt part about openvpn - we have to do this for every.single.device that wants to connect. its kind of tedious.
+remember this screen? you already know what to fill out. a note here, this is the pain in the butt part about openvpn - we have to do this for _every single device_ that wants to connect. its kind of tedious.
 
 ![image](https://user-images.githubusercontent.com/109609649/203827367-e35d4c53-8df7-4ec0-b1ba-c1980ad79454.png)
 
 leave everything else set to the defaults and click **Save** at the end.
+
+![image](https://user-images.githubusercontent.com/109609649/203827732-78cae685-c6f5-4924-8f47-a5fc5e906642.png)
+
+now your **Certificates** section should show john_smith's new cert at the bottom.
+
+## From the Client Side
+
+now what? we have a cert for a client, but how do they use it?
+
+go back to the **Network** tab and click the word **RUNNING** in the Open VPN section.
+
+![image](https://user-images.githubusercontent.com/109609649/203828128-d6935d2e-db35-4e9a-8278-401fe50731fd.png)
+
+click the **Download Client Config** button in the bottom right corner and find our new john_smith cert.
+
+![image](https://user-images.githubusercontent.com/109609649/203828244-1805df81-21c5-4390-b39d-33d18d8f1304.png)
+
+![image](https://user-images.githubusercontent.com/109609649/203828298-de5e55ea-bdca-4b5a-bb26-7c0f711b70be.png)
+
+click Save and it will download it to your local computer. we're not done yet.
+
+![image](https://user-images.githubusercontent.com/109609649/203828448-253de3d7-764a-4622-93ee-c55de141a865.png)
+
+we're going to see a file that looks like this. we need to right-click it and open it with a text editor. this is what you are going to see:
+
+![image](https://user-images.githubusercontent.com/109609649/203828561-9f565225-1d3a-45cc-84a7-d364a794fdf2.png)
+
+the problem is on line 5. openvpn is broken in truenas scale. line 5 should be the FQDN we entered earlier. notice how it says "192.168.1.151" in the picture? thats the address of my truenas server on my network. this is the wrong value. we need to correct it and then save the file. to follow the example we have been using, enter the FQDN from the certs we typed here:
+
+
+
 
