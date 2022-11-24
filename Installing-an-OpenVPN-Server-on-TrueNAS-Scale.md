@@ -218,3 +218,22 @@ install the app, giving it whatever name you want. the only thing you have to ch
 
 ![image](https://user-images.githubusercontent.com/109609649/203844684-845f91dd-4eed-45bb-915c-da4e817b020c.png)
 
+open the app once its installed and youll be greeted by this page:
+
+![image](https://user-images.githubusercontent.com/109609649/203844859-f0809a59-02aa-49f8-b75c-ebd6eb0c2e97.png)
+
+use the admin password you entered during setup and youll be brought to the gui manager.
+
+![image](https://user-images.githubusercontent.com/109609649/203844950-b5a8ed2b-f2b2-4172-a9ce-069b925a0bde.png)
+
+click **+ New** to add clients and the buttons give you an option for a QR code or a downloadable key (just like openvpn except we dont have to edit anything). the sliders allow you to block a connection temporarily, or u can use the trash can to permanently revoke a cert.
+
+your clients need the wireguard client installed, which they can download from wireguards website:
+
+![image](https://user-images.githubusercontent.com/109609649/203845535-c266bd46-4700-4e95-ac1a-a09df9ac19e6.png)
+
+just like openvpn, once they have the key you send them they click **Import tunnel(s) from file**, locate the key, and then activate to connect to the server.
+
+![image](https://user-images.githubusercontent.com/109609649/203845645-eb2e8844-6021-4b8e-bedd-557d00a91736.png)
+
+![image](https://user-images.githubusercontent.com/109609649/203845698-fc52017a-7719-47ff-a75a-e48de356866b.png)
