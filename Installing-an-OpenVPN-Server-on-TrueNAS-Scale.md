@@ -59,3 +59,8 @@ in the **Signing Certificate Authority** box, you'll see the openvpn_CA we just 
 ![image](https://user-images.githubusercontent.com/109609649/203804068-d06e844d-9d30-48f0-8d7e-6699cbc29738.png)
 
 in step 3: **Certificate Subject**, you see the same screen as before. **you must use the same values as u entered them from the cert authority!** mine are left blank here to make sure u read this instruction.
+
+leave everything else default and click the blue **Save** button at the end.
+
+![image](https://user-images.githubusercontent.com/109609649/203804726-92ee003d-b174-4264-8833-1e44a8e03987.png)
+now your screen should look like this.
