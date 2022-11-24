@@ -206,4 +206,15 @@ and once its connected it will look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/203840400-3236b232-66a0-4870-82e8-c9669c64b7b7.png)
 
+# The Easier Way
+
+did this seem really hard? there is a much easier way, and that way is wg-easy. go to **Apps** > **Available Applications** then search for wg-easy.
+
+![image](https://user-images.githubusercontent.com/109609649/203844304-c1b40d52-717b-45ed-a115-406ad92ca0de.png)
+
+[if you havent added the Truecharts catalog you wont see this app. follow [these steps](https://old.truecharts.org/manual/Quick-Start%20Guides/01-Adding-TrueCharts/) to add the catalog then continue]
+
+install the app, giving it whatever name you want. the only thing you have to change on the install is the **WG_HOST** and **ADMIN_PASSWORD** in step 3: **App Configuration**. everything else leave default and click Save.
+
+![image](https://user-images.githubusercontent.com/109609649/203844684-845f91dd-4eed-45bb-915c-da4e817b020c.png)
 
