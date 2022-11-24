@@ -98,4 +98,4 @@ click **Save** at the bottom. it will exit you to the **Network** screen.
 
 ![image](https://user-images.githubusercontent.com/109609649/203807819-fae0ba31-4846-43ed-bb9e-c2dfc585c98b.png)
 
-now click the **Play arrow** on the **OpenVPN Server** line. it should start.
+now click the **Play arrow** on the **OpenVPN Server** line. it should start and now say **RUNNING**.
