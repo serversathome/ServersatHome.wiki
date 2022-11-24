@@ -65,3 +65,23 @@ leave everything else default and click the blue **Save** button at the end.
 ![image](https://user-images.githubusercontent.com/109609649/203804726-92ee003d-b174-4264-8833-1e44a8e03987.png)
 
 now your screen should look like this.
+
+# Setting up the Server
+
+now we get to the fun part. 
+
+![image](https://user-images.githubusercontent.com/109609649/203805171-81e362bf-3dbc-4bc0-b123-60bfe2abd88e.png)
+
+click **Network**, then navigate to the **OpenVPN** section, and click the word **STOPPED** on the line that says **Server**.
+
+![image](https://user-images.githubusercontent.com/109609649/203805856-0c8a27d6-6933-48b1-b751-4f48dc48794e.png)
+
+pay close attention here! select your server cert from the first combo box for **Server Certificate** and the openvpn_CA from the **Root CA**, which should be your only options. 
+
+the box that says **Server** is asking you what network addresses should be used for connecting clients. this should be a private address range that is **NOT** the same as your home network. for example, if the router which your truenas server sits on gives out IPs on the 192.168.1.0/24 network, **you cannot use that here!** use any other private IPv4 that isnt that address range!
+
+the **Authentication Algorithm** as well as the **Cipher** are just examples. you whatever u want.
+
+i change the **Protocol** to TCP but thats up to you.
+
+the **Additional Parameters** box is important. 
