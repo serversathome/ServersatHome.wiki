@@ -232,7 +232,7 @@ your clients need the wireguard client installed, which they can download from w
 
 ![image](https://user-images.githubusercontent.com/109609649/203845535-c266bd46-4700-4e95-ac1a-a09df9ac19e6.png)
 
-just like openvpn, once they have the key you send them they click **Import tunnel(s) from file**, locate the key, and then activate to connect to the server.
+just like openvpn, once they have the key you send them they click **Import tunnel(s) from file**, locate the key, and then click the **Activate** button to connect to the server.
 
 ![image](https://user-images.githubusercontent.com/109609649/203845645-eb2e8844-6021-4b8e-bedd-557d00a91736.png)
 
