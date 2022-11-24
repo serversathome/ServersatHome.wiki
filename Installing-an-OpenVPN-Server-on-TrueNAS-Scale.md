@@ -148,6 +148,10 @@ we're going to see a file that looks like this. we need to right-click it and op
 
 the problem is on line 5. openvpn is broken in truenas scale. line 5 should be the FQDN we entered earlier. notice how it says "192.168.1.151" in the picture? thats the address of my truenas server on my network. this is the wrong value. we need to correct it and then save the file. to follow the example we have been using, enter the FQDN from the certs we typed here:
 
+![image](https://user-images.githubusercontent.com/109609649/203829075-36219de0-8164-4b96-af64-71f8256607d0.png)
 
+it looks like this after is been edited. save the file.
+
+you can distribute this file anyway you want to, but be warned, this is like a key to your network - anyone that has it can get in. most people will just email this as an attachment. others will use USB drives. up to u. but u need to get this to whoever is going to be remoting into your network.
 
 
