@@ -93,3 +93,9 @@ the **Additional Parameters** box is important. copy this into it:
 `push "redirect-gateway def1"`
 
 **the IPv4 address range for the first line is important**. 192.168.1.0 is the range of addresses given out from the router which my truenas sits on. if yours is different, it needs to go here instead of what i typed. dont touch the second line.
+
+click **Save** at the bottom. it will exit you to the **Network** screen. 
+
+![image](https://user-images.githubusercontent.com/109609649/203807819-fae0ba31-4846-43ed-bb9e-c2dfc585c98b.png)
+
+now click the **Play arrow** on the **OpenVPN Server** line. it should start.
