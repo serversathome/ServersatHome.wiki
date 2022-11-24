@@ -84,4 +84,11 @@ the **Authentication Algorithm** as well as the **Cipher** are just examples. yo
 
 i change the **Protocol** to TCP but thats up to you.
 
-the **Additional Parameters** box is important. 
+check the box for **TLS Crypt Auth Enabled**.
+
+the **Additional Parameters** box is important. copy this into it:
+
+`push "route 192.168.1.0 255.255.255.0"`
+`push "redirect-gateway def1"`
+
+**the IPv4 address range for the first line is important**. 192.168.1.0 is the range of addresses given out from the router which my truenas sits on. if yours is different, it needs to go here instead of what i typed. dont touch the second line.
