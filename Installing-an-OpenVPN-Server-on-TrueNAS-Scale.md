@@ -1,0 +1,3 @@
+ive seen many youtube videos and walkthroughs on how to do this properly and none of them worked for me. not to say the people who made them were bad. just the opposite in fact - many of them provide the basis of instruction for this guide. but i wanted to do this as simply and quickly as possible, and this is what ive found (after many excrutiating hours) was the best way not previously documented anywhere. 
+
+also, many people want to be able to get to their routers, switches, and VMs on their home network when connecting through the VPN. this guide successfully accomplished that.
