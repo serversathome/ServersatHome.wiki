@@ -18,6 +18,8 @@ navigate to Credentials > Certificates on your turenas menu.
 
 ![image](https://user-images.githubusercontent.com/109609649/203800128-2dcea2de-acd0-48c5-92ff-9a5c9879a9a8.png)
 
+## Certificate Authorities
+
 we need to start by creating a **Certificate Authority**. follow me.
 
 ![image](https://user-images.githubusercontent.com/109609649/203800496-6f74a4c4-748a-49bb-ac37-ed9bfce5477e.png)
@@ -39,3 +41,21 @@ the parts that _do_ matter are the **Common Name** and the **Subject Alternative
 a note here, i used a fully qualified domain name (FQDN) i got from cloudflare. u dont have to. if u want, you can type an actual IPv4 address in here. note however, if you are at home and have a dynamic IP which eventually changes, your VPN will break.
 
 click through the rest and hit the blue Save button.
+
+## Certificates
+
+now lets add an openvpn server cert. 
+
+![image](https://user-images.githubusercontent.com/109609649/203803159-a73f611e-ca9e-4f2a-bb65-891050ec1080.png)
+
+![image](https://user-images.githubusercontent.com/109609649/203803361-3049ff5f-f350-4e70-8abc-46a4d3a03bdd.png)
+
+again, name this whatever you want, but i go with this naming scheme for easy identification later. be sure to use the **Openvpn Server Certificate** option in the combo box!
+
+![image](https://user-images.githubusercontent.com/109609649/203803670-ae31f5d7-6328-42cf-a0f9-33e028e72fa1.png)
+
+in the **Signing Certificate Authority** box, you'll see the openvpn_CA we just created from the last step. select this.
+
+![image](https://user-images.githubusercontent.com/109609649/203804068-d06e844d-9d30-48f0-8d7e-6699cbc29738.png)
+
+in step 3: **Certificate Subject**, you see the same screen as before. **you must use the same values as u entered them from the cert authority!** mine are left blank here to make sure u read this instruction.
