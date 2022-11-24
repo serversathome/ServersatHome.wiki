@@ -99,3 +99,24 @@ click **Save** at the bottom. it will exit you to the **Network** screen.
 ![image](https://user-images.githubusercontent.com/109609649/203807819-fae0ba31-4846-43ed-bb9e-c2dfc585c98b.png)
 
 now click the **Play arrow** on the **OpenVPN Server** line. it should start and now say **RUNNING**.
+
+# Adding Clients
+
+clients are added with certificates. go back to the **Credentials** > **Certificates** page and click **Add** to add more. note here: each device needs its own cert. in other words, if i want to let john smith on my openvpn network and john has a laptop and a phone, he needs 2 certs: one for his laptop and one for his phone. 
+
+![image](https://user-images.githubusercontent.com/109609649/203826717-679c6ade-f6e2-4777-a6e8-4e4833b00896.png)
+
+to give john smith a cert so he can use our vpn, make the screen look like this, being sure to choose **Openvpn Client Certificate** in the **Profiles** box. click **Next**.
+
+![image](https://user-images.githubusercontent.com/109609649/203827004-3bbbdcaf-b851-4a43-b0ea-bb91100672da.png)
+
+now select our root CA from the **Signing Certificate Authority** box as shown below:
+
+![image](https://user-images.githubusercontent.com/109609649/203827165-22a99b9a-d63a-4162-ae34-f7c138e39860.png)
+
+remember this screen? you already know what to fill out. a note here, this is the pain in the butt part about openvpn - we have to do this for every.single.device that wants to connect. its kind of tedious.
+
+![image](https://user-images.githubusercontent.com/109609649/203827367-e35d4c53-8df7-4ec0-b1ba-c1980ad79454.png)
+
+leave everything else set to the defaults and click **Save** at the end.
+
