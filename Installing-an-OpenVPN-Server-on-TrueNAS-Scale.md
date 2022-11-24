@@ -100,6 +100,42 @@ click **Save** at the bottom. it will exit you to the **Network** screen.
 
 now click the **Play arrow** on the **OpenVPN Server** line. it should start and now say **RUNNING**.
 
+## Pushing Traffic to the Network
+
+now we need to add a static route to push traffic to the network as a whole. go to the **Network** > **Static Routes** box and click **Add**.
+
+![image](https://user-images.githubusercontent.com/109609649/203841368-2960cbdd-b0be-44b4-929e-423bd7d3bf80.png)
+
+![image](https://user-images.githubusercontent.com/109609649/203841543-f4f29503-8493-4425-9955-27b7d64494ff.png)
+
+the **Destination** is the addresses we told openvpn to hand out earlier. make sure to add the "/24" at the end for the subnet.
+the **Gateway** is the address of the truenas server on your network.
+
+![image](https://user-images.githubusercontent.com/109609649/203841929-392692cb-c4ba-4767-b1ef-80c73d9b6bc2.png)
+
+now it should look like this.
+
+one more thing - we need to update the iptables. go to **System Settings** > **Advanced** > **Init/Shutdown Scripts**
+
+![image](https://user-images.githubusercontent.com/109609649/203842064-8505d8df-c478-40e6-a24f-50ea474f5d18.png)
+
+![image](https://user-images.githubusercontent.com/109609649/203842097-14ca8bbd-9273-4d48-9a38-6212d40afb32.png)
+
+click the Add button and make your screen look like mine:
+
+![image](https://user-images.githubusercontent.com/109609649/203842342-e353998a-4276-4642-99e0-72cb2bf745ef.png)
+
+the line in the **Command** box is this:
+
+`iptables -t nat -A POSTROUTING -s 10.1.1.0 -o ens3 -j MASQUERADE`
+
+1. the things you have to change are the 10.1.1.0 to the addresses u assigned your openvpn server to hand out
+2. the "enp3s0" which is the network adapter. to find out what _your_ network adapter is, click the Network tab and look right under where it says Interfaces and there should be two blue arrows (one up and the other down). the text to the right of that is the name of your ethernet adapter.
+
+![image](https://user-images.githubusercontent.com/109609649/203842705-5a53bbb1-6aa2-4b38-a05d-7e7545754399.png)
+
+after u click **Save** this is what is looks like. this script runs on reboot, so reboot your server now to initiate it. [if u dont want to reboot, copy and paste it into the shell and execute it from there]
+
 # Adding Clients
 
 clients are added with certificates. go back to the **Credentials** > **Certificates** page and click **Add** to add more. note here: each device needs its own cert. in other words, if i want to let john smith on my openvpn network and john has a laptop and a phone, he needs 2 certs: one for his laptop and one for his phone. 
@@ -164,7 +200,7 @@ once downloaded and installed, the need to click File at the top and browse thei
 
 after the file is selected the profile will look like this:
 
-![image](https://user-images.githubusercontent.com/109609649/203840317-c59411b1-e551-45b6-93c9-5c286f5b08c7.png)
+![image](https://user-images.githubusercontent.com/109609649/203840775-aaaa45d1-b52e-4d90-8083-72778fcb8f19.png)
 
 and once its connected it will look like this:
 
