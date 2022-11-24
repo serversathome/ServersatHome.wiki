@@ -34,6 +34,8 @@ click through until u get to step 3: **Certificate Subject**.
 
 pay close attention here. none of what u fill in in any of the top boxes matters. however, _you have to remember it for later_! so either use the truth because its easiest to remember, or use nonsense that u write down because u will need to be able to reproduce it accurately later.
 
-the parts that _do_ matter are the **Common Name** and the **Subject Alternative Names. Fill out both the same! **
+the parts that _do_ matter are the **Common Name** and the **Subject Alternative Names. Fill out both the same!**
+
+a note here, i used a fully qualified domain name (FQDN) i got from cloudflare. u dont have to. if u want, you can type an actual IPv4 address in here. note however, if you are at home and have a dynamic IP which eventually changes, your VPN will break.
 
 click through the rest and hit the blue Save button.
