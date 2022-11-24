@@ -124,8 +124,6 @@ leave everything else set to the defaults and click **Save** at the end.
 
 now your **Certificates** section should show john_smith's new cert at the bottom.
 
-## From the Client Side
-
 now what? we have a cert for a client, but how do they use it?
 
 go back to the **Network** tab and click the word **RUNNING** in the Open VPN section.
@@ -153,5 +151,23 @@ the problem is on line 5. openvpn is broken in truenas scale. line 5 should be t
 it looks like this after is been edited. save the file.
 
 you can distribute this file anyway you want to, but be warned, this is like a key to your network - anyone that has it can get in. most people will just email this as an attachment. others will use USB drives. up to u. but u need to get this to whoever is going to be remoting into your network.
+
+## From the Client Side
+
+clients (most likely on windows machines) will need the **Openvpn Connect Client** fro openvpn.net
+
+![image](https://user-images.githubusercontent.com/109609649/203830156-308ad472-49f6-4a3e-b584-76ef9942ccd5.png)
+
+once downloaded and installed, the need to click File at the top and browse their local hard drive for where they saved it.
+
+![image](https://user-images.githubusercontent.com/109609649/203830635-1e66c72b-84ea-445d-9b27-efd8829530fc.png)
+
+after the file is selected the profile will look like this:
+
+![image](https://user-images.githubusercontent.com/109609649/203840317-c59411b1-e551-45b6-93c9-5c286f5b08c7.png)
+
+and once its connected it will look like this:
+
+![image](https://user-images.githubusercontent.com/109609649/203840400-3236b232-66a0-4870-82e8-c9669c64b7b7.png)
 
 
