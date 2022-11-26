@@ -80,7 +80,7 @@ pay close attention here! select your server cert from the first combo box for *
 
 the box that says **Server** is asking you what network addresses should be used for connecting clients. this should be a private address range that is **NOT** the same as your home network. for example, if the router which your truenas server sits on gives out IPs on the 192.168.1.0/24 network, **you cannot use that here!** use any other private IPv4 that isnt that address range!
 
-the **Authentication Algorithm** as well as the **Cipher** are just examples. you whatever u want.
+the **Authentication Algorithm** as well as the **Cipher** are just examples. use whatever u want. [note: when i used the RSA Algorithm shown here, windows didnt recognize it, so maybe dont use this one for your production server if u have windows endpoints]
 
 i change the **Protocol** to TCP but thats up to you.
 
