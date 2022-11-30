@@ -26,7 +26,7 @@ i have named my pool "tank" so all instructions from this point forward where yo
 ![image](https://user-images.githubusercontent.com/109609649/179784291-185b763c-460d-480a-9584-38483a47bdc1.png)
 my new pool, tank
 
-now, lets add some apps. click on **Apps** and when it asks you where to put them, choose your new pool, which is most likely your only option. at the top, navigate to **Manage Catalogs** and click the **Add Catalog** button. make your screen look like the screenshot below (from [truecharts](https://truecharts.org/docs/manual/SCALE%20Apps/Quick-Start%20Guides/Adding-TrueCharts/)):
+now, lets add some apps. click on **Apps** and when it asks you where to put them, choose your new pool, which is most likely your only option. at the top, navigate to **Manage Catalogs** and click the **Add Catalog** button. make your screen look like the screenshot below (from [truecharts](https://truecharts.org/docs/manual/guides/Adding-TrueCharts)):
 
 ![image](https://user-images.githubusercontent.com/109609649/179784381-ca011c2f-99a6-44e8-8458-23cc12b7b331.png)
 adding the truecharts catalog
