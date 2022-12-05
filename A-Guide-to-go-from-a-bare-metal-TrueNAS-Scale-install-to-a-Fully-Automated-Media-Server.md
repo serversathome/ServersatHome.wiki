@@ -392,7 +392,7 @@ unzip the archive and open the first file. we need to change some things. follow
 
 [video](https://www.youtube.com/watch?v=zSNApt-Ojng)
 
-[text](https://truecharts.org/docs/manual/SCALE%20Apps/Quick-Start%20Guides/vpn-setup)
+[text](https://truecharts.org/docs/charts/stable/wireguard/how-to/)
 
 youll notice when they save the vpn .conf file, they save it on a /mnt/ directory in the truenas server. this must be done like this; you cannot save the conf file to another computer, even though thats where u just downloaded it to from the mullvad website. to move the file to truenas, i suggest adding a dataset called vpn and sharing it so it can be accessed on your local machine.
 
