@@ -12,6 +12,10 @@ this guide was created on a virtual machine which was then destroyed. all settin
 
 i dont live in the united states. this is not a guide on how to steal things off the internet. this is a software install guide. dont break the law of the country u live in. youve been warned - the rest is on you.
 
+# Bluefin 22.12
+
+this guide was originally created for Angelfish 22.04 so the screens will look _slightly_ different, but rest assured, everything is still the same in terms of setup and functionality. i just didnt feel like recapturing 50 screenshots.
+
 # Bare Metal TrueNAS Scale
 
 ![image](https://user-images.githubusercontent.com/109609649/179783624-7b5ec771-4685-4618-8cb4-850f0d36b11a.png)
