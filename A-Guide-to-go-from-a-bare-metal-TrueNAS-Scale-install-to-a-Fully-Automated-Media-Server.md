@@ -16,6 +16,11 @@ i dont live in the united states. this is not a guide on how to steal things off
 
 this guide was originally created for Angelfish 22.04 so the screens will look _slightly_ different, but rest assured, everything is still the same in terms of setup and functionality. i just didnt feel like recapturing 50 screenshots.
 
+some notes on specific changes:
+* pvc (simple) and hostpath (simple) have been deprecated in favor of just pvc and hostpath.
+* the install screen used to be separated into sections, which have now since been eliminated. everything is on one long-scroll screen now.
+* if you want to share a folder which is also a mount-point in an app, be sure to go to **Apps** > **Settings** > **Advanced Settings** and uncheck "Enable Host Path Validation Safety Checks"
+
 # Bare Metal TrueNAS Scale
 
 ![image](https://user-images.githubusercontent.com/109609649/179783624-7b5ec771-4685-4618-8cb4-850f0d36b11a.png)
