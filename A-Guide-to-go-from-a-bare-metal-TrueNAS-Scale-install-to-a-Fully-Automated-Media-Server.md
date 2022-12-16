@@ -20,6 +20,7 @@ some notes on specific changes:
 * pvc (simple) and hostpath (simple) have been deprecated in favor of just pvc and hostpath.
 * the install screen used to be separated into sections, which have now since been eliminated. everything is on one long-scroll screen now.
 * if you want to share a folder which is also a mount-point in an app, be sure to go to **Apps** > **Settings** > **Advanced Settings** and uncheck "Enable Host Path Validation Safety Checks"
+* "Simple" networking has been deprecated in favor of "Load Balancer (expose ports)"
 
 # Bare Metal TrueNAS Scale
 
