@@ -188,6 +188,20 @@ it looks like this after is been edited. save the file.
 
 you can distribute this file anyway you want to, but be warned, this is like a key to your network - anyone that has it can get in. most people will just email this as an attachment. others will use USB drives. up to u. but u need to get this to whoever is going to be remoting into your network.
 
+# Port Forwarding on the Router
+
+before we can allow clients to connect, we have to open a port on our router. if you have no idea what im talking about, i will simplify it quickly. your router blocks traffic that doesnt originate from your network from getting through. since openvpn connections originate from _outside_ your home network, an exception has to be made to let those connections in. 
+
+unfortunately, all routers are different, so there is no one size fits all guide to telling you how to do this. if you use Verizon FiOS, your menu should look something like this:
+
+![image](https://user-images.githubusercontent.com/109609649/209973653-cdcff406-081c-4bdd-a50a-cac1b6cfe04b.png)
+
+other routers look different, but the terminology should be the same. you want to add an entry in the port forwarding rules that looks like this:
+
+![image](https://user-images.githubusercontent.com/109609649/209973792-59415451-b93b-4ee1-93ab-4167feb9d8d3.png)
+
+this rule says that traffic coming into the router public ipv4 address to port 1194 needs to be forwarded to my truenas box on the same port, always. now clients outside my network can connect to my truenas openvpn server.
+
 ## From the Client Side
 
 clients (most likely on windows machines) will need the **Openvpn Connect Client** fro openvpn.net
