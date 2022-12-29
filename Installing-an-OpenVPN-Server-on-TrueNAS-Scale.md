@@ -251,3 +251,8 @@ just like openvpn, once they have the key you send them they click **Import tunn
 ![image](https://user-images.githubusercontent.com/109609649/203845645-eb2e8844-6021-4b8e-bedd-557d00a91736.png)
 
 ![image](https://user-images.githubusercontent.com/109609649/203845698-fc52017a-7719-47ff-a75a-e48de356866b.png)
+
+**dont forget** that wireguard also requires port forwarding on the router. follow the steps above to add port forwarding on your router, except use port 51820 (unless you changed the default) for wireguard.
+
+![image](https://user-images.githubusercontent.com/109609649/209974317-7111db09-5ab3-4ff8-9b41-98ab9c5a081e.png)
+
