@@ -22,6 +22,10 @@ some notes on specific changes:
 * if you want to share a folder which is also a mount-point in an app, be sure to go to **Apps** > **Settings** > **Advanced Settings** and uncheck "Enable Host Path Validation Safety Checks"
 * "Simple" networking has been deprecated in favor of "Load Balancer (expose ports)"
 
+# Overview Map
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/33fa5cf7-52f7-4e6a-81d1-b407672c40e3)
+
 # Bare Metal TrueNAS Scale
 
 ![image](https://user-images.githubusercontent.com/109609649/179783624-7b5ec771-4685-4618-8cb4-850f0d36b11a.png)
