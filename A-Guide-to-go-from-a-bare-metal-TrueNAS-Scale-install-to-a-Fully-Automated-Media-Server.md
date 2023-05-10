@@ -24,7 +24,7 @@ some notes on specific changes:
 
 # Overview Map
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/33fa5cf7-52f7-4e6a-81d1-b407672c40e3)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/17de7dea-bd31-4780-b5a4-1e2ffacaaef1)
 
 # Bare Metal TrueNAS Scale
 
