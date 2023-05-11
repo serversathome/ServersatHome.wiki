@@ -46,9 +46,9 @@ now, lets add some apps. click on **Apps** and when it asks you where to put the
 adding the truecharts catalog
 
 
-truenas will now update itself. its going to take awhile. like 5+ minutes awhile. give it time.
+truenas will now update itself.
 
-while its doing that, we are going to create some datasets (fancy name for folders within the truenas server). click on **Storage**, and at the end of the row where our tank pool is listed, you will see three vertical dots. click them, then click **Add Dataset**. name the dataset "qbit" and change the **Case Sensitivity** to **Insensitive**.
+after this, we are going to create some datasets (fancy name for folders within the truenas server). click on **Storage**, and at the end of the row where our tank pool is listed, you will see three vertical dots. click them, then click **Add Dataset**. name the dataset "qbit" and change the **Case Sensitivity** to **Insensitive**.
 
 ![image](https://user-images.githubusercontent.com/109609649/179784447-03d82db4-0c64-4311-825c-c0040e8689f2.png)
 our first dataset
@@ -65,17 +65,18 @@ remember, my pool is named tank. if yours is something else, you need to replace
 ![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png)
 it should now look like this
 
-since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [truetool](https://github.com/truecharts/truetool) is the go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _shift_+_insert_) these two lines, one after another:
+since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [heavyscript](https://github.com/Heavybullets8/heavy_script) is the go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _shift_+_insert_) these two lines, one after another:
 
-    cd /
+`cd /`
 
-    git clone https://github.com/truecharts/truetool.git
+`curl -s https://raw.githubusercontent.com/Heavybullets8/heavy_script/main/functions/deploy.sh | bash && source "$HOME/.bashrc" 2>/dev/null && source "$HOME/.zshrc" 2>/dev/null`
 
 now, navigate to **System Settings** -> **Advanced** -> **Cron Jobs**, and click the **Add** button. a warning box will pop up, click **Close** to continue. name the script whatever you want, and make sure its runs as **root**. copy and paste the line from below and enter it in the **Command** line:
 
-    bash /root/truetool/truetool.sh -b 1 -s -U -p
+`bash /root/heavy_script/heavy_script.sh --self-update --major -b 5 -rsp -U`
 
-![image](https://user-images.githubusercontent.com/109609649/180285922-1c6102e0-143c-4570-86a7-fd00d7550eea.png)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/581f8375-a281-437c-b420-05ab713647cb)
+
 make yours look like this, but dont worry about changing the schedule. i just did that for fun.
 
 click **Save** and youre done.
