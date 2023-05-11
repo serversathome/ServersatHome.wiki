@@ -338,9 +338,11 @@ now emby is up and running. to watch content on a tv in your house on your home 
 you dont exactly need jellyseerr (or overseerr if u decide to go for plex) but i love the interface and it can slightly simplify some things if this is the first time youve seen some of this software. install jellyseerr by searching for it in the **Available Apps** tabs on the **Apps** page.
 
 we need to make 2 changes during install. the first is selecting "emby" from the drop-down box during step 3 **Container Configuration.**
+
 ![image](https://user-images.githubusercontent.com/109609649/182055319-db5e027e-40f5-4811-827a-a0080949827f.png)
 
 next we need to mount our media folders the exact way we did before for emby on step 5 **Storage and Persistence**
+
 ![image](https://user-images.githubusercontent.com/109609649/182055441-d6ec4e52-a833-40fd-990b-5420ac7dd15f.png)
 
 leave everything else alone and click **Next** all the way through and then click **Save.**
