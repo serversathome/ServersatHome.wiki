@@ -24,6 +24,8 @@ some notes on specific changes:
 
 # Overview Map
 
+this is what we will be building. adding content to your library flows from the top down. watching content from the bottom up. our hard drive is really the truenas scale server we are about to build. 
+
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/5830c5f5-d512-4ebd-8052-4a92b2f2d77b)
 
 # Bare Metal TrueNAS Scale
