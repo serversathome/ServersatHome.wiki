@@ -75,11 +75,15 @@ since we are going to add a lot of apps and we want to automate, we are going to
 
 now, navigate to **System Settings** -> **Advanced** -> **Cron Jobs**, and click the **Add** button. a warning box will pop up, click **Close** to continue. name the script whatever you want, and make sure its runs as **root**. copy and paste the line from below and enter it in the **Command** line:
 
-`bash /root/heavy_script/heavy_script.sh --self-update --major -b 5 -rsp -U`
+`bash /root/heavy_script/heavy_script.sh update`
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/581f8375-a281-437c-b420-05ab713647cb)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/5ec2216b-6b10-4dbd-b9f4-9cba5682decd)
 
 make yours look like this, but dont worry about changing the schedule. i just did that for fun.
+
+now go to the [github page for heavyscript](https://github.com/Heavybullets8/heavy_script) to learn how to edit the config file. a screenshot of mine is below for an example of the options i turn on:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/59b2b18b-56eb-4fd9-98c8-6841a65e272a)
 
 click **Save** and youre done.
 
