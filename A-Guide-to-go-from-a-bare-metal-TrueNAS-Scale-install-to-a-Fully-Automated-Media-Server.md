@@ -1,3 +1,5 @@
+**LAST UPDATED 5/12/23**
+
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
 # A Huge Thank-You
@@ -85,7 +87,7 @@ now go to the [github page for heavyscript](https://github.com/Heavybullets8/hea
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/59b2b18b-56eb-4fd9-98c8-6841a65e272a)
 
-click **Save** and youre done.
+to save and exit, hit **ctrl+x**, then **y**, then **enter** and youre done.
 
 # Overview
 
