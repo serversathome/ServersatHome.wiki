@@ -432,21 +432,6 @@ once all this is done, we need to configure our qbit to access the new wireguard
 
 now using the wireguard wg0 network interface only on IPv4 addresses
 
-this next part is optional, but its pretty easy and will make a big speed difference. we are going to port forward through mullvad to get better upload speeds. go back to your **Mullvad Account Page** -> **Manage Devices and Ports**. at the bottom, youll see a section on **Port Forwarding**. make yours look like this:
-
-![image](https://user-images.githubusercontent.com/109609649/179970099-fa08281f-95b6-4144-95ea-9408334ef4d2.png)
-these settings are already gone, so dont try to steal them
-
-my device was named Available Firefly by mullvad, but yours will be named something else. once you click the green **Add Port** button, your device will now look like this:
-
-![image](https://user-images.githubusercontent.com/109609649/179967807-cca6947f-4cd2-4a92-afd6-fcbb317b4ee7.png)
-now showing the new port
-
-those 5 numbers underneath Forwarded Ports is your port number. we are going to copy+paste that in 3 places. first, we need to tell qbit that is our port from now on. go back to qBittorrent -> **Settings** -> **Connection**, and add it in the **Listening Port** section:
-
-![image](https://user-images.githubusercontent.com/109609649/179968425-4135bbf1-b1c0-4826-88cb-9ba28a827038.png)
-our new port
-
 now go to your truenas webgui -> **Apps** -> **qBittorrent**, click on the 3 vertical dots next to the Active label, then click **Edit**. scroll down until u get to the **Networking and Services** section, and add the new port under the **TCP Torrent Service** and **UDP Torrent Service**:
 
 ![image](https://user-images.githubusercontent.com/109609649/179969112-75f776ac-fa2e-4fbb-a9f7-e44223112c91.png)
