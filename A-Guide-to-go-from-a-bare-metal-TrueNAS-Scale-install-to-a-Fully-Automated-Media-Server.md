@@ -1,4 +1,4 @@
-**LAST UPDATED 5/30/23**
+**LAST UPDATED 6/7/23**
 
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
@@ -110,6 +110,8 @@ a full arr suite is composed of many apps that all talk to each other to automat
 * Flaresolverr - an app that helps us get to indexers which are protected by cloudflare
 
 * Jellyseerr - a single interface for both radarr/sonarr which also does recommendations
+
+* Recyclarr - a command line tool to sync TrashGuides to Radarr/Sonarr
 
 # Prowlarr
 
@@ -431,6 +433,10 @@ once all this is done, we need to configure our qbit to access the new wireguard
 ![image](https://user-images.githubusercontent.com/109609649/179789820-af45b51c-f15d-4e10-a2d2-8acd2cd85770.png)
 
 now using the wireguard wg0 network interface only on IPv4 addresses
+
+# Recyclarr
+
+i've already shown some trash guides stuff with sonarr and radarr, but i will tell you the people behind trash guides take this stuff seriously. what i have shown is barely scratching the surface. this last (optional) piece is installing recyclarr to keep all the changes in trash guides synced to your radarr/sonarr. 
 
 # All Done!
 
