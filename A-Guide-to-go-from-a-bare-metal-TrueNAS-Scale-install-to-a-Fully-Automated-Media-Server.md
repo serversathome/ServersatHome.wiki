@@ -28,7 +28,7 @@ some notes on specific changes:
 
 this is what we will be building. adding content to your library flows from the top down. watching content from the bottom up. 
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/5830c5f5-d512-4ebd-8052-4a92b2f2d77b)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed233502-e60c-4967-aecd-734992e9cd71)
 
 # Bare Metal TrueNAS Scale
 
