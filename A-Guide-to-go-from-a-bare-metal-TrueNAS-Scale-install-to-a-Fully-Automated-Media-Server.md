@@ -453,21 +453,73 @@ this creates a config file, which we must now edit. enter the following command:
 
 this will bring you into the vi text editor. its a huge pain because to do things like edit, save, and quit, the commands are not intuitive. heres a quick cheat-sheet:
 
-> Switching to insert mode (for inserting and editing text):
-> Press i to enter insert mode.
+Switching to insert mode (for inserting and editing text):
 
-> Saving and quitting:
-> Press Esc to exit insert mode, and then type :wq to save and quit the file.
+Press i to enter insert mode.
 
-> Quitting without saving:
-> Press Esc to exit insert mode, and then type :q! to quit without saving.
+Saving and quitting:
 
-> Navigating within the file:
+Press Esc to exit insert mode, and then type :wq to save and quit the file.
 
->     Move the cursor left: h
->     Move the cursor right: l
->     Move the cursor up: k
->     Move the cursor down: j
+Quitting without saving:
+
+Press Esc to exit insert mode, and then type :q! to quit without saving.
+
+Navigating within the file:
+
+Move the cursor left: h
+
+Move the cursor right: l
+
+Move the cursor up: k
+
+Move the cursor down: j
+
+
+Copying and pasting:
+
+Copy the current line: yy
+
+Paste the copied line: p
+
+What we want to do is attach our sonarr and radarr to recyclarr for syncing. to do this, locate the lines that start with **# Configuration specific to Sonarr** and **# Configuration specific to Radarr.** here we want to edit the lines just below that which say **base_url** and **api_key**. the base_url is the ip:port of our instance (for example 192.168.1.215:7878 for radarr) and you already know all about api keys at this point. copy and paste!
+
+once we have the urls and api keys in place, save and exit. there is stuff you can uncomment here, but i will show you how to do most of this in the webgui which makes things a little more simple.
+
+now we want to run two commands:
+
+`recyclarr sync radarr`
+
+`recyclarr sync sonarr`
+
+after this, lets go to sonarr as an example. our **Settings** > **Profiles** page looks a little different now:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/eccfc65b-41ef-405d-b1bb-04c48e033963)
+
+All of these new items were just added by recyclarr and will be kept current as things change to make sure you only get the best files.
+
+Radarr is a little different (soon sonarr will follow radarr's example).
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/bf34df00-c605-4816-a1e0-fe6ec7af9f6d)
+
+Our **Settings** > **Custom Formats** page is _very_ busy! These are all from trash guides and need to be organized into a profile to make them work.
+
+The best practice is to make 2 profiles: one for 1080p content and another for 4k.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/a02b0c69-ca99-4eca-bc56-69df961b4947)
+
+This is what my 1080p profile looks like:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/7f10baf9-c0ea-411b-8571-1e2f4089b5db)
+
+I dont need all of the custom formats which trash guides gives me. i only need a little over a dozen to ensure i only get top quality stuff. the guide for how to do that is [here](https://trash-guides.info/Radarr/radarr-setup-quality-profiles/), which will also tell you what scores to put in. this page can get confusing, so go slow and READ. as a starting point, i use the [HD Bluray + Web](https://trash-guides.info/Radarr/radarr-setup-quality-profiles/#hd-bluray-web) for my 1080p profile. The expandable boxes tell me which custom formats to use and what their scores should be:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/7a318b41-e06d-43b5-a984-7b2e5641c242)
+
+my 4k profile is based on the [UHD Bluray + Web](https://trash-guides.info/Radarr/radarr-setup-quality-profiles/#uhd-bluray-web). 
+
+once you have inputted the scores for the custom formats trash guides tells you to, you are done. from now on, if something changes, recyclarr will auto-sync the custom formats nightly and you wont have to change anything in your sonarr/radarr instances. 
+
 
 # All Done!
 
