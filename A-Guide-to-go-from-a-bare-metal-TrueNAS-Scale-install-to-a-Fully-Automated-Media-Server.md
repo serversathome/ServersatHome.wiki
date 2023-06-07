@@ -438,6 +438,37 @@ now using the wireguard wg0 network interface only on IPv4 addresses
 
 i've already shown some trash guides stuff with sonarr and radarr, but i will tell you the people behind trash guides take this stuff seriously. what i have shown is barely scratching the surface. this last (optional) piece is installing recyclarr to keep all the changes in trash guides synced to your radarr/sonarr. 
 
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/a52b3698-80d2-4422-bb6d-4de94c2e460d)
+lets start by finding the app in truecharts.
+
+installing recyclarr is super simple because we arent going to change any of the stock options. just scroll to the bottom and click **Save**.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/12a6c13b-8c71-44da-b3fc-263091835a7e)
+
+once its running, click the 3 dots and then click **Shell**. once in the shell, run this command:
+`recyclarr create-config`
+
+this creates a config file, which we must now edit. enter the following command:
+`vi /config/recyclarr.yml`
+
+this will bring you into the vi text editor. its a huge pain because to do things like edit, save, and quit, the commands are not intuitive. heres a quick cheat-sheet:
+
+> Switching to insert mode (for inserting and editing text):
+> Press i to enter insert mode.
+
+> Saving and quitting:
+> Press Esc to exit insert mode, and then type :wq to save and quit the file.
+
+> Quitting without saving:
+> Press Esc to exit insert mode, and then type :q! to quit without saving.
+
+> Navigating within the file:
+
+>     Move the cursor left: h
+>     Move the cursor right: l
+>     Move the cursor up: k
+>     Move the cursor down: j
+
 # All Done!
 
 there are tons of more cool things u can do with this software suite. feel free to peruse the trash guides and other resources to tap the full potential of the arr suite.
