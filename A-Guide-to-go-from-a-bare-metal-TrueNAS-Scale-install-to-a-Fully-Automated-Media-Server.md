@@ -484,6 +484,24 @@ Paste the copied line: p
 
 What we want to do is attach our sonarr and radarr to recyclarr for syncing. to do this, locate the lines that start with **# Configuration specific to Sonarr** and **# Configuration specific to Radarr.** here we want to edit the lines just below that which say **base_url** and **api_key**. the base_url is the ip:port of our instance (for example 192.168.1.215:7878 for radarr) and you already know all about api keys at this point. copy and paste!
 
+we also need to populate our recyclarr.yml config file with options for radarr and sonarr. to do this, type 
+
+`recyclarr list release-profiles`
+
+if you are using sonarr v3 and:
+
+`recyclarr list custom-formats sonarr`
+
+if you are using sonarr v4. copy and paste the list it gives you into the config file under the **trash_ids** list already present. overwrite what is there with the output you just got from the shell.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/3e08561f-c805-47a5-add8-b0996c22c6aa)
+
+radarr is done the same way. type:
+
+`recyclarr list custom-formats radarr`
+
+to get the list of custom formats for radarr and copy and paste them into the config file.
+
 once we have the urls and api keys in place, save and exit. there is stuff you can uncomment here, but i will show you how to do most of this in the webgui which makes things a little more simple.
 
 now we want to run two commands:
