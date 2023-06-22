@@ -492,7 +492,9 @@ if you are using sonarr v3 and:
 
 `recyclarr list custom-formats sonarr`
 
-if you are using sonarr v4. copy and paste the list it gives you into the config file under the **trash_ids** list already present. overwrite what is there with the output you just got from the shell.
+if you are using sonarr v4. 
+
+copy and paste the list it gives you into the config file under the **trash_ids** list already present. overwrite what is there with the output you just got from the shell.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/3e08561f-c805-47a5-add8-b0996c22c6aa)
 
