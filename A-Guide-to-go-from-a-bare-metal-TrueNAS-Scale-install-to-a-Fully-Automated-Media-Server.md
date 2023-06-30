@@ -1,4 +1,4 @@
-**LAST UPDATED 6/7/23**
+**LAST UPDATED 6/30/23**
 
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
@@ -23,6 +23,35 @@ some notes on specific changes:
 * the install screen used to be separated into sections, which have now since been eliminated. everything is on one long-scroll screen now.
 * if you want to share a folder which is also a mount-point in an app, be sure to go to **Apps** > **Settings** > **Advanced Settings** and uncheck "Enable Host Path Validation Safety Checks"
 * "Simple" networking has been deprecated in favor of "Load Balancer (expose ports)"
+
+# Hostpath Config Storage
+
+there has been a recent change in the latest updates which allows for hostpath configuration storage which was not available when i first made this guide. had it been available, i would have used it for all the apps. its optional, so i put it up here, but i **highly** recommend it. 
+
+the tl;dr is hostpath config storage stores all the settings of the apps in a folder. if you dont have this setup and you need to uninstall and reinstall an app (this _will_ happen to u at some point - i promise), if you point it at the folder with the config file in it, the app will look just like it did before the uninstall. if you dont have this, you will have to setup the app from square 1 again. trust me, _you want to use this feature._
+
+to set this up, i recommend using separate nested datasets so you can snapshot them individually in case you need to roll 1 back. this sounds complicated, but is simple to do. first, use the **Add Dataset** button to add a series of datasets into your main pool, Tank.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0254f3a3-fce2-4fbe-bbc4-a54ce2e515ec)
+
+it should look like this when you are done:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/4f3ac093-7940-4cc5-983a-e208d01d038e)
+
+notice i have one dataset under the "configs" dataset for each app i have installed. make yours look like mine. 
+
+when installing an app, scrolling down to the **Storage and Persistance** settings section, make yours look like mine:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/7808071e-91ec-465d-8b03-96a77a77e76e)
+
+sometimes the automatic permissions part doesnt work, in which case, set them manually by clicking the dataset name then scrolling down in the right pane until you reach the **Permissions** section, then click the **Edit** button.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/bfc587a2-503d-4c82-99f8-1e4f9dae33fc)
+
+make yours look like this and then click **Save**.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0fd20314-c66b-4d2b-a271-7b47fed2f04d)
+
 
 # Overview Map
 
