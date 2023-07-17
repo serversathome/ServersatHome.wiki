@@ -1,4 +1,4 @@
-**LAST UPDATED 6/30/23**
+**LAST UPDATED 7/17/23**
 
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
@@ -107,8 +107,6 @@ it should now look like this
 ## Heavyscript
 
 since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [heavyscript](https://github.com/Heavybullets8/heavy_script) is the go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _shift_+_insert_) these two lines, one after another:
-
-`cd /`
 
 `curl -s https://raw.githubusercontent.com/Heavybullets8/heavy_script/main/functions/deploy.sh | bash && source "$HOME/.bashrc" 2>/dev/null && source "$HOME/.zshrc" 2>/dev/null`
 
