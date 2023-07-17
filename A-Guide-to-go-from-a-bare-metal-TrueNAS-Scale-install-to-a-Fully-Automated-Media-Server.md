@@ -64,7 +64,9 @@ this is what we will be building. adding content to your library flows from the 
 ![image](https://user-images.githubusercontent.com/109609649/179783624-7b5ec771-4685-4618-8cb4-850f0d36b11a.png)
 truenas scale on first boot up
 
-this is what you will see after youve booted truenas scale for the first time. we have some work to do on the hypervisor before we install anything. please note since this is on a VM my resources are limited; your number will be much bigger than mine.
+this is what you will see after youve booted truenas scale for the first time. we have some work to do on the hypervisor before we install anything. please note since this is on a VM my resources are limited; your numbers will be much bigger than mine.
+
+## Adding Storage
 
 click on **Storage** -> **Create Pool**, then build a pool from your existing hard drives. please use raid1 or raidz1/2. dont use raid 0 or the second your hard drives have an issue your whole server will crash and be irreparable. youve been warned. since this is a VM, i will not be following my own advice, but thats ok bc this is just a guide.
 
@@ -73,6 +75,8 @@ i have named my pool "tank" so all instructions from this point forward where yo
 ![image](https://user-images.githubusercontent.com/109609649/179784291-185b763c-460d-480a-9584-38483a47bdc1.png)
 my new pool, tank
 
+## Adding App Catalogues 
+
 now, lets add some apps. click on **Apps** and when it asks you where to put them, choose your new pool, which is most likely your only option. at the top, navigate to **Manage Catalogs** and click the **Add Catalog** button. make your screen look like the screenshot below (from [truecharts](https://truecharts.org/docs/manual/guides/Adding-TrueCharts)):
 
 ![image](https://user-images.githubusercontent.com/109609649/179784381-ca011c2f-99a6-44e8-8458-23cc12b7b331.png)
@@ -80,6 +84,8 @@ adding the truecharts catalog
 
 
 truenas will now update itself.
+
+## Datasets
 
 after this, we are going to create some datasets (fancy name for folders within the truenas server). click on **Storage**, and at the end of the row where our tank pool is listed, you will see three vertical dots. click them, then click **Add Dataset**. name the dataset "qbit" and change the **Case Sensitivity** to **Insensitive**.
 
@@ -97,6 +103,8 @@ remember, my pool is named tank. if yours is something else, you need to replace
 
 ![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png)
 it should now look like this
+
+## Heavyscript
 
 since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [heavyscript](https://github.com/Heavybullets8/heavy_script) is the go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _shift_+_insert_) these two lines, one after another:
 
