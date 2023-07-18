@@ -106,7 +106,7 @@ it should now look like this
 
 ## Heavyscript
 
-since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [heavyscript](https://github.com/Heavybullets8/heavy_script) is the go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _shift_+_insert_) these two lines, one after another:
+since we are going to add a lot of apps and we want to automate, we are going to install a tool which will keep our apps up to date without us having to update each one by hand. [heavyscript](https://github.com/Heavybullets8/heavy_script) is the go-to for this. we are going to go into the shell once more, and simply copy+paste (remember, _shift_+_insert_) this line:
 
 `curl -s https://raw.githubusercontent.com/Heavybullets8/heavy_script/main/functions/deploy.sh | bash && source "$HOME/.bashrc" 2>/dev/null && source "$HOME/.zshrc" 2>/dev/null`
 
