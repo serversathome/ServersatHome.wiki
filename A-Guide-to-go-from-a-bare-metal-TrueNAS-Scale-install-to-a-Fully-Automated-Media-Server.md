@@ -122,6 +122,10 @@ now go to the [github page for heavyscript](https://github.com/Heavybullets8/hea
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/59b2b18b-56eb-4fd9-98c8-6841a65e272a)
 
+to edit yours, enter this command into the shell:
+
+`nano /root/heavy_script/config.ini`
+
 to save and exit, hit **ctrl+x**, then **y**, then **enter** and youre done.
 
 # Overview
