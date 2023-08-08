@@ -1,4 +1,4 @@
-**LAST UPDATED 7/17/23**
+**LAST UPDATED 8/8/23**
 
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
@@ -421,7 +421,7 @@ sometimes, u dont want to be in front of ur computer to do these things. there a
 
 1. if u are at home on the couch and attached to your wifi, u can simply point your phones web browser to the ip of radarr/sonarr and add stuff from there. for example, for this tutorial, my radarr was @ [192.168.1.215:7878](https://192.168.1.215:7878/). if i type that in the url bar in my phones browser, ill be taken directly to radarr and have full functionality.
 
-2. enable the openvpn server on truenas scale and use openvpn client to connect to your home network then follow step 1 once connected.
+2. install cloudflared from the truecharts catalog and build a tunnel.
 
 3. install traefik and point your domain to truenas scale.
 
