@@ -425,7 +425,31 @@ if u are at home on the couch and attached to your wifi, u can simply point your
 
 ## Cloudflare
 
-install cloudflared from the truecharts catalog and build a tunnel. (more to follow on doing this)
+**to use this you need a free cloudflare account!** i recommend this because most people dont have static ips at their house. an account is free and i bought a domain. it cost me 66 cents per month. so i think you could probably swing it. it makes life sooooo much better to have a .com which always points to my server. it also makes me feel cool.
+
+cloudflare tunnels are easier to build (kinda) than wg-easy but are more dangerous because you are exposing things to the entire internet. with the wg-easy vpn, only you can see those ip addresses; with cloudflare tunnels, the entire earth can see your ips. use with caution!
+
+start by installing the cloudflared app.
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/059eeaed-b200-4adc-a1c4-f35c88a9d656)
+
+you only need to change one thing on the install, which is to copy & paste your tunnel token.
+
+to build a tunnel on cloudflare follow these screens:
+
+1. login to cloudflare and click the **Zero Trust** link in the left panel
+2. now go to the left panel again, click **Access** > **Tunnels** > **+ Create a Tunnel**
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/c2d40d1d-a55d-4d62-89be-0f395ba966cf)
+3. give it a name then click the blue button for **Docker**. the tunnel token is everything after the --token line and needs to be copied to the truenas install screen
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/df1b41ef-865e-4dff-92ac-0c32a119187e)
+
+once thats done, go back to the **Tunnel** link in the left panel, click the 3 dots next to the tunnel we just made, then click **Configure**.
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/b852e217-1498-46b7-b968-fee15ba6952c)
+
+now we want to add a public hostname
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/e4671bc6-b8cb-4e12-9ded-ad732867b609)
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/da1e275c-e3fe-4f66-a0e4-106d6cb1677c)
+this is an example for reaching the wireguard interface, but you can add anything here. for the url field, i have used the container name, but you could just as easily use 192.168.1.215:51821 which is my truenas ip and port of the app i want to expose. if you want to use the container name instead of the server ip, go [here](https://truecharts.org/manual/SCALE/guides/linking-apps/) and scroll to the bottom of the page and watch the video.
 
 ## wg-easy
 
