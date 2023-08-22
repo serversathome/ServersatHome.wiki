@@ -456,8 +456,8 @@ WG_PRE_UP = iptables -t nat -F; iptables -F;
 
 once this is done, go to your **System Settings** > **Advanced** > **Sysctl** box and add these two items: (format is variable = value)
 
-net.ipv4.ip_forward = 1
-net.ipv4.conf.all.src_valid_mark = 1
+* net.ipv4.ip_forward = 1
+* net.ipv4.conf.all.src_valid_mark = 1
 
 last step, traffic will go from wherever you are to the ip/domain you added during install. the issue is your router will block this once it gets there. you need to set up a **port forward** from your router to your truenas ip in its settings. since your router is different than mine i cant help you here, but google how to do port forwarding for your router model and you'll find a youtube video on how to do it.
 
