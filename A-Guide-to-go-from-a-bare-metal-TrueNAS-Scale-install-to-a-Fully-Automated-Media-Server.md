@@ -1,4 +1,4 @@
-**LAST UPDATED 8/8/23**
+**LAST UPDATED 8/22/23**
 
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
@@ -415,23 +415,52 @@ after you enter the API key click **Test** to populate the boxes for Quality Pro
 
 at this point, everything is up and automated. the rest of the guide is optional for things like remote access (traefik) and vpn security (mullvad). add these things only if u want to. otherwise, enjoy!
 
-# Remote Access with Traefik
+# Remote Access
 
 sometimes, u dont want to be in front of ur computer to do these things. there are 3 ways to do things from your phone/other location.
 
-1. if u are at home on the couch and attached to your wifi, u can simply point your phones web browser to the ip of radarr/sonarr and add stuff from there. for example, for this tutorial, my radarr was @ [192.168.1.215:7878](https://192.168.1.215:7878/). if i type that in the url bar in my phones browser, ill be taken directly to radarr and have full functionality.
+## In Your Home
 
-2. install cloudflared from the truecharts catalog and build a tunnel.
+if u are at home on the couch and attached to your wifi, u can simply point your phones web browser to the ip of radarr/sonarr and add stuff from there. for example, for this tutorial, my radarr was @ [192.168.1.215:7878](https://192.168.1.215:7878/). if i type that in the url bar in my phones browser, ill be taken directly to radarr and have full functionality.
 
-3. install traefik and point your domain to truenas scale.
+## Cloudflare
 
-since this section is dedicated to point 3, i wont cover point 2. u can find that in other reddit posts.
+install cloudflared from the truecharts catalog and build a tunnel. (more to follow on doing this)
 
-luckily for me, [truecharts](https://www.youtube.com/c/TrueCharts/videos) has covered this in an already excellent youtube video i couldnt possibly improve upon.
+## wg-easy
 
-[installing traefik](https://www.youtube.com/watch?v=bWNPfrKjawI)
+wg-easy is the best way to vpn back into your network. start by finding the app in the catalog:
 
-[opening a container (like radarr/sonarr/emby) to external access](https://www.youtube.com/watch?v=0Rmav5gyAwI)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/522ac8ad-67a4-48b4-b5c5-5c5a08e7e990)
+
+you will need to change some settings upon install. 
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/1c4a0e69-4536-414d-889e-97104e0dd6d8)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/1d8c0da0-3046-4039-a82f-f353c37ae0ac)
+
+1. hostname or ip: your static ip or a domain name you own which points to your home ip
+
+2. password for webui: change this
+
+3. allowed ip entry: by default there is nothing added yet. this represents a value of 0.0.0.0/0 which = all ips which is a _full tunnel_. a full tunnel means when you connect to wireguard all of your traffic, no matter where it is going, will be routed through your truenas server first, then go out to the greater internet. i dont use this, i have a full vpn to do that. instead, i do a _split tunnel_. a split tunnel means only part of the traffic is routed through wireguard; the rest skips it and goes out to the web as if the vpn wasnt connected. to do this, we need to tell wg-easy which ip addresses we want to go through the tunnel. since my home network is a 192.168.1.x net, my entry for this line is **192.168.1.0/24, 10.8.0.0/24**. this tells wg-easy if i type in a 192.168.1.x address, or try to connect to another pc on the wg-easy vpn (which are the 10.8.0.x addresses) to route those through the vpn. everything else skips the vpn and just exits to the internet.
+
+4. WG-Easy Environment: add these two lines. (format is name = value) 
+
+WG_POST_UP = iptables -t nat -A POSTROUTING -s 10.8.0.0/24 -o br0 -j MASQUERADE; iptables -A INPUT -p udp -m udp --dport 51820 -j ACCEPT; iptables -A FORWARD -i wg0 -j ACCEPT; iptables -A FORWARD -o wg0 -j ACCEPT;
+
+you need to do something before you add the command above. you will see the "br0" entry here a few times. this is the name of my network interface. yours is found in the **Network** tab in the **Interfaces** box, and should look something like enp3s0 or something similar. replace all of my "br0" with whatever your "enp5s0" is.
+
+WG_PRE_UP = iptables -t nat -F; iptables -F;
+
+5. Networking: change the top number to 51820 and the bottom number to 51821. this is standard for wireguard and will make your life 1000% easier for troubleshooting down the road. this means 51820 will be your port forward from your router and http://{truenasip}:51821 will be the address you use to add clients. 
+
+once this is done, go to your **System Settings** > **Advanced** > **Sysctl** box and add these two items: (format is variable = value)
+
+net.ipv4.ip_forward = 1
+net.ipv4.conf.all.src_valid_mark = 1
+
+all done! now go to your truenas ip:51821, enter that password you changed, and start adding clients!
+
 
 # Mullvad VPN
 
