@@ -413,7 +413,7 @@ after you enter the API key click **Test** to populate the boxes for Quality Pro
 
 # Its all good so far
 
-at this point, everything is up and automated. the rest of the guide is optional for things like remote access (traefik) and vpn security (mullvad). add these things only if u want to. otherwise, enjoy!
+at this point, everything is up and automated. the rest of the guide is optional for things like remote access and vpn security. add these things only if u want to. otherwise, enjoy!
 
 # Remote Access
 
