@@ -507,14 +507,7 @@ to use mullvad, sign up and click **Wireguard Configuration** from the left side
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0ffbc5b5-61cf-4e2c-be38-d896df079d08)
 
-
-find this line on the next screen to make a wireguard config file:
-
-
-![image](https://user-images.githubusercontent.com/109609649/179789639-ca748644-1c5c-48d0-8d40-9e62c38e1133.png)
-wireguard is what we want
-
-click **Generate a WireGuard Key** in step 2, then select switzerland and a city and all servers. once those are selected, click **Download Zip Archive**.
+click **Generate a WireGuard Key** in step 2, then select switzerland and a pick server. once that is selected, click **Download File**.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179789705-ef8437f9-e7ad-4ba1-bacc-93c89fad5315.png)
