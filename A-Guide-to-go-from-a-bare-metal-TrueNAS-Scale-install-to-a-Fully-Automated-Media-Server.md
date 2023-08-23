@@ -128,6 +128,17 @@ to edit yours, enter this command into the shell:
 
 to save and exit, hit **ctrl+x**, then **y**, then **enter** and youre done.
 
+## Sysctls
+
+we need to add some system controls in for logging and networking. go to **System Settings** > **Advanced** > **Sysctl** box > and click **Add**. ignore the warning when it pops up.
+
+add the following into the panel on the right (format is variable = value):
+
+* fs.inotify.max_user_watches = 524288
+* fs.inotify.max_user_instances = 512
+* net.ipv4.ip_forward = 1
+* net.ipv4.conf.all.src_valid_mark = 1
+
 # Overview
 
 a full arr suite is composed of many apps that all talk to each other to automate your life. this is what they are and what they do
