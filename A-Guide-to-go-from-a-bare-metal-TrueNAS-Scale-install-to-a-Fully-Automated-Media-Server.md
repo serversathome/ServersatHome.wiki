@@ -513,9 +513,13 @@ click **Generate a WireGuard Key** in step 2, then select switzerland and a pick
 ![image](https://user-images.githubusercontent.com/109609649/179789705-ef8437f9-e7ad-4ba1-bacc-93c89fad5315.png)
 this key doesnt exist anymore so dont even think about it
 
-unzip the archive and open the first file. we need to change some things. follow the truecharts guide to modify the file:
+follow the truecharts guide to modify the file:
 
 [video](https://www.youtube.com/watch?v=zSNApt-Ojng)
+
+or just remove the IPv6 and DNS entries like I did below:
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/79049916-53ca-4f77-b376-f84e99297d5c)
+
 
 youll notice when they save the vpn .conf file, they save it on a /mnt/ directory in the truenas server. this must be done like this; you cannot save the conf file to another computer, even though thats where u just downloaded it to from the mullvad website. to move the file to truenas, i suggest adding a dataset called vpn and sharing it so it can be accessed on your local machine.
 
