@@ -503,10 +503,10 @@ all done! now go to your truenas ip:51821, enter that password you changed, and 
 
 i wont get into the "which is the best VPN provider" argument here. i like mullvad bc its super anonymous, allows multiple forms of payment, and is the only one who didnt ask me to sign up for years at a time and pay upfront. i paid 5 euros once to try it for a month, and it stays at that rate no matter what. thats what sold me.
 
-to use mullvad, sign up and click **Managed Devices and Ports**.
+to use mullvad, sign up and click **Wireguard Configuration** from the left side panel.
 
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0ffbc5b5-61cf-4e2c-be38-d896df079d08)
 
-![image](https://user-images.githubusercontent.com/109609649/179789535-c8b3a479-6118-4e07-8306-fd88eddd81fc.png)
 
 find this line on the next screen to make a wireguard config file:
 
