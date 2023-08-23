@@ -534,7 +534,7 @@ once all this is done, we need to configure our qbit to access the new wireguard
 
 ![image](https://user-images.githubusercontent.com/109609649/179789820-af45b51c-f15d-4e10-a2d2-8acd2cd85770.png)
 
-now using the wireguard wg0 network interface only on IPv4 addresses
+now using the wireguard wg0 network (sometimes its listed as "vpn") interface only on IPv4 addresses.
 
 # Recyclarr
 
