@@ -1,0 +1,31 @@
+Many people prefer not to run apps on the bare metal TrueNAS server, and thats fine. I totally get it. Using your TrueNAS as just a NAS and using NFS shares to mount into a VM is just as good (if not better) a solution to hosting a media suite. In order to do that, I have automated the process as much as I could for the end user. This involves the use of scripts to automatically setup an Ubuntu Server VM and configure an *arr stack through Portainer.
+
+# Building a Bridge
+
+Before we setup the VM, we have to build a network bridge. This is necessary because without it, our VM won't be able to see anything on our TrueNAS host. Follow the docs [here](https://www.truenas.com/docs/scale/scaletutorials/network/interfaces/settingupbridge/).
+
+# Getting the ISO
+
+I used Ubuntu, but you can use anything you want which is Debian based. Find the downloadable ISO [here](https://ubuntu.com/download/server) and save it to a location in your TrueNAS pool.
+
+# Setting Up the VM
+
+For this VM, I will be using Ubuntu Server. My recommendation is to use the latest version. On TrueNAS Scale (screenshots are from v. 22.12.3.3), go to the **Virtualization** tab and click the blue button on the top right to **Add**. Make your settings look like mine.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/40aa9b26-0e9c-4dd8-a8f5-190d7b2d3be1)
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/71e63a86-8b8a-4d81-8c61-c31116966766)
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/af64dbbc-5c0f-43e4-a8b7-f13a531b64e6)
+
+Pick a zvol location which is preferably on an SSD. Putting this on spin drives will make it feel _really_ slow.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/b3c2f5b9-86c2-41e8-9817-fb0d38fe8bd7)
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/67f00237-30b8-428e-bc77-57200898caa1)
+
+Click through the rest of the options without saving and you're done!
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ae5182d3-2cbd-440e-9a62-55eaf46ff66b)
+
+Now you should see this. Click the slider to start the VM, then expand the box by clicking on the down arrow on the right (if you haven't already) and click **Display** to enter into the console. Allow the pop-up in your browser.
