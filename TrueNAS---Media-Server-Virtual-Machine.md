@@ -111,7 +111,7 @@ Name the stack whatever you want and copy the code from [here](https://raw.githu
 
 We also need to set some variables to pass to this stack. Download the file [here](https://github.com/imjustleaving/trueNAS/blob/main/variables.env) for the environment variables and change them as needed:
 * CONFIG_PATH - This is where all of the configuration files for the containers will live. I suggest putting them on TrueNAS, and if you mounted your server as explained in the previous script (by putting in the IP address of your TrueNAS Server and setting up the hostpaths) this points to the dataset where the config folders have been created. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
-* MOVIES/TV/DOWNLOAD_PATH - If you setup your dataset as instructed on your TrueNAS box, these fields point to the NFS share where all the media will be stores. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
+* MOVIES/TV/DOWNLOAD_PATH - If you setup your dataset as instructed on your TrueNAS box, these fields point to the NFS share where all the media will be stored. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
 * DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/eb6a30f1-17f8-436a-847f-dccbabeb258f)
