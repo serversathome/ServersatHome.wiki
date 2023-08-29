@@ -165,3 +165,9 @@ You still have to setup Emby and Jellyseerr, but those aren't hard since all the
 
 In Emby, when it asks for the paths for your movie and tv folders, they are simply /media/movies and /media/tv. 
 In Jellyseerr, the server address for radarr is "radarr" and "sonarr" for sonarr. Do no change the ports. The API keys are listed at end of the script output for your convenience. 
+
+# Bugs
+
+This script isn't perfect. As of now, these are the current bugs:
+* in prowlarr, the discord webhook isn't being added properly. 
+* in sonarr/radarr despite the fact that recyclarr is syncing the profiles, you will still need to set the option to allow upgrades in the Quality Profiles and set the Upgrade Until Custom score to something like 99999. Also set the Media Management > File Management > Propers and Repacks to Do Not Prefer (make sure you are showing the advanced options).
