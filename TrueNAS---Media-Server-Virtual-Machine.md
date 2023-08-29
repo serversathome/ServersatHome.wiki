@@ -64,4 +64,4 @@ Next we need to make the script executable by running the following command:
 
 `chmod +x step1.sh`
 
-Now we need to change some things in the script. 
+Now we need to change some things in the script. Enter the command `nano step1.sh` to see the script contents. At the top you will see two variables called TRUENAS_IP and POOL_NAME. Change the IP to whatever IP your TrueNAS server is and the POOL_NAME to whatever you named your pool when you set up TrueNAS. If you don't want to mount this machine to TrueNAS, delete the section which is called "#Mount TrueNAS NFS Share". To save your changes and exit, type _Ctrl+X_, then _y_, then _Enter_.
