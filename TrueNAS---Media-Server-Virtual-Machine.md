@@ -37,3 +37,7 @@ Click through the rest of the options without saving and you're done!
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ae5182d3-2cbd-440e-9a62-55eaf46ff66b)
 
 Now you should see this. Click the slider to start the VM, then expand the box by clicking on the down arrow on the right (if you haven't already) and click **Display** to enter into the console. Allow the pop-up in your browser.
+
+Install Ubuntu however you like - I wont be covering how to do that here. If you have never done it before, basically just follow the steps without changing any of the default options. Remember the username and password you choose as we will need that later.
+
+
