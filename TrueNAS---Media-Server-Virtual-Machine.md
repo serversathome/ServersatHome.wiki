@@ -115,3 +115,17 @@ We also need to set some variables to pass to this stack. Download the file [her
 * DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/eb6a30f1-17f8-436a-847f-dccbabeb258f)
+
+Scroll to the bottom and hit the blue button to **Deploy Stack**.
+
+# Script 2
+
+These containers take a lot of work to setup. Script 2 does most of that for you, but it can't do everything. For example, you will have to setup Emby and Jellyseerr on your own. YouTube will help with that. What this script _will do_ is:
+* qBittorrent - allows you to enter your wireguard.conf file for the automatic configuration of the VPN, changes settings to enable vuetorrent webui, removes all speed limits and max simultaneous downloads, binds qbit to the wg0 network interface
+* Prowlarr - add radarr/sonarr to the apps list, adds your discord webhook, adds qbittorrent as the download client
+* Radarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
+* Sonarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
+* Recyclarr - this is only semi-automated (see below) but it will copy all the current download profiles into a config file and sync Sonarr and Radarr to them
+
+
+
