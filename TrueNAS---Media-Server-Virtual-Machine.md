@@ -55,3 +55,7 @@ Enter the command `ip a` and note the IP address your machine has been assigned.
 # Script 1
 
 Now its time for the first part of the automation - Script 1. Open a terminal and ssh into the new Ubuntu Server VM (`ssh {username}@{IP address}`). Type **yes** when prompted to connect for the first time, then enter your password. Next, switch the root user by typing `sudo su` then entering your password again. 
+
+Now we want to copy the script into our VM by copy & pasting the command below (to paste, use Control+Insert):
+
+`wget https://github.com/imjustleaving/trueNAS/blob/main/step1.sh`
