@@ -40,4 +40,6 @@ Now you should see this. Click the slider to start the VM, then expand the box b
 
 Install Ubuntu however you like - I wont be covering how to do that here. If you have never done it before, basically just follow the steps without changing any of the default options. Remember the username and password you choose as we will need that later.
 
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/466f6011-871a-4135-99f1-0543b0d03dc0)
 
+Once you get to this screen, go back to the TrueNAS page and click **Devices**, then find the 3 dots at the end of the line which says **CD-ROM** and remove that device. Then go back to the **Virtualization** tab and **Restart** the VM.
