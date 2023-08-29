@@ -127,5 +127,5 @@ These containers take a lot of work to setup. Script 2 does most of that for you
 * Sonarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
 * Recyclarr - this is only semi-automated (see below) but it will copy all the current download profiles into a config file and sync Sonarr and Radarr to them
 
-
+We want to copy the steps from Script one to create a script called step2.sh and copy the script from here into the file.
 
