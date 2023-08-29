@@ -5,6 +5,8 @@ Many people prefer not to run apps on the bare metal TrueNAS server, and thats f
 # Starting Points
 
 Its possible to use the script as a standalone. Thats not the intention, so I'll talk about what to modify and where if that is your use-case. If you are running this to interact with TrueNAS Scale, the first thing you should do is configure your TrueNAS like this before you move forward. _**Do not skip these steps otherwise things won't work!**_
+1. [Configs Dataset](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#hostpath-config-storage)
+2. [Bare Metal TrueNAS Scale](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#bare-metal-truenas-scale)
 
 # Building a Bridge
 
