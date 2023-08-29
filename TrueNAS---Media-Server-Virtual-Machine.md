@@ -42,4 +42,13 @@ Install Ubuntu however you like - I wont be covering how to do that here. If you
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/466f6011-871a-4135-99f1-0543b0d03dc0)
 
-Once you get to this screen, go back to the TrueNAS page and click **Devices**, then find the 3 dots at the end of the line which says **CD-ROM** and remove that device. Then go back to the **Virtualization** tab and **Restart** the VM.
+Once you get to this screen, go back to the TrueNAS page, **Power-Off** the VM, click **Devices**, then find the 3 dots at the end of the line which says **CDROM** and delete that device. Then go back to the **Virtualization** tab and **Restart** the VM.
+
+Click Display again. You may need to hit enter to see the Login prompt. Enter the username and password you chose, and you should see the Ubuntu Server Prompt.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/61043241-e0e8-42c8-ae84-007dc5af9c66)
+
+# Script 1
+
+Now its time for the first part of the automation - Script 1. Copy & paste this command into the Ubuntu Server Console (to paste, use Shift+Insert):
+
