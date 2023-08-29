@@ -1,18 +1,18 @@
 **LAST UPDATED 8/29/23**
 
-recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
+Recently, I decided to install a lot of apps to automate my media server. Many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. This guide was created so no one will have to feel the pain I have felt.
 
 # A Huge Thank-You
 
-all credit goes to the [truecharts YT channel,](https://www.youtube.com/c/TrueCharts) [heavybullets8](https://www.reddit.com/user/heavybullets8/), [heavysetup.info](https://heavysetup.info/), [trash-guides.info](https://trash-guides.info/), [truecharts](https://truecharts.org/docs/manual/intro/), [mullvad vpn](https://mullvad.net/en/), and the other redditors who were patient with me through this process.
+All credit goes to the [truecharts YT channel,](https://www.youtube.com/c/TrueCharts) [heavybullets8](https://www.reddit.com/user/heavybullets8/), [heavysetup.info](https://heavysetup.info/), [trash-guides.info](https://trash-guides.info/), [truecharts](https://truecharts.org/docs/manual/intro/), [mullvad vpn](https://mullvad.net/en/), and the other redditors who were patient with me through this process.
 
 # A Note On Privacy
 
-this guide was created on a virtual machine which was then destroyed. all settings, IPs, API keys, and the like no longer exist, and are therefore, unredacted for your convenience. i was never here, you never saw me.
+This guide was created on a virtual machine which was then destroyed. All settings, IPs, API keys, and the like no longer exist, and are therefore, unredacted for your convenience.
 
 # A Note on Piracy
 
-i dont live in the united states. this is not a guide on how to steal things off the internet. this is a software install guide. dont break the law of the country u live in. youve been warned - the rest is on you.
+I don't live in the United States. This is not a guide on how to steal things off the internet; this is a software install guide. Don't break the law of the country you live in. You've been warned - the rest is on you.
 
 # Bluefin 22.12
 
