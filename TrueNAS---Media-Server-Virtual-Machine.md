@@ -127,7 +127,7 @@ These containers take a lot of work to setup. Script 2 does most of that for you
 * Sonarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
 * Recyclarr - this is only semi-automated (see below) but it will copy all the current download profiles into a config file and sync Sonarr and Radarr to them
 
-We want to copy the steps from Script one to create a script called step2.sh and copy the script from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step2.sh) into the file.
+We want to copy the steps from Script 1 to create a file called step2.sh and copy the script from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step2.sh) into the file.
 
 As usual, this script needs some modification from you. 
 * the base_directory is where the mount point is for TrueNAS. For example, if the name of the TrueNAS pool you want to use is called "tank" the value for this field would be "/mnt/tank". To use this as a standalone, leave the space between the quotes blank.
