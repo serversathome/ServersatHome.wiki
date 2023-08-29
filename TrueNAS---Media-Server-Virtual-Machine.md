@@ -54,7 +54,19 @@ Enter the command `ip a` and note the IP address your machine has been assigned.
 
 # Script 1
 
-Now its time for the first part of the automation - Script 1. Open a terminal and ssh into the new Ubuntu Server VM (`ssh {username}@{IP address}`). Type **yes** when prompted to connect for the first time, then enter your password. Next, switch the root user by typing `sudo su` then entering your password again. 
+Now its time for the first part of the automation - Script 1. Script 1 is going to completely setup your new VM by doing some things:
+* updating the VM
+* installing a webgui front end for server management called Webmin
+* installing Docker
+* installing Portainer
+* creating a user and group called "apps" so the TrueNAS permissions work
+* installing the package to mount an NFS share
+* mount your TrueNAS server to /mnt as well as adding an entry to fstab so it will survive restarts
+* creates a local directory structure in case you want to use this as a standalone 
+* creates a Docker network for all the apps
+* installs the jq package for the next script
+
+Open a terminal and ssh into the new Ubuntu Server VM (`ssh {username}@{IP address}`). Type **yes** when prompted to connect for the first time, then enter your password. Next, switch the root user by typing `sudo su` then entering your password again. 
 
 Now we want to copy the script into our VM by copy & pasting the command below (to paste, use Control+Insert):
 
@@ -65,3 +77,10 @@ Next we need to make the script executable by running the following command:
 `chmod +x step1.sh`
 
 Now we need to change some things in the script. Enter the command `nano step1.sh` to see the script contents. At the top you will see two variables called TRUENAS_IP and POOL_NAME. Change the IP to whatever IP your TrueNAS server is and the POOL_NAME to whatever you named your pool when you set up TrueNAS. If you don't want to mount this machine to TrueNAS, delete the section which is called "#Mount TrueNAS NFS Share". To save your changes and exit, type _Ctrl+X_, then _y_, then _Enter_.
+
+To run the script, enter `./script1.sh`
+
+If you get a window like this, click OK to move on:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed7b8bb1-e205-4e51-963e-430aad2e4708)
+
