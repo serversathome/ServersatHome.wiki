@@ -136,4 +136,25 @@ As usual, this script needs some modification from you.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/71371206-6ec6-4b62-aa68-c51d95197914)
 
+## Stop Points for Recyclarr
+
+Recyclarr was a huge pain. It would not accept commands from the script to be automated, so you will have to do some things. During the script, you will see a line which says: 
+
+Shell into recyclarr and enter the command 'recyclarr config create'
+Press Enter when completed...
+
+When you see this, go to Portainer and click this icon next to the Recyclarr container:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/fde3ad8f-3733-4691-bc1d-de9a64d2d497)
+
+Then click the blue button that says **Connect**:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/06774a05-0857-48f9-a2f3-1a92518d7b09)
+
+Now simply follow the instructions to type `recyclarr config create` into the terminal.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/db10ca6e-43b5-4887-a2f1-d34d4fdc28fd)
+
+If you receive this error, ignore it and move onto the next step.
+
 
