@@ -87,3 +87,14 @@ If you get a window like this, put a star in the brackets by hitting the spaceba
 # Portainer
 
 We now need to setup Portainer. Go to https://{Ubuntu VM IP}:9443 and set a new username and password. You will get a warning when going to that IP, but don't worry - its safe. 
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0d688427-5fe6-4ac2-9ba9-57bf2737fbd8)
+
+Click Getting Started:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/4e3dd935-5f12-40b6-9ff4-3526292bc68f)
+
+Then click the icon of the whale next to Local:
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/816ebb31-0242-4d28-b79d-5166a046fb59)
+
+Now we want to go to **Stacks** in the left side pane and click the blue button on the top right to **Add Stack**.
