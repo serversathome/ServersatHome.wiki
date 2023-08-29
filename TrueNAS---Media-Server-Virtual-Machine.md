@@ -98,3 +98,20 @@ Then click the icon of the whale next to Local:
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/816ebb31-0242-4d28-b79d-5166a046fb59)
 
 Now we want to go to **Stacks** in the left side pane and click the blue button on the top right to **Add Stack**.
+
+Name the stack whatever you want and copy the code from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/arr-stack.yaml) into the main window. This will install the following containers:
+* emby
+* flaresolverr
+* jellyseerr
+* prowlarr
+* qbittorrent (with VPN and vuetorrent UI)
+* radarr
+* recyclarr
+* sonarr
+* watchtower
+* unpackerr
+
+We also need to set some variables to pass to this stack. Download the file here for the environment variables and change them as needed:
+* CONFIG_PATH - This is where all of the configuration files for the containers will live. I suggest putting them on TrueNAS, and if you mounted your server as explained in the previous script (by putting in the IP address of your TrueNAS Server and setting up the hostpaths) this points to the dataset where the config folders have been created. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
+* MOVIES/TV/DOWNLOAD_PATH - If you setup your dataset as instructed on your TrueNAS box, these fields point to the NFS share where all the media will be stores. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
+* DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank.
