@@ -48,7 +48,10 @@ Click Display again. You may need to hit enter to see the Login prompt. Enter th
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/61043241-e0e8-42c8-ae84-007dc5af9c66)
 
+Enter the command `ip a` and note the IP address your machine has been assigned.
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/f54d0b5e-a303-41af-9eea-6261541f63d4)
+
 # Script 1
 
-Now its time for the first part of the automation - Script 1. Copy & paste this command into the Ubuntu Server Console (to paste, use Shift+Insert):
-
+Now its time for the first part of the automation - Script 1. Open a terminal and ssh into the new Ubuntu Server VM (`ssh {username}@{IP address}`). Type **yes** when prompted to connect for the first time, then enter your password. Next, switch the root user by typing `sudo su` then entering your password again. 
