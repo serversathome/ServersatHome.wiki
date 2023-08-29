@@ -1,4 +1,4 @@
-**LAST UPDATED 8/22/23**
+**LAST UPDATED 8/29/23**
 
 recently, i decided to install a lot of apps to automate my media server. many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. this guide was created so no one will have to feel the pain i felt for the past 5 days to get this working.
 
@@ -162,6 +162,10 @@ a full arr suite is composed of many apps that all talk to each other to automat
 * Jellyseerr - a single interface for both radarr/sonarr which also does recommendations
 
 * Recyclarr - a command line tool to sync TrashGuides to Radarr/Sonarr
+
+# Inside a VM vs Bare Metal
+
+Due to many breaking changes and the complexity of TrueNAS in some places, some people prefer to run all of these containers from a virtual machine. Instructions on how to do that are found [here](https://github.com/imjustleaving/trueNAS/wiki/TrueNAS---Media-Server-Virtual-Machine). 
 
 # Prowlarr
 
