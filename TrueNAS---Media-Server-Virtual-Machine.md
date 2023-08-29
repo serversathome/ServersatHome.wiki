@@ -80,7 +80,10 @@ Now we need to change some things in the script. Enter the command `nano step1.s
 
 To run the script, enter `./script1.sh`
 
-If you get a window like this, click OK to move on:
+If you get a window like this, put a star in the brackets by hitting the spacebar then click OK to move on:
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed7b8bb1-e205-4e51-963e-430aad2e4708)
 
+# Portainer
+
+We now need to setup Portainer. Go to https://{Ubuntu VM IP}:9443 and set a new username and password. You will get a warning when going to that IP, but don't worry - its safe. 
