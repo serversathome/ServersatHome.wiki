@@ -58,7 +58,7 @@ Now its time for the first part of the automation - Script 1. Open a terminal an
 
 Now we want to copy the script into our VM by copy & pasting the command below (to paste, use Control+Insert):
 
-`wget https://github.com/imjustleaving/trueNAS/blob/main/step1.sh`
+`wget https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step1.sh`
 
 Next we need to make the script executable by running the following command:
 
