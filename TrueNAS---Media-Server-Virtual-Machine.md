@@ -127,5 +127,13 @@ These containers take a lot of work to setup. Script 2 does most of that for you
 * Sonarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
 * Recyclarr - this is only semi-automated (see below) but it will copy all the current download profiles into a config file and sync Sonarr and Radarr to them
 
-We want to copy the steps from Script one to create a script called step2.sh and copy the script from here into the file.
+We want to copy the steps from Script one to create a script called step2.sh and copy the script from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step2.sh) into the file.
+
+As usual, this script needs some modification from you. 
+* the base_directory is where the mount point is for TrueNAS. For example, if the name of the TrueNAS pool you want to use is called "tank" the value for this field would be "/mnt/tank". To use this as a standalone, leave the space between the quotes blank.
+* DISCORD_WEBHOOK is where you paste the webhook for your integration. If you don't have one of these, leave the space between the quotes blank.
+* You must add values into the wireguard configuration file otherwise qBittorrent will fail to start. This is by design. Simply copy the values into the blank spaces I left, leaving out all the IPv6 values and leaving the DNS set at 1.1.1.1
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/71371206-6ec6-4b62-aa68-c51d95197914)
+
 
