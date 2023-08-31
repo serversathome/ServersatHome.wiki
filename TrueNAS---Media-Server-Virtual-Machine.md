@@ -110,7 +110,7 @@ Now we need to change some things in the script. You will need to type values in
 * TRUENAS_IP - This is the IP of TrueNAS (or any machine) you want to mount as an NFS share. Enter the IP in the format _192.168.1.10_. If you don't want to mount this machine to TrueNAS, leave this section blank.
 * POOL_NAME - This is the name of the directory to mount into the server. The format is _/mnt/directory_. For example, if you named your TrueNAS pool "tank", the entry would be _/mnt/tank_. If you don't want to mount this machine to TrueNAS, leave this section blank.
 * DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank. You will see errors when the script runs if its blank, but its no big deal. Everything will still be setup correctly sans webhooks.
-* wireguard_conf - You need a VPN to deploy qBit. This setup is for one which uses wireguard. Download the conf file from your VPN provider and copy the lines for PrivateKey, Address, PublicKey, and Endpoint into the file. Leave everything else alone. Do not copy an IPv6 info into the file or any other lines from your conf file. 
+* wireguard_conf - You need a VPN to deploy qBit. This setup is for one which uses wireguard. Download the conf file from your VPN provider and copy the lines for PrivateKey, Address, PublicKey, and Endpoint into the file. Leave everything else alone. Do not copy any IPv6 info into the file or any other lines from your conf file. 
 
 To save your changes and exit, type _Ctrl+X_, then _y_, then _Enter_.
 
@@ -136,4 +136,4 @@ This script isn't perfect. As of now, these are the current bugs:
 * in Sonarr/Radarr despite the fact that Recyclarr is syncing the profiles, you will still need to set the option to allow upgrades in the Quality Profiles and set the Upgrade Until Custom score to something like 99999. Also set the Media Management > File Management > Propers and Repacks to Do Not Prefer (make sure you are showing the advanced options).
 * I consider the fact that I am not smart enough to automate the Emby and Jellyseerr install a bug
 
-If you find anything I haven't listed, please open up a Issue.
+If you find anything I haven't listed, please open up an Issue.
