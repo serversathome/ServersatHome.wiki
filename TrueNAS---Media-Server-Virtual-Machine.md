@@ -22,7 +22,7 @@ Before we setup the VM, we have to build a network bridge. This is necessary bec
 
 # Getting the ISO
 
-I used Ubuntu, but you can use anything you want which is Debian based. Find the downloadable ISO [here](https://ubuntu.com/download/server) and save it to a location in your TrueNAS pool.
+I used Ubuntu, but you can use anything you want which is Debian based. Find the downloadable ISO [here](https://ubuntu.com/download/server) and save it to a location in your TrueNAS pool. Note: I did this on Ubuntu Server 22.04. I could not get 23.04 to work.
 
 # Setting Up the VM
 
