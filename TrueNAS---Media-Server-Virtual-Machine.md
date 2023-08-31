@@ -122,53 +122,9 @@ If you get a window like this, put a star in the brackets by hitting the spaceba
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed7b8bb1-e205-4e51-963e-430aad2e4708)
 
-
-
-
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/eb6a30f1-17f8-436a-847f-dccbabeb258f)
-
-
-
-
-
-We want to repeat the steps from Script 1 to create a file called step2.sh and copy the script from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step2.sh) into the file.
-
-As usual, this script needs some modification from you. 
-* the base_directory is where the mount point is for TrueNAS. For example, if the name of the TrueNAS pool you want to use is called "tank" the value for this field would be "/mnt/tank". To use this as a standalone, leave the space between the quotes blank.
-* DISCORD_WEBHOOK is where you paste the webhook for your integration. If you don't have one of these, leave the space between the quotes blank.
-* You must add values into the wireguard configuration file otherwise qBittorrent will fail to start. This is by design. Simply copy the values into the blank spaces I left, leaving out all the IPv6 values and leaving the DNS set at 1.1.1.1
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/71371206-6ec6-4b62-aa68-c51d95197914)
-
-## Stop Points for Recyclarr
-
-Recyclarr was a huge pain. It would not accept commands from the script to be automated, so you will have to do some things. During the script, you will see a line which says: 
-
-Shell into recyclarr and enter the command 'recyclarr config create'
-Press Enter when completed...
-
-When you see this, go to Portainer and click this icon next to the Recyclarr container:
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/fde3ad8f-3733-4691-bc1d-de9a64d2d497)
-
-Then click the blue button that says **Connect**:
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/06774a05-0857-48f9-a2f3-1a92518d7b09)
-
-Now simply follow the instructions to type `recyclarr config create` into the terminal.
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/db10ca6e-43b5-4887-a2f1-d34d4fdc28fd)
-
-If you receive this error, ignore it and move onto the next step.
-
-Enter the last two commands to sync radarr and sonarr.
-
 # Done!
 
 You still have to setup Emby and Jellyseerr, but those aren't hard since all the paths and API keys are setup.
-
-In order to make Unpackerr work, you have to go back to Portainer and edit the stack you created adding the newly generated API keys for Radarr and Sonarr all the way at the bottom where it says "UN_SONARR_0_API_KEY=" and "UN_RADARR_0_API_KEY=".
 
 In Emby, when it asks for the paths for your movie and tv folders, they are simply /media/movies and /media/tv. 
 In Jellyseerr, the server address for radarr is "radarr" and "sonarr" for sonarr. Do no change the ports. The API keys are listed at end of the script output for your convenience. 
@@ -179,6 +135,5 @@ This script isn't perfect. As of now, these are the current bugs:
 * in Prowlarr, the discord webhook isn't being added properly. 
 * in Sonarr/Radarr despite the fact that Recyclarr is syncing the profiles, you will still need to set the option to allow upgrades in the Quality Profiles and set the Upgrade Until Custom score to something like 99999. Also set the Media Management > File Management > Propers and Repacks to Do Not Prefer (make sure you are showing the advanced options).
 * I consider the fact that I am not smart enough to automate the Emby and Jellyseerr install a bug
-* I'm also a little mad that for the life of me I cannot get Recyclarr to accept commands from the script, necessitating the pause points to shell into the container from Portainer. 
 
 If you find anything I haven't listed, please open up a Issue.
