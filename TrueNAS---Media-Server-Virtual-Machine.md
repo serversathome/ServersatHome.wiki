@@ -176,7 +176,6 @@ In order to make Unpackerr work, you have to go back to Portainer and edit the s
 In Emby, when it asks for the paths for your movie and tv folders, they are simply /media/movies and /media/tv. 
 In Jellyseerr, the server address for radarr is "radarr" and "sonarr" for sonarr. Do no change the ports. The API keys are listed at end of the script output for your convenience. 
 
-In order to make Unpackerr work, you have to go back to Portainer and edit the stack you created adding the newly generated API keys for Radarr and Sonarr all the way at the bottom where it says "UN_SONARR_0_API_KEY=" and "UN_RADARR_0_API_KEY=".
 # Bugs
 
 This script isn't perfect. As of now, these are the current bugs:
@@ -184,6 +183,5 @@ This script isn't perfect. As of now, these are the current bugs:
 * in Sonarr/Radarr despite the fact that Recyclarr is syncing the profiles, you will still need to set the option to allow upgrades in the Quality Profiles and set the Upgrade Until Custom score to something like 99999. Also set the Media Management > File Management > Propers and Repacks to Do Not Prefer (make sure you are showing the advanced options).
 * I consider the fact that I am not smart enough to automate the Emby and Jellyseerr install a bug
 * I'm also a little mad that for the life of me I cannot get Recyclarr to accept commands from the script, necessitating the pause points to shell into the container from Portainer. 
-* Since Unpackerr doesn't use a config file, it is necessary to redeploy the stack a second time since when it was deployed the first time, the API keys were not generated yet, so they must be added to the docker-compose yaml file later.
 
 If you find anything I haven't listed, please open up a Issue.
