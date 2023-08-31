@@ -1,4 +1,4 @@
-**LAST UPDATED 8/29/23**
+**LAST UPDATED 8/31/23**
 
 Many people prefer not to run apps on the bare metal TrueNAS server, and thats fine. I totally get it. Using your TrueNAS as just a NAS and using NFS shares to mount into a VM is just as good (if not better) a solution to hosting a media suite. In order to do that, I have automated the process as much as I could for the end user. This involves the use of scripts to automatically setup an Ubuntu Server VM and configure an *arr stack through Portainer.
 
@@ -60,9 +60,9 @@ Enter the command `ip a` and note the IP address your machine has been assigned.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/f54d0b5e-a303-41af-9eea-6261541f63d4)
 
-# Script 1
+# Automatic Install
 
-Now its time for the first part of the automation - Script 1. Script 1 is going to completely setup your new VM by doing some things:
+Now its time for the automation. Script 1 is going to completely setup your new VM by doing some things:
 * updating the VM
 * installing a webgui front end for server management called Webmin
 * installing Docker
@@ -74,38 +74,7 @@ Now its time for the first part of the automation - Script 1. Script 1 is going 
 * creates a Docker network for all the apps
 * installs the jq package for the next script
 
-Open a terminal and ssh into the new Ubuntu Server VM (`ssh {username}@{IP address}`). Type **yes** when prompted to connect for the first time, then enter your password. Next, switch the root user by typing `sudo su` then entering your password again. 
-
-Now we want to create a file by typing `touch step1.sh`
-
-Next we need to make the script executable by running the following command `chmod +x step1.sh`
-
-Next we want to open a text editor by typing `nano step1.sh` and pasting all of the contents from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step1.sh) into the window (to paste, use Ctrl+Ins).
-
-Now we need to change some things in the script. At the top you will see two variables called TRUENAS_IP and POOL_NAME. Change the IP to whatever IP your TrueNAS server is and the POOL_NAME to whatever you named your pool when you set up TrueNAS. If you don't want to mount this machine to TrueNAS, leave this section blank. To save your changes and exit, type _Ctrl+X_, then _y_, then _Enter_.
-
-To run the script, enter `./script1.sh`
-
-If you get a window like this, put a star in the brackets by hitting the spacebar then click OK to move on:
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed7b8bb1-e205-4e51-963e-430aad2e4708)
-
-# Portainer
-
-We now need to setup Portainer. Go to https://{Ubuntu VM IP}:9443 and set a new username and password. You will get a warning when going to that IP, but don't worry - its safe. 
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0d688427-5fe6-4ac2-9ba9-57bf2737fbd8)
-
-Click Getting Started:
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/4e3dd935-5f12-40b6-9ff4-3526292bc68f)
-
-Then click the icon of the whale next to Local:
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/816ebb31-0242-4d28-b79d-5166a046fb59)
-
-Now we want to go to **Stacks** in the left side pane and click the blue button on the top right to **Add Stack**.
-
-Name the stack whatever you want and copy the code from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/arr-stack.yaml) into the main window. This will install the following containers:
+It then will deploy the following conatiners:
 * emby
 * flaresolverr
 * jellyseerr
@@ -117,23 +86,51 @@ Name the stack whatever you want and copy the code from [here](https://raw.githu
 * watchtower
 * unpackerr
 
-We also need to set some variables to pass to this stack. Download the file [here](https://github.com/imjustleaving/trueNAS/blob/main/variables.env) for the environment variables and change them as needed:
-* CONFIG_PATH - This is where all of the configuration files for the containers will live. I suggest putting them on TrueNAS, and if you mounted your server as explained in the previous script (by putting in the IP address of your TrueNAS Server and setting up the hostpaths) this points to the dataset where the config folders have been created. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
-* MOVIES/TV/DOWNLOAD_PATH - If you setup your dataset as instructed on your TrueNAS box, these fields point to the NFS share where all the media will be stored. To do a standalone install, simply remove the "/mnt" from the beginning of the path.
-* DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank.
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/eb6a30f1-17f8-436a-847f-dccbabeb258f)
-
-Scroll to the bottom and hit the blue button to **Deploy Stack**.
-
-# Script 2
-
-These containers take a lot of work to setup. Script 2 does most of that for you, but it can't do everything. For example, you will have to setup Emby and Jellyseerr on your own. YouTube will help with that. What this script _will do_ is:
-* qBittorrent - allows you to enter your wireguard.conf file for the automatic configuration of the VPN, changes settings to enable vuetorrent webui, removes all speed limits and max simultaneous downloads, binds qbit to the wg0 network interface
+After, it will configure the containers to talk to each other. The script does most of that for you, but it can't do everything. For example, you will have to setup Emby and Jellyseerr on your own. YouTube will help with that. What this script _will do_ is:
+* qBittorrent - uses your wireguard.conf file for the automatic configuration of the VPN, changes settings to enable vuetorrent webui, removes all speed limits and max simultaneous downloads, binds qbit to the wg0 network interface
 * Prowlarr - add radarr/sonarr to the apps list, adds your discord webhook, adds qbittorrent as the download client
 * Radarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
 * Sonarr - sets the root folder, adds your discord webhook, adds qbittorrent as the download client, sets up profiles for recyclarr
-* Recyclarr - this is only semi-automated (see below) but it will copy all the current download profiles into a config file and sync Sonarr and Radarr to them
+* Recyclarr - copies all the current download profiles into a config file and syncs Sonarr and Radarr to them
+
+Open a terminal and ssh into the new Ubuntu Server VM (`ssh {username}@{IP address}`). Type **yes** when prompted to connect for the first time, then enter your password. Next, switch the root user by typing `sudo su` then entering your password again. 
+
+Now we want to create a file by typing `touch step1.sh`
+
+Next we need to make the script executable by running the following command `chmod +x step1.sh`
+
+Next we want to open a text editor by typing `nano step1.sh` and pasting all of the contents from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step1.sh) into the window (to paste, use Ctrl+Ins).
+
+## Variables
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/e69040c4-eac6-49e3-9bea-11dc2c0f82a4)
+
+Now we need to change some things in the script. You will need to type values into these lines to tell the script some specific details about your setup. Each variables is described below.
+
+* TRUENAS_IP - This is the IP of TrueNAS (or any machine) you want to mount as an NFS share. Enter the IP in the format _192.168.1.10_. If you don't want to mount this machine to TrueNAS, leave this section blank.
+* POOL_NAME - This is the name of the directory to mount into the server. The format is _/mnt/directory_. For example, if you named your TrueNAS pool "tank", the entry would be _/mnt/tank_. If you don't want to mount this machine to TrueNAS, leave this section blank.
+* DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank. You will see errors when the script runs if its blank, but its no big deal. Everything will still be setup correctly sans webhooks.
+* wireguard_conf - You need a VPN to deploy qBit. This setup is for one which uses wireguard. Download the conf file from your VPN provider and copy the lines for PrivateKey, Address, PublicKey, and Endpoint into the file. Leave everything else alone. Do not copy an IPv6 info into the file or any other lines from your conf file. 
+
+To save your changes and exit, type _Ctrl+X_, then _y_, then _Enter_.
+
+## Running the Script
+
+To run the script, enter `./script1.sh`
+
+If you get a window like this, put a star in the brackets by hitting the spacebar then click OK to move on:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed7b8bb1-e205-4e51-963e-430aad2e4708)
+
+
+
+
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/eb6a30f1-17f8-436a-847f-dccbabeb258f)
+
+
+
+
 
 We want to repeat the steps from Script 1 to create a file called step2.sh and copy the script from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/step2.sh) into the file.
 
