@@ -18,7 +18,7 @@ Its possible to use the script as a standalone. Thats not the intention, so I'll
 
 On your pool, make your datasets look like this:
 
-file:///home/host/Pictures/Screenshot%20from%202023-09-05%2015-47-04.png
+![Screenshot from 2023-09-05 15-47-04](https://github.com/imjustleaving/trueNAS/assets/109609649/6ab89f58-0a0e-4aab-a778-825dbbf31e90)
 
 1. [Configs Dataset](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#hostpath-config-storage)
 2. [Bare Metal TrueNAS Scale](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#bare-metal-truenas-scale)
