@@ -18,7 +18,7 @@ Its possible to use the script as a standalone. Thats not the intention, so I'll
 
 # Building a Bridge
 
-Before we setup the VM, we have to build a network bridge. This is necessary because without it, our VM won't be able to see anything on our TrueNAS host. Follow the docs [here](https://www.truenas.com/docs/scale/scaletutorials/network/interfaces/settingupbridge/).
+Before we setup the VM, we have to build a network bridge. This is necessary because without it, our VM won't be able to see anything on our TrueNAS host. Follow the docs [here](https://www.truenas.com/docs/scale/scaletutorials/network/interfaces/settingupbridge/), or even better, follow [this](https://youtu.be/7clQw132w58?feature=shared&t=250) YouTube video.
 
 # Getting the ISO
 
