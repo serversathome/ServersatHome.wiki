@@ -20,8 +20,12 @@ On your pool, make your datasets look like this:
 
 ![Screenshot from 2023-09-05 15-47-04](https://github.com/imjustleaving/trueNAS/assets/109609649/6ab89f58-0a0e-4aab-a778-825dbbf31e90)
 
-1. [Configs Dataset](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#hostpath-config-storage)
-2. [Bare Metal TrueNAS Scale](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#bare-metal-truenas-scale)
+Permissions on that dataset should look like this:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/fc50539f-bf61-4f94-a03f-f7edfd05cb36)
+
+Then set up that pool as an NFS Share.
+
 
 # Building a Bridge
 
