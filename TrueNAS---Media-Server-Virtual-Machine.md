@@ -13,6 +13,13 @@ I don't live in the United States. This is not a guide on how to steal things of
 # Starting Points
 
 Its possible to use the script as a standalone. Thats not the intention, so I'll talk about what to modify and where if that is your use-case. If you are running this to interact with TrueNAS Scale, the first thing you should do is configure your TrueNAS like this before you move forward. _**Do not skip these steps otherwise things won't work!**_
+
+## Dataset Structure
+
+On your pool, make your datasets look like this:
+
+file:///home/host/Pictures/Screenshot%20from%202023-09-05%2015-47-04.png
+
 1. [Configs Dataset](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#hostpath-config-storage)
 2. [Bare Metal TrueNAS Scale](https://github.com/imjustleaving/trueNAS/wiki/A-Guide-to-go-from-a-bare-metal-TrueNAS-Scale-install-to-a-Fully-Automated-Media-Server#bare-metal-truenas-scale)
 
