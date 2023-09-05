@@ -22,7 +22,7 @@ On your pool, make your datasets look like this:
 
 Permissions on that dataset should look like this:
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/fc50539f-bf61-4f94-a03f-f7edfd05cb36)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/77bdf725-1fa2-41e8-8f16-45e6e1bf7d11)
 
 Then set up that pool as an NFS Share.
 
