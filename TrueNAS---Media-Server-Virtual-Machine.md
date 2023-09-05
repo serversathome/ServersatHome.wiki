@@ -153,7 +153,7 @@ In Jellyseerr, the server address for radarr is "radarr" and "sonarr" for sonarr
 # Bugs
 
 This script isn't perfect. As of now, these are the current bugs:
-*** Due to a weird permissions error, this currently doesn't work if you want to mount it to your TrueNAS NFS share. If someone could help with that, that would be great!**
+* Due to a weird permissions error, this currently doesn't work if you want to mount it to your TrueNAS NFS share. If someone could help with that, that would be great!
 * in Prowlarr, the discord webhook isn't being added properly. 
 * in Sonarr/Radarr despite the fact that Recyclarr is syncing the profiles, you will still need to set the option to allow upgrades in the Quality Profiles and set the Upgrade Until Custom score to something like 99999. Also set the Media Management > File Management > Propers and Repacks to Do Not Prefer (make sure you are showing the advanced options).
 * I consider the fact that I am not smart enough to automate the Emby and Jellyseerr install a bug
