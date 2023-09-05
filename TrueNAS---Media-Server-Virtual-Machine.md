@@ -126,7 +126,7 @@ If you get a window like this, put a star in the brackets by hitting the spaceba
 You still have to setup Emby and Jellyseerr, but those aren't hard since all the paths and API keys are setup.
 
 In Emby, when it asks for the paths for your movie and tv folders, they are simply /media/movies and /media/tv. 
-In Jellyseerr, the server address for radarr is "radarr" and "sonarr" for sonarr. Do no change the ports. The API keys are listed at end of the script output for your convenience. 
+In Jellyseerr, the server address for radarr is "radarr" and "sonarr" for sonarr. Do not change the ports. The API keys are listed at end of the script output for your convenience. 
 
 # Bugs
 
