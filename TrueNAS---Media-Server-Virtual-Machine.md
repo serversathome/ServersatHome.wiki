@@ -28,9 +28,9 @@ Then set up that pool as an NFS Share.
 
 ## Sysctls
 
-we need to add some system controls in for logging and networking. go to **System Settings** > **Advanced** > **Sysctl** box > and click **Add**. ignore the warning when it pops up.
+We need to add some system controls in for logging and networking. Go to **System Settings** > **Advanced** > **Sysctl** box > and click **Add**. Ignore the warning when it pops up.
 
-add the following into the panel on the right (format is variable = value):
+Add the following into the panel on the right (format is variable = value):
 
 * fs.inotify.max_user_watches = 524288
 * fs.inotify.max_user_instances = 512
