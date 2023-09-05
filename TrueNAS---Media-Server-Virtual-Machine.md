@@ -72,7 +72,6 @@ Now its time for the automation. Script 1 is going to completely setup your new 
 * mount your TrueNAS server to /mnt as well as adding an entry to fstab so it will survive restarts
 * creates a local directory structure in case you want to use this as a standalone 
 * creates a Docker network for all the apps
-* installs the jq package for the next script
 
 It then will deploy the following conatiners:
 * emby
