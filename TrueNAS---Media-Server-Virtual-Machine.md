@@ -26,6 +26,17 @@ Permissions on that dataset should look like this:
 
 Then set up that pool as an NFS Share.
 
+## Sysctls
+
+we need to add some system controls in for logging and networking. go to **System Settings** > **Advanced** > **Sysctl** box > and click **Add**. ignore the warning when it pops up.
+
+add the following into the panel on the right (format is variable = value):
+
+* fs.inotify.max_user_watches = 524288
+* fs.inotify.max_user_instances = 512
+* net.ipv4.ip_forward = 1
+* net.ipv4.conf.all.src_valid_mark = 1
+
 
 # Building a Bridge
 
