@@ -107,7 +107,7 @@ Next we want to open a text editor by typing `nano script.sh` and pasting all of
 Now we need to change some things in the script. You will need to type values into these lines to tell the script some specific details about your setup. Each variables is described below.
 
 * TRUENAS_IP - This is the IP of TrueNAS (or any machine) you want to mount as an NFS share. Enter the IP in the format _192.168.1.10_. If you don't want to mount this machine to TrueNAS, leave this section blank.
-* POOL_NAME - This is the name of the directory to mount into the server. The format is _/mnt/directory_. For example, if you named your TrueNAS pool "tank", the entry would be _/mnt/tank_. If you don't want to mount this machine to TrueNAS, leave this section blank.
+* POOL_NAME - This is the name of the directory to mount into the server. The format is _/directory_. For example, if you named your TrueNAS pool "tank", the entry would be _/tank_. If you don't want to mount this machine to TrueNAS, leave this section blank.
 * DISCORD_WEBHOOK - To allow all of the apps to talk to you (assuming you have discord setup [which is outside the scope of this guide]) enter your discord webhook here and it will be added to unpackerr, radarr, sonarr, and prowlarr. If you don't have this, just leave it blank. You will see errors when the script runs if its blank, but its no big deal. Everything will still be setup correctly sans webhooks.
 * wireguard_conf - You need a VPN to deploy qBit. This setup is for one which uses wireguard. Download the conf file from your VPN provider and copy the lines for PrivateKey, Address, PublicKey, and Endpoint into the file. Leave everything else alone. Do not copy any IPv6 info into the file or any other lines from your conf file. 
 
