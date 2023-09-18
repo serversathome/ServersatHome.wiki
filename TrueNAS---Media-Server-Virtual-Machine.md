@@ -24,7 +24,12 @@ Permissions on that dataset should look like this:
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/77bdf725-1fa2-41e8-8f16-45e6e1bf7d11)
 
-Then set up that pool as an NFS Share.
+## NFS Shares
+
+Once you're datasets are setup, navigate to **Shares** > **Unix (NFS) Shares**. If it is not on, turn on the service, then add the two datasets you just made as shares:
+
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/12f63c66-055f-4109-a0a0-ab7f02ce7a49)
+
 
 ## Sysctls
 
