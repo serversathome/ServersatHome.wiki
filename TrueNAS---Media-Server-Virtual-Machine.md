@@ -124,7 +124,7 @@ Now we want to create a file by typing `touch script1.sh`
 
 Next we need to make the script executable by running the following command `chmod +x script1.sh`
 
-Next we want to open a text editor by typing `nano script.sh` and pasting all of the contents from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/script1.sh) into the window (to paste, use Ctrl+Ins).
+Next we want to open a text editor by typing `nano script1.sh` and pasting all of the contents from [here](https://raw.githubusercontent.com/imjustleaving/trueNAS/main/script1.sh) into the window (to paste, use Ctrl+Ins).
 
 ## Variables
 
