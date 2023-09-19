@@ -16,11 +16,11 @@ Its possible to use the script as a standalone. Thats not the intention, so I'll
 
 ## Dataset Structure
 
-We have to create some directories from within the shell to setup media and configuration folders for the container. Navigate to **System Settings** > **Shell** then to the top directory of the pool you want to use for your data. For example, if I have a pool named "tank" and I want to create my media and configs folder there, I would navigate to the shell and type `cd /mnt/tank`. Now copy and paste this command into the shell to create the directories with the correct permissions:
+We have to create some directories from within the shell to setup media and configuration folders for the container. Navigate to **System Settings** > **Shell** then to the top directory of the pool you want to use for your data. For example, if I have a pool named "tank" and I want to create my media and configs folder there, I would navigate to the shell and type `cd /mnt/tank`. Now copy and paste this entire command into the shell to create the directories with the correct permissions:
 
-`mkdir -p ./media/{downloads,movies,tv} ./configs/{emby,jellyseerr,prowlarr,qbit,radarr,recyclarr,sonarr,unpackerr} && \`
-`chown -R apps:apps ./media ./media/{downloads,movies,tv} ./configs ./configs/{emby,jellyseerr,prowlarr,qbit,radarr,recyclarr,sonarr,unpackerr} && \`
-`chmod -R 777 ./media/{downloads,movies,tv} ./media ./configs/{emby,jellyseerr,prowlarr,qbit,radarr,recyclarr,sonarr,unpackerr} ./configs`
+`mkdir -p ./media/{downloads,movies,tv} && \`
+`chown -R apps:apps ./media ./media/{downloads,movies,tv} && \`
+`chmod -R 777 ./media/{downloads,movies,tv} ./media`
 
 
 ## NFS Shares
