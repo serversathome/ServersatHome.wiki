@@ -27,7 +27,7 @@ We have to create some directories from within the shell to setup media and conf
 
 Once you're datasets are setup, navigate to **Shares** > **Unix (NFS) Shares**. If it is not on, turn on the service, then add the two datasets you just made as shares:
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/12f63c66-055f-4109-a0a0-ab7f02ce7a49)
+![image](https://github.com/imjustleaving/trueNAS/assets/109609649/96836500-d09a-4163-be7e-cb519472739f)
 
 
 ## Sysctls
