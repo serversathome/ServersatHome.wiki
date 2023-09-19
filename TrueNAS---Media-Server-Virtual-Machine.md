@@ -1,4 +1,4 @@
-**LAST UPDATED 8/31/23**
+**LAST UPDATED 9/19/23**
 
 Many people prefer not to run apps on the bare metal TrueNAS server, and thats fine. I totally get it. Using your TrueNAS as just a NAS and using NFS shares to mount into a VM is just as good (if not better) a solution to hosting a media suite. In order to do that, I have automated the process as much as I could for the end user. This involves the use of scripts to automatically setup an Ubuntu Server VM and configure an *arr stack through Portainer.
 
@@ -16,13 +16,12 @@ Its possible to use the script as a standalone. Thats not the intention, so I'll
 
 ## Dataset Structure
 
-On your pool, make your datasets look like this:
+We have to create some directories from within the shell to setup media and configuration folders for the container. Navigate to **System** > **Shell** then to the top directory of the pool you want to use for your data. For example, if I have a pool named "tank" and I want to create my media and configs folder there, I would navigate to the shell and type `cd /mnt/tank`. Now copy and paste this command into the shell to create the directories with the correct permissions:
 
-![Screenshot from 2023-09-05 15-47-04](https://github.com/imjustleaving/trueNAS/assets/109609649/6ab89f58-0a0e-4aab-a778-825dbbf31e90)
+`mkdir -p ./media/{downloads,movies,tv} ./configs/{emby,jellyseerr,prowlarr,qbit,radarr,recyclarr,sonarr,unpackerr} && \`
+`chown -R apps:apps ./media ./media/{downloads,movies,tv} ./configs ./configs/{emby,jellyseerr,prowlarr,qbit,radarr,recyclarr,sonarr,unpackerr} && \`
+`chmod -R 777 ./media/{downloads,movies,tv} ./media ./configs/{emby,jellyseerr,prowlarr,qbit,radarr,recyclarr,sonarr,unpackerr} ./configs`
 
-Permissions on that dataset should look like this:
-
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/77bdf725-1fa2-41e8-8f16-45e6e1bf7d11)
 
 ## NFS Shares
 
