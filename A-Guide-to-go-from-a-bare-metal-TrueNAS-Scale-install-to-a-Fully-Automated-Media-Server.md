@@ -190,9 +190,8 @@ now it looks like this
 
 the user name is _admin_ and the password is _adminadmin_. click on the cog icon or click **Tools** -> **Options** in the tool bar. make your tabs look like this (if its not pictured, it is unchanged):
 
-
-![image](https://user-images.githubusercontent.com/109609649/179785738-0a36ccce-b0a3-48bd-aae0-3749502ff16c.png)
-downloads tab redirecting all our downloads to our qbit folder and all the other stuff to /qbit/torrents
+<img width="596" alt="Screen Shot 2023-11-10 at 2 10 20 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/5f85e143-56af-4fc0-8977-532d903ca0f2">
+downloads tab redirecting all our downloads to our media/downloads folder and all the other stuff to /media/downloads/torrents
 
 ![image](https://user-images.githubusercontent.com/109609649/179785800-177fddfa-10f0-4af7-909c-76fa0528c1f9.png)
 uncheck these boxes
@@ -208,11 +207,9 @@ remember to click **Save** at the bottom after changing these settings.
 
 # Radarr
 
-lets get our first automation app. repeat the steps above to install the radarr app. name the app "radarr" and click to step 5: **Storage and Persistence**. we need to add two datasets this time: qbit and movies, like below (that means we need to click the Add button twice):
+Lets get our first automation app. repeat the steps above to install the radarr app from the TrueNAS Community train. Go to **Storage and Persistence** to use Hostpath config an then add the media folder to the Additional App Storage section just like for Qbit.
 
-
-![image](https://user-images.githubusercontent.com/109609649/179786409-893a9638-4352-42f6-a344-ea22e1cec9f4.png)
-doing a double dataset mount so radarr can see our qbit and movies folder at the same time
+<img width="396" alt="Screen Shot 2023-11-10 at 2 14 22 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/b2a1f5fc-2bac-4270-a21b-6f705aa0079f">
 
 click all the way through and **Save** without changing anything else.
 
