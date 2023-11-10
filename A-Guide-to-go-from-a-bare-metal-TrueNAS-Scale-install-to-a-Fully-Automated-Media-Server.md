@@ -157,16 +157,7 @@ Due to many breaking changes and the complexity of TrueNAS in some places, some 
 
 Lets add our first app. Navigate to **Apps** -> **Discover Apps**, then type prowlarr in the search box. Find the one from TrueNAS, click on it, then click the **Install** button. Scroll down to the **Storage Configuration** section and change the type to **Host Path** and point it to the dataset you created in the beginning of the guide. Dont change anything else and click the blue **Install** button at the bottom.
 
-
-![image](https://user-images.githubusercontent.com/109609649/179784907-c9620247-6ba0-438a-bee8-b3eaa299f208.png)
-our first app!
-
-once its installed it should look like this:
-
-![image](https://user-images.githubusercontent.com/109609649/179785116-1ae525f3-421d-4d26-a325-c99e282fd20d.png)
-successfully up and running
-
-click **Open**. your screen should look like this:
+Highlight the app and go to the right panel; click **Open**. your screen should look like this:
 
 ![image](https://user-images.githubusercontent.com/109609649/179785047-ac576cc9-705d-4fd7-93f0-5b3ad0b8aabf.png)
 
@@ -174,14 +165,14 @@ from here, we want to add indexers. i cant help you with this, since this is whe
 
 # qBittorrent
 
-next, lets add our download client, abbreviated qbit from here on. just like prowlarr, navigate to **Apps** -> **Available Applications**, search for qbittorrent, and install. we need to change some things during the install, so pay attention!
+Next, lets add our download client, abbreviated qbit from here on. just like prowlarr, navigate to **Apps** -> **Discover Apps**, search for qbittorrent, and install. we need to change some things during the install, so pay attention!
 
-![image](https://user-images.githubusercontent.com/109609649/179785393-7b134e29-5c35-4ea8-9bb4-d78844235851.png)
-you will see two options; we want the one on the right that comes from truecharts and has the yellow label
+<img width="1269" alt="Screen Shot 2023-11-10 at 1 49 32 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/61469d7c-c064-4ed0-a5aa-6263319d0842">
+you will see two options; we want the one on the right that comes from truecharts
 
-name the application "qbittorrent" and click **Next** until you reach step 4, **Storage and Persistence**. this is where we need to give qbit access to the dataset we created earlier. you see, all of these apps are actually containers, which function like tiny digital islands. they cant see anything outside themselves and we have to allow them some access to the outside world. click **Add** on the **Configure Additional App Storage** line and add our qbit dataset like so:
+Install and scroll until you reach **Storage and Persistence**. Change the **App Config Storage** to Hostpath and point it to the qbit dataset you created earlier. We also need to allow Qbit to put torrents in our Media folder we created on our pool. Below the Hostpath you will see a section for Additional App Storage. Click **Add** on the **Configure Additional App Storage** line and add our media dataset like so:
 
-![image](https://user-images.githubusercontent.com/109609649/179785469-4b57202c-35ed-49c3-b7d5-c72e4e10fd49.png)
+<img width="411" alt="Screen Shot 2023-11-10 at 2 08 26 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/e2266fc8-395f-49b8-959a-c6b8fcc94c31">
 make yours look like this
 
 click all the way through without changing anything else and click **Save** at the bottom.
