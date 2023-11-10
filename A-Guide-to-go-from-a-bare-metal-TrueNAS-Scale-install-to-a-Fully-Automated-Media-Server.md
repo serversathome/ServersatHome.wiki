@@ -16,7 +16,7 @@ I don't live in the United States. This is not a guide on how to steal things of
 
 # Cobia 23.10
 
-this guide was originally created for Angelfish 22.04 so the screens will look _slightly_ different, but I am working on updating the guide this month. Hopefully by the holidays all the screenshots are up to date.
+This guide was originally created for Angelfish 22.04 so the screens will look _slightly_ different, but I am working on updating the guide this month. Hopefully by the holidays all the screenshots are up to date.
 
 # Hostpath Config Storage
 
@@ -69,13 +69,13 @@ my new pool, tank
 
 ## Adding App Catalogues 
 
-now, lets add some apps. click on **Apps** and when it asks you where to put them, choose your new pool, which is most likely your only option. at the top, navigate to **Manage Catalogs** and click the **Add Catalog** button. make your screen look like the screenshot below (from [truecharts](https://truecharts.org/docs/manual/guides/Adding-TrueCharts)):
+Now, lets add some apps. click on **Apps** then click the blue button to **Discover Apps**. In the top right you will see the Installed Catalogues and under it, the option to **Manage Catalogues**. From that screen, click the blue button in the top right to **Add Catalog** and when it asks you where to put them, choose your new pool, which is most likely your only option. Make your screen look like the screenshot below (from [truecharts](https://truecharts.org/docs/manual/guides/Adding-TrueCharts)):
 
 ![image](https://user-images.githubusercontent.com/109609649/179784381-ca011c2f-99a6-44e8-8458-23cc12b7b331.png)
 adding the truecharts catalog
 
 
-truenas will now update itself.
+TrueNAS will now update itself.
 
 ## Datasets
 
