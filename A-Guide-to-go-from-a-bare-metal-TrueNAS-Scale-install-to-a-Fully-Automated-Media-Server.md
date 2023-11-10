@@ -1,4 +1,4 @@
-**LAST UPDATED 8/29/23**
+**LAST UPDATED 11/10/23**
 
 Recently, I decided to install a lot of apps to automate my media server. Many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. This guide was created so no one will have to feel the pain I have felt.
 
@@ -14,41 +14,33 @@ This guide was created on a virtual machine which was then destroyed. All settin
 
 I don't live in the United States. This is not a guide on how to steal things off the internet; this is a software install guide. Don't break the law of the country you live in. You've been warned - the rest is on you.
 
-# Bluefin 22.12
+# Cobia 23.10
 
-this guide was originally created for Angelfish 22.04 so the screens will look _slightly_ different, but rest assured, everything is still the same in terms of setup and functionality. i just didnt feel like recapturing 50 screenshots.
-
-some notes on specific changes:
-* pvc (simple) and hostpath (simple) have been deprecated in favor of just pvc and hostpath.
-* the install screen used to be separated into sections, which have now since been eliminated. everything is on one long-scroll screen now.
-* if you want to share a folder which is also a mount-point in an app, be sure to go to **Apps** > **Settings** > **Advanced Settings** and uncheck "Enable Host Path Validation Safety Checks"
-* "Simple" networking has been deprecated in favor of "Load Balancer (expose ports)"
+this guide was originally created for Angelfish 22.04 so the screens will look _slightly_ different, but I am working on updating the guide this month. Hopefully by the holidays all the screenshots are up to date.
 
 # Hostpath Config Storage
 
-there has been a recent change in the latest updates which allows for hostpath configuration storage which was not available when i first made this guide. had it been available, i would have used it for all the apps. its optional, so i put it up here, but i **highly** recommend it. 
+Going forward in the guide, we will be using hostpath config storage for our apps. You dont have to do this, but I highly recommend it in the very likely event you have to reinstall your apps at some point.
 
-the tl;dr is hostpath config storage stores all the settings of the apps in a folder. if you dont have this setup and you need to uninstall and reinstall an app (this _will_ happen to u at some point - i promise), if you point it at the folder with the config file in it, the app will look just like it did before the uninstall. if you dont have this, you will have to setup the app from square 1 again. trust me, _you want to use this feature._
-
-to set this up, i recommend using separate nested datasets so you can snapshot them individually in case you need to roll 1 back. this sounds complicated, but is simple to do. first, use the **Add Dataset** button to add a series of datasets into your main pool, Tank.
+To set this up, I recommend using separate nested datasets so you can snapshot them individually in case you need to roll 1 back. This sounds complicated, but is simple to do. First, use the **Add Dataset** button to add a series of datasets into your main pool, Tank.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0254f3a3-fce2-4fbe-bbc4-a54ce2e515ec)
 
-it should look like this when you are done:
+It should look like this when you are done:
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/4f3ac093-7940-4cc5-983a-e208d01d038e)
 
-notice i have one dataset under the "configs" dataset for each app i have installed. make yours look like mine. 
+Notice I have one dataset under the "configs" dataset for each app I have installed. Make yours look like mine. 
 
-when installing an app, scrolling down to the **Storage and Persistance** settings section, make yours look like mine:
+When installing an app, scrolling down to the **Storage and Persistance** settings section, make yours look like mine:
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/7808071e-91ec-465d-8b03-96a77a77e76e)
 
-sometimes the automatic permissions part doesnt work, in which case, set them manually by clicking the dataset name then scrolling down in the right pane until you reach the **Permissions** section, then click the **Edit** button.
+Sometimes the automatic permissions part doesnt work, in which case, set them manually by clicking the dataset name then scrolling down in the right pane until you reach the **Permissions** section, then click the **Edit** button.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/bfc587a2-503d-4c82-99f8-1e4f9dae33fc)
 
-make yours look like this and then click **Save**.
+Make yours look like this and then click **Save**.
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0fd20314-c66b-4d2b-a271-7b47fed2f04d)
 
