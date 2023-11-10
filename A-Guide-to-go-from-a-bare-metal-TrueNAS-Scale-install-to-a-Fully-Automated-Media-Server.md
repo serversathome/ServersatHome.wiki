@@ -155,7 +155,7 @@ Due to many breaking changes and the complexity of TrueNAS in some places, some 
 
 # Prowlarr
 
-lets add our first app. navigate to **Apps** -> **Available Applications**, then type prowlarr in the search box. click the **Install** button. name the application prowlarr and keep clicking next without changing any settings. if we navigate back to **Installed Applications** we can see prowlarr being installed:
+Lets add our first app. Navigate to **Apps** -> **Discover Apps**, then type prowlarr in the search box. Find the one from TrueNAS, click on it, then click the **Install** button. Scroll down to the **Storage Configuration** section and change the type to **Host Path** and point it to the dataset you created in the beginning of the guide. Dont change anything else and click the blue **Install** button at the bottom.
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179784907-c9620247-6ba0-438a-bee8-b3eaa299f208.png)
