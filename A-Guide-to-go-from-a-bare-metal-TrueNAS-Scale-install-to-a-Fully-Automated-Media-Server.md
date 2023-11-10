@@ -255,7 +255,7 @@ click **Test** then when u get the green check, click **Save**. now go back to r
 
 to allow radarr to see our movies folder, navigate to **Settings** -> **Media Management** then look for root folders at the bottom and click **Add Root Folder** and select the "movies" folder from the list. also check the box at the top to allow radarr to rename your movies:
 
-![image](https://user-images.githubusercontent.com/109609649/179787488-323cd048-18b5-45f0-be00-1c3b69c1cb25.png)
+<img width="1206" alt="Screen Shot 2023-11-10 at 2 16 29 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/99738255-6f6a-4dbd-9c7a-42977acf5404">
 adding our movies folder and auto-renaming our downloads
 
 there are some changes we are going to want to make inside radarr to ensure we only get good quality material. navigate to **Settings** -> **Custom Formats**. we need to create some custom formats as shown by [Trash Guides](https://trash-guides.info/Radarr/Radarr-import-custom-formats/). im going to show you some of mine, which (for my 1080p profile) only downloads x264/h264 and prefers freeleech.
