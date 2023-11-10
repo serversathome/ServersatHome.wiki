@@ -505,14 +505,11 @@ now using the wireguard wg0 network (sometimes its listed as "vpn") interface on
 
 i've already shown some trash guides stuff with sonarr and radarr, but i will tell you the people behind trash guides take this stuff seriously. what i have shown is barely scratching the surface. this last (optional) piece is installing recyclarr to keep all the changes in trash guides synced to your radarr/sonarr. 
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/a52b3698-80d2-4422-bb6d-4de94c2e460d)
-lets start by finding the app in truecharts.
+Lets start by finding the app in App Catalog and installing it without making any changes.
 
-installing recyclarr is super simple because we arent going to change any of the stock options. just scroll to the bottom and click **Save**.
+<img width="1294" alt="Screen Shot 2023-11-10 at 2 37 39 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/026eb7f2-b079-41ee-8bf8-821c818cd9c9">
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/12a6c13b-8c71-44da-b3fc-263091835a7e)
-
-once its running, click the 3 dots and then click **Shell**. once in the shell, run this command:
+once its running, scroll down on the right side panel until you see the Workloads box then click the symbol to open the shell. Once in the shell, run this command:
 `recyclarr create-config`
 
 this creates a config file, which we must now edit. enter the following command:
