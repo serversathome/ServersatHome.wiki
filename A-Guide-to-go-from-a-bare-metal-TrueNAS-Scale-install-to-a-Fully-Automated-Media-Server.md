@@ -79,22 +79,16 @@ TrueNAS will now update itself.
 
 ## Datasets
 
-after this, we are going to create some datasets (fancy name for folders within the truenas server). click on **Storage**, and at the end of the row where our tank pool is listed, you will see three vertical dots. click them, then click **Add Dataset**. name the dataset "qbit" and change the **Case Sensitivity** to **Insensitive**.
+after this, we are going to create some datasets (fancy name for folders within the truenas server). click on **Datasets**, and highlight the pool by clicking on it. Then click **Add Dataset** blue button on the right. name the dataset "media" and change the **Case Sensitivity** to **Insensitive**.
 
 ![image](https://user-images.githubusercontent.com/109609649/179784447-03d82db4-0c64-4311-825c-c0040e8689f2.png)
 our first dataset
 
-now add two more datasets named "tv" and "movies" both using the Insensitive setting just like above. remember to click on the three dots next to Tank each time.
+we also need to add sub-folders to our media dataset. this is done through the command line. dont panic. navigate to **System Settings** -> **Shell**. copy and paste the line below into the shell (to paste into the shell after copying the line, hit Shift+Insert):
 
-we also need to add a sub-folder to our qbit dataset. this is done through the command line. dont panic. navigate to **System Settings** -> **Shell**. copy and paste the line below into the shell (to paste into the shell after copying the line, hit Shift+Insert):
+    mkdir -p /mnt/tank/{tv,movies,downloads}
 
-    mkdir /mnt/tank/qbit/torrents
-
-remember, my pool is named tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
-
-
-![image](https://user-images.githubusercontent.com/109609649/179784526-3b2228de-64be-4a16-adad-36a45eaf2cef.png)
-it should now look like this
+This will create 3 subfolders for our media, tv, movies, and downloads. Remember, my pool is named tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
 
 ## Heavyscript
 
