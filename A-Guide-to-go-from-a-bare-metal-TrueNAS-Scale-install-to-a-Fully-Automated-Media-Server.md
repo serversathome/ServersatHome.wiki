@@ -333,7 +333,7 @@ mapping the dataset so unpackerr can see our downloads
 
 I use emby, you can use whatever you wish. navigate to Apps in truenas and search for then install emby.
 
-At **Storage and Persistence** we want to add both our media folders, like before:
+At **Storage and Persistence** we want to use Hostpath and then add our media folder, like before.
 
 launch emby, then set your display language, username and password, and when you get to **Setup Media Libraries**, click + New Library. Set the Content Type to match the folder (Movies for /media/movies and TV Shows for /media/tv). click on the + next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
 
@@ -368,15 +368,13 @@ now emby is up and running. to watch content on a tv in your house on your home 
 
 you dont exactly need jellyseerr (or overseerr if u decide to go for plex) but i love the interface and it can slightly simplify some things if this is the first time youve seen some of this software. install jellyseerr by searching for it in the **Available Apps** tabs on the **Apps** page.
 
-we need to make 2 changes during install. the first is selecting "emby" from the drop-down box during step 3 **Container Configuration.**
+we need to make 2 changes during install. the first is selecting "emby" from the drop-down box during **Container Configuration.**
 
 ![image](https://user-images.githubusercontent.com/109609649/182055319-db5e027e-40f5-4811-827a-a0080949827f.png)
 
-next we need to mount our media folders the exact way we did before for emby on step 5 **Storage and Persistence**
+next we need to mount our media folder the exact way we did before for emby on **Storage and Persistence**
 
-![image](https://user-images.githubusercontent.com/109609649/182055441-d6ec4e52-a833-40fd-990b-5420ac7dd15f.png)
-
-leave everything else alone and click **Next** all the way through and then click **Save.**
+leave everything else alone and scroll all the way through and then click **Save.**
 
 now, launch the app. when it prompts you to sign in, select **Sign in with emby**. enter the IP you see in the address bar when you open emby, which in our case is http://192.168.1.215:10079, and use your emby username and password to sign in. the email you use doesnt matter at all - feel free to fake it. click **Continue**.
 
@@ -470,19 +468,15 @@ last step, traffic will go from wherever you are to the ip/domain you added duri
 all done! now go to your truenas ip:51821, enter that password you changed, and start adding clients!
 
 
-# Mullvad VPN
+# AirVPN
 
-i wont get into the "which is the best VPN provider" argument here. i like mullvad bc its super anonymous, allows multiple forms of payment, and is the only one who didnt ask me to sign up for years at a time and pay upfront. i paid 5 euros once to try it for a month, and it stays at that rate no matter what. thats what sold me.
+i wont get into the "which is the best VPN provider" argument here. i used to like mullvad before they cut off port forwarding. Now I use [AirVPN](https://airvpn.org/) and its working well.
 
-to use mullvad, sign up and click **Wireguard Configuration** from the left side panel.
+To use AirVPN, sign up and generate a Wireguard Configuration from the **Client Area** tab, then the **Config Generator** box.
 
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/0ffbc5b5-61cf-4e2c-be38-d896df079d08)
+<img width="1436" alt="Screen Shot 2023-11-10 at 2 29 11 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/73027761-e789-487b-9c67-40c57ec09022">
+Use settings similar to mine by clicking the "Advanced" slider and changing the **IP Exit Layer** to **IPv4 Only**, the Wireguard slider, and then scroll down the the single server section and select one which is fastest (usually the ones which are 20000 MB/s). Scroll all the way to the bottom and click **Generate**. Once it saves the file, rename it and edit it as below:
 
-click **Generate a WireGuard Key** in step 2, then select switzerland and a pick server. once that is selected, click **Download File**.
-
-
-![image](https://user-images.githubusercontent.com/109609649/179789705-ef8437f9-e7ad-4ba1-bacc-93c89fad5315.png)
-this key doesnt exist anymore so dont even think about it
 
 follow the truecharts guide to modify the file:
 
