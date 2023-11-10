@@ -319,30 +319,23 @@ done. we dont need to apply these to our Quality Profiles bc in sonarr thats don
 
 this software is necessary bc sometimes we get downloads which are packaged as .rar in a bunch of files with no video file at all. these are broken up that way so they can be downloaded faster and re-packaged upon completion, which breaks our full automation. no worries, navigate to Apps in our truenas and search for, then install, Unpackerr.
 
-first, we need to pass some arguments into the container for unpackerr. the instructions on what we are doing is [here](https://github.com/davidnewhall/unpackerr#sonarr). these variables allow unpackerr to talk to sonarr and radarr. click through to step 3: **Container Configuration** and click the **Add** button six times to add Environment Variables. make yours look like mine, substituting your url and api keys:
+first, we need to pass some arguments into the container for unpackerr. the instructions on what we are doing is [here](https://github.com/davidnewhall/unpackerr#sonarr). these variables allow unpackerr to talk to sonarr and radarr. Scroll to **Container Configuration** and click the **Add** button six times to add Environment Variables. make yours look like mine, substituting your url and api keys:
 
 ![image](https://user-images.githubusercontent.com/109609649/179788380-0edb1cda-c43c-4f31-980e-45cbd6395a3a.png)
 remember, the URL value should be your url, not mine, and the API key is copied from each app in Settings -> General -> Security -> API key
 
-during the install we need to map the qbit dataset in step 5 **Storage and Persistence**. make it look like this, just as we did before in qbit:
+during the install we need to map the media dataset in **Storage and Persistence**. make it look like this, just as we did before in qbit:
 
-![image](https://user-images.githubusercontent.com/109609649/179788413-694d7b87-35dd-4346-8b0a-38541658c9b1.png)
+<img width="389" alt="Screen Shot 2023-11-10 at 2 20 22 PM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/ed9d0d92-63b4-4d42-80c6-58308356ec04">
 mapping the dataset so unpackerr can see our downloads
 
 # Media Server
 
-i use emby, you can use whatever you wish. navigate to Apps in truenas and search for then install emby.
+I use emby, you can use whatever you wish. navigate to Apps in truenas and search for then install emby.
 
-![image](https://user-images.githubusercontent.com/109609649/179788483-3b539f38-9e7b-4d65-a4f2-d5beda0c2be5.png)
-we want the one in the middle, from truecharts
+At **Storage and Persistence** we want to add both our media folders, like before:
 
-at Step 5 **Storage and Persistence** we want to add both our movies and tv folders, like so:
-
-
-![image](https://user-images.githubusercontent.com/109609649/179788537-004d9cdb-2534-49dd-830f-bf09e00a133c.png)
-mounting both datasets so emby can see our media
-
-launch emby, then set your display language, username and password, and when you get to **Setup Media Libraries**, click + New Library. Set the Content Type to match the folder (Movies for /movies and TV Shows for /tv). click on the + next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
+launch emby, then set your display language, username and password, and when you get to **Setup Media Libraries**, click + New Library. Set the Content Type to match the folder (Movies for /media/movies and TV Shows for /media/tv). click on the + next to Folders and add the appropriate folder. click the green OK at the bottom and leave the rest of the settings the same. it should look like this:
 
 
 ![image](https://user-images.githubusercontent.com/109609649/179788581-bb9690ca-6218-4b8b-ae08-4dfa505ff5d7.png)
