@@ -74,12 +74,16 @@ Now, lets add some apps. click on **Apps** then click the blue button to **Disco
 ![image](https://user-images.githubusercontent.com/109609649/179784381-ca011c2f-99a6-44e8-8458-23cc12b7b331.png)
 adding the truecharts catalog
 
+Also, we need to make sure we are seeing all the apps from the TrueNAS Community train. Click the **down arrow** at the end of the TRUENAS line and click the **Edit** button. Select all the options like below:
+
+<img width="1294" alt="Screen Shot 2023-11-11 at 8 02 33 AM" src="https://github.com/imjustleaving/trueNAS/assets/109609649/ee2b479a-817e-41e2-869b-b33aaa5a4af6">
+
 
 TrueNAS will now update itself.
 
 ## Datasets
 
-after this, we are going to create some datasets (fancy name for folders within the truenas server). click on **Datasets**, and highlight the pool by clicking on it. Then click **Add Dataset** blue button on the right. name the dataset "media" and change the **Case Sensitivity** to **Insensitive**.
+After this, we are going to create some datasets (fancy name for folders within the truenas server). click on **Datasets**, and highlight the pool by clicking on it. Then click **Add Dataset** blue button on the right. name the dataset "media" and change the **Case Sensitivity** to **Insensitive**.
 
 ![image](https://user-images.githubusercontent.com/109609649/179784447-03d82db4-0c64-4311-825c-c0040e8689f2.png)
 our first dataset
