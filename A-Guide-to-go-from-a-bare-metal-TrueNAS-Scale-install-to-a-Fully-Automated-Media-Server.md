@@ -370,7 +370,7 @@ now emby is up and running. to watch content on a tv in your house on your home 
 
 # Jellyseerr
 
-you dont exactly need jellyseerr (or overseerr if u decide to go for plex) but i love the interface and it can slightly simplify some things if this is the first time youve seen some of this software. install jellyseerr by searching for it in the **Available Apps** tabs on the **Apps** page.
+you dont exactly need jellyseerr (or overseerr if u decide to go for plex) but i love the interface and it can slightly simplify some things if this is the first time youve seen some of this software. 
 
 we need to make 2 changes during install. the first is selecting "emby" from the drop-down box during **Container Configuration.**
 
@@ -412,9 +412,6 @@ if u are at home on the couch and attached to your wifi, u can simply point your
 **to use this you need a free cloudflare account!** i recommend this because most people dont have static ips at their house. an account is free and i bought a domain. it cost me 66 cents per month. so i think you could probably swing it. it makes life sooooo much better to have a .com which always points to my server. it also makes me feel cool.
 
 cloudflare tunnels are easier to build (kinda) than wg-easy but are more dangerous because you are exposing things to the entire internet. with the wg-easy vpn, only you can see those ip addresses; with cloudflare tunnels, the entire earth can see your ips. use with caution!
-
-start by installing the cloudflared app.
-![image](https://github.com/imjustleaving/trueNAS/assets/109609649/059eeaed-b200-4adc-a1c4-f35c88a9d656)
 
 you only need to change one thing on the install, which is to copy & paste your tunnel token.
 
