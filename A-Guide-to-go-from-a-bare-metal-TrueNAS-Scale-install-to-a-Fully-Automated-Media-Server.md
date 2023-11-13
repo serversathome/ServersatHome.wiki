@@ -90,7 +90,7 @@ our first dataset
 
 we also need to add sub-folders to our media dataset. this is done through the command line. dont panic. navigate to **System Settings** -> **Shell**. copy and paste the line below into the shell (to paste into the shell after copying the line, hit Shift+Insert):
 
-    mkdir -p /mnt/tank/{tv,movies,downloads}
+    mkdir -p /mnt/tank/media/{tv,movies,downloads}
 
 This will create 3 subfolders for our media, tv, movies, and downloads. Remember, my pool is named tank. if yours is something else, you need to replace "tank" in the above line with the name of your pool.
 
