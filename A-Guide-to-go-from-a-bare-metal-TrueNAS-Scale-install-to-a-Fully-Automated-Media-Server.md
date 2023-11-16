@@ -49,7 +49,7 @@ Make yours look like this and then click **Save**.
 
 this is what we will be building. adding content to your library flows from the top down. watching content from the bottom up. 
 
-[![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed233502-e60c-4967-aecd-734992e9cd71)](https://github.com/imjustleaving/trueNAS/blob/main/arr-suite.drawio.png?raw=true)
+![](https://github.com/imjustleaving/trueNAS/blob/main/arr-suite.drawio.png?raw=true)
 
 # Bare Metal TrueNAS Scale
 
