@@ -15,9 +15,9 @@ Due to inconsistencies on Github hosting this article, I have moved it to [this 
 
 ***
 
-**LAST UPDATED 11/10/23**
+**LAST UPDATED 12/12/23**
 
-Recently, I decided to install a lot of apps to automate my media server. Many of you have done this in the past and know the pain that is looking on youtube and various other guides to doing full automated suites. This guide was created so no one will have to feel the pain I have felt.
+THIS ARTICLE IS NOW DEPRECATED. DO NOT USE IT. USE THE LINK TO THE WIKI ABOVE.
 
 # A Huge Thank-You
 
