@@ -143,7 +143,7 @@ To save your changes and exit, type _Ctrl+X_, then _y_, then _Enter_.
 
 To run the script, enter `./script1.sh`
 
-If you get a window like this, put a star in the brackets by hitting the spacebar then click OK to move on:
+If you get a window like this, put a star in **all** the brackets by hitting the spacebar then click OK to move on:
 
 ![image](https://github.com/imjustleaving/trueNAS/assets/109609649/ed7b8bb1-e205-4e51-963e-430aad2e4708)
 
